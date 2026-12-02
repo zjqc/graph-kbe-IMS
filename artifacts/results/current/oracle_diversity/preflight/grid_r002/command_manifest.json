@@ -1,0 +1,15 @@
+{
+  "command": {
+    "grid_revision_audit_sha256": "158cb4b9ab97fc775734b618e7e5b9e936d2ec47a3a8c51e4910723650d849eb",
+    "grid_version": 2,
+    "protocol_file_sha256": "2ede09423dccc8dcbd27583a7af2db87ea885acc5053ca2be8e8b89eb53635a2",
+    "protocol_path": "<DRIVE>\\<REPO>\\configs\\oracle_diversity.json",
+    "protocol_sha256": "f51457f5ae41daf729018b0be28728930eeb854049978bb038f68846a701d825",
+    "results_root": "<DRIVE>\\<REPO>\\artifacts\\results\\current\\oracle_diversity",
+    "runtime_root": "<DRIVE>\\<REPO>\\artifacts\\runs\\oracle_diversity\\round1",
+    "source_commit": "9b65ea2f48fcfc1425d400c8091f92deed6b3087",
+    "stage": "preflight"
+  },
+  "command_manifest_sha256": "b67feed90bd9fbc0923b804581b6064467ced3a85c124ba6776dba79f8335a51",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

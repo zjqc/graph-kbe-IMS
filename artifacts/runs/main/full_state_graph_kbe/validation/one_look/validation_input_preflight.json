@@ -1,0 +1,20 @@
+{
+  "freeze_commit": "ca0ed149f026c79f432de89999824ce686965941",
+  "input_identity_sha256": "5d65200ebdafaeacb1483f86d50623044975e506879bf2552a9f148c5ad90915",
+  "integrity_error_count": 0,
+  "manifest_sha256": "c181cd8efa7ebbbcd92baac708fba765b89813ee8446a2342e72eb36132b2461",
+  "outcome_bytes_parsed": false,
+  "path_count": 7900,
+  "raw_path_tape_manifest_sha256": "74f7b0b10cba0c06c67473c6220bd05ae377c12ec7c685814a35bff834963d2c",
+  "run_metadata_sha256": "d192a2de7b7cd97174f647e10ac1d892fe45fde60caf6c525b7c871b8aa7bca6",
+  "schema": "graph_kbe_validation_bank_preflight_v1",
+  "scientific_result_sha256": "7f902356a69fd2e34be64a493743dfbc4b517cdf1e8e76dcb042b85d0aafb3f0",
+  "seed_manifest_sha256": "71929471319be40ae24b73474a349f685d7d0fbad41ef32246b756da943d187c",
+  "seed_range": [
+    2026110001,
+    2026117900
+  ],
+  "status": "validation_bank_hash_preflight_passed",
+  "verified_file_count": 7904,
+  "worker_slots": 42
+}

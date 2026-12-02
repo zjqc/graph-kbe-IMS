@@ -1,0 +1,13 @@
+{
+  "command": {
+    "context_freeze_sha256": "aba6ba88df34fbdcc70bdf66f0b55dfed0915927fd044951cd0598b999f4db78",
+    "development_model_dir": "<DRIVE>\\<DATA>\\case\\runs\\main\\full_state_graph_kbe\\development\\model_selection",
+    "device": "cuda:0",
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "seed_manifest_sha256": "e987c5d835a28feafe719049dda3928ae2a40453e2ddf77ab3cfd0dbe46af7d5",
+    "source_commit": "bd85bd34945a9552932b73e05c12c855ffeddf58",
+    "stage": "confirmation-proposals-round5"
+  },
+  "command_manifest_sha256": "5f569808dad1c0822c87dc1d159d12e2f8eb7494137169e729a918027056d9f7",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

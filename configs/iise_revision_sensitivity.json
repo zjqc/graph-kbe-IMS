@@ -1,0 +1,18 @@
+{
+  "development_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+  "validation_manifest_sha256": "7d42584f1d95a56475c8df278a9e15281baaf77342cf70f631ffc40c9290ea65",
+  "published_ensemble_manifest_sha256": "fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+  "published_predictions_sha256": "16ec2fea203125fd863faf621497f51e8b0c49cf7cd8aea96b59a9e76ae9e440",
+  "case1_proposals_sha256": "d197a596e7751712803e92ac8e4f84ea6b6d71614f91eb6a947542fb8a0bcdb5",
+  "case1_truth_sha256": "b055a4687bc570af9b53c4fce4248f327212f118e28c0d264ed058818a443a67",
+  "path_counts": [400, 800, 1600],
+  "subset_seed": 202611251,
+  "model_seeds": [2026109001, 2026109002, 2026109003],
+  "candidate_id": "G2_KBE_1",
+  "epochs": 44,
+  "validation_paths": 7900,
+  "validation_rows_per_path": 12,
+  "published_prediction_absolute_tolerance": 0.00005,
+  "bootstrap_seed": 202611252,
+  "bootstrap_replications": 10000
+}

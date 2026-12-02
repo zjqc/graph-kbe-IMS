@@ -1,0 +1,190 @@
+{
+  "action_count": 52,
+  "action_ids": [
+    "no_action",
+    "g_input_buffer_plus_1",
+    "d_output_buffer_plus_1",
+    "g_input_buffer_plus_2",
+    "d_output_buffer_plus_2",
+    "g_input_buffer_plus_3",
+    "g_input_buffer_plus_4",
+    "agv_plus_1",
+    "g_machine_plus_1",
+    "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+    "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+    "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+    "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+    "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+    "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+    "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+    "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_1",
+    "agv_plus_1_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_1",
+    "g_machine_plus_1_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_3",
+    "g_machine_plus_1_and_g_input_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_4",
+    "g_machine_plus_1_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_3",
+    "g_machine_plus_1_and_g_input_buffer_plus_4",
+    "g_machine_plus_1_and_agv_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+    "g_machine_plus_1_and_g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+    "g_machine_plus_1_and_g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+    "g_machine_plus_1_and_g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_1",
+    "g_machine_plus_1_and_agv_plus_1_and_d_output_buffer_plus_1",
+    "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_2",
+    "g_machine_plus_1_and_agv_plus_1_and_d_output_buffer_plus_2",
+    "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_3",
+    "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_4"
+  ],
+  "adaptive_sample_size_allowed": false,
+  "all_prior_truth_used_for_method_development": true,
+  "analysis_context_count": 8,
+  "analysis_deadline_contexts_min": [
+    0.0,
+    -8.0
+  ],
+  "protocol_freeze_artifact_sha256": "f02d1e4a863b2ef2c97777b9aace3253fa2db6ed3fb0c85b24db99182277ff30",
+  "protocol_freeze_identity_sha256": "fa276bdfc51bf19d13752d7927a146283aad8e3410b3e7c06f0c6ba3dabbb4f0",
+  "original_confirmation_retained_as_negative_evidence": true,
+  "original_confirmation_reused_as_unseen_evidence": false,
+  "budget_levels": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "capacity_backbones": [
+    "buffer_or_no_capacity",
+    "AGV",
+    "G_machine",
+    "G_machine_and_AGV"
+  ],
+  "cell_replacement_allowed": false,
+  "claim_boundary": {
+    "complete_only_within_declared_budgeted_synthetic_grammar": true,
+    "evidence_role": "independent_seed_replication_on_previously_studied_contexts",
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "simulator_replacement_claimed": false,
+    "untouched_context_confirmation_claimed": false
+  },
+  "cross_backbone_cost_tie_break_allowed": false,
+  "epsilon_fraction": 0.025,
+  "epsilon_scale": "within_budget_G2_score_range",
+  "gate_contract": {
+    "maximum_mean_selected_action_uplift_regret": 0.05,
+    "minimum_mean_ndcg_at_10": 0.85,
+    "minimum_mean_practical_top5_coverage_at_10": 0.9,
+    "must_exceed_seeded_random_95_percentile_for": [
+      "practical_top5_coverage_at_10",
+      "ndcg_at_10"
+    ]
+  },
+  "maximum_action_count": 100,
+  "oracle_top_k": 5,
+  "physical_cell_ids": [
+    "gproc_100__transport_100",
+    "gproc_110__transport_115",
+    "gproc_100__transport_115",
+    "gproc_110__transport_100"
+  ],
+  "post_replication_truth_retuning_allowed": false,
+  "practical_tolerance_delta_p": 0.02,
+  "primary_method_id": "G2_KBE_1_mechanism_stratified_epsilon_cost",
+  "primary_metric_ids": [
+    "practical_top5_coverage_at_10",
+    "ndcg_at_10",
+    "selected_action_uplift_regret"
+  ],
+  "proposal_fit_reexecution_count": 0,
+  "proposal_state_scoring_reexecution_count": 0,
+  "proposal_top_k": 10,
+  "random_permutation_replicates": 1000,
+  "random_seed_root": 202636000000,
+  "replication_fixed_look_count": 1,
+  "replication_freeze_identity_sha256": "2d828d3715fedb5e6f3592de7a33a8a6ca0eec4c694098a621009c02b76fff24",
+  "replication_truth_seed_root": 202635000000,
+  "schema_version": "budgeted-action-ranking-replication-freeze-v1",
+  "score_band_policy": "preserve_raw_top1_then_round_robin_capacity_backbones",
+  "secondary_metric_ids": [
+    "oracle_top5_recall_at_10",
+    "kendall_tau_b",
+    "spearman_rho"
+  ],
+  "seed_stride": 10000,
+  "selected_truth_worker_plan": {
+    "inner_workers_per_unit": 16,
+    "outer_action_units": 3,
+    "worker_slots": 48
+  },
+  "source_artifact_paths": {
+    "confirmation_proposal": "artifacts/results/current/budgeted_action_ranking/original_proposals/proposal_results.json",
+    "confirmation_truth": "artifacts/results/current/budgeted_action_ranking/original_truth/truth_results.json",
+    "development_proposal": "artifacts/results/current/budgeted_action_ranking/iteration0_proposals/proposal_results.json",
+    "development_truth": "artifacts/results/current/budgeted_action_ranking/iteration0_truth/truth_results.json"
+  },
+  "source_artifact_sha256": {
+    "confirmation_proposal": "6ec7dd0c6460f3b5d626301b8bebe9dff7ff8d862eb50ef7eee0b2141b257f3b",
+    "confirmation_truth": "6a55750b6de0b6236335f7e567a92877806bb019e622bedec813a12286e3d4f6",
+    "development_proposal": "35b5b9bfe71119eda1f363869a96f70b234815f2f6eaca1a3d8bc1d5f1910a5a",
+    "development_truth": "f00206f61747133d596dfecc5b0c1264511bd2357a3396a1fca0214eaea3e044"
+  },
+  "source_identity": {
+    "source_commit": "9016afa05e5c1e691e95875f3151b4e57eeb1638",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "source_score_id": "G2_KBE_1",
+  "status": "replication_method_metrics_seeds_frozen_before_replication_truth",
+  "truth_pairs_per_action_cell": 1024,
+  "truth_seed_ranges": [
+    {
+      "base_seed": 202635000000,
+      "last_seed": 202635001023,
+      "n_pairs": 1024,
+      "physical_cell_id": "gproc_100__transport_100"
+    },
+    {
+      "base_seed": 202635010000,
+      "last_seed": 202635011023,
+      "n_pairs": 1024,
+      "physical_cell_id": "gproc_110__transport_115"
+    },
+    {
+      "base_seed": 202635020000,
+      "last_seed": 202635021023,
+      "n_pairs": 1024,
+      "physical_cell_id": "gproc_100__transport_115"
+    },
+    {
+      "base_seed": 202635030000,
+      "last_seed": 202635031023,
+      "n_pairs": 1024,
+      "physical_cell_id": "gproc_110__transport_100"
+    }
+  ],
+  "within_backbone_tie_break": [
+    "lower_normalized_cost",
+    "action_id"
+  ]
+}

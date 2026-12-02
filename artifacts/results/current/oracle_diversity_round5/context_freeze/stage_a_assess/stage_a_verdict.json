@@ -1,0 +1,154 @@
+{
+  "buffer_monotonicity_required": false,
+  "context_set_verdict": {
+    "buffer_monotonicity_required": false,
+    "context_count": 8,
+    "distinct_practical_reporting_action_count": 2,
+    "eligible": true,
+    "expected_family_counts": {
+      "machine": 4,
+      "transport": 4
+    },
+    "family_counts": {
+      "machine": 4,
+      "transport": 4
+    },
+    "minimum_deadline_separation_min": 8.0,
+    "physical_cell_count": 4,
+    "practical_reporting_action_counts": {
+      "agv_plus_1": 4,
+      "g_machine_plus_1": 4
+    },
+    "reasons": [],
+    "same_trace_practical_action_switch_count": 0,
+    "same_trace_practical_action_switch_quota_required": false,
+    "schema_version": "oracle-round5-context-set-verdict-v1",
+    "selected_context_ids": [
+      "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002"
+    ],
+    "selected_rows_sha256": "5ae39c4cff0d15bddfbfb918684db4ee7b96435de92fb4422ef9f75b522b822e"
+  },
+  "gate_lowered": false,
+  "manuscript_replacement_authorized": false,
+  "protocol_freeze_sha256": "9aa323a2d038bdb02a088f263fea7079b190bec4c4c26355f11465b8a36393aa",
+  "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+  "raw_exact_id_drift_count": 0,
+  "reasons": [],
+  "replication_audits": [
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+    }
+  ],
+  "same_exact_buffer_id_required": false,
+  "schema_version": "oracle-round5-stage-verdict-v1",
+  "seed_extension_used": false,
+  "source_commit": "9281b99517d750a8d72e5aedc249db9111db4d88",
+  "stage": "stage-a",
+  "stage_a_assessments_sha256": "9f6c9377d15e4a1af2af1a2941643e81be790c71cf3b603b0925791a4d00ab92",
+  "stage_a_verdict_sha256": "13881c1ee51f76abad2c950ad541dc609b625b6954a58e24c987497bca9315b3",
+  "status": "qualified_stage_a"
+}

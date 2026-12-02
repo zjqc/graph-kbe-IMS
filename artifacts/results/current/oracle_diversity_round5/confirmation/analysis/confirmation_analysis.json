@@ -1,0 +1,17 @@
+{
+  "additional_truth_simulation_count": 0,
+  "confirmation_analysis_sha256": "9599a97eb7ec4f6cb37cf329c1c64ab35ee9773392d02f051699293e7e79ec56",
+  "confirmation_assessments_sha256": "74a9ae170dec49388d639e7decec419461cee9c10d39c68e9dee8fdbbd695b06",
+  "confirmation_method_evaluation_sha256": "436ce7a48b247c1d8a255f5f1f30ef6b369cbee2c0779b26ff7af5b5fee6238c",
+  "context_freeze_sha256": "aba6ba88df34fbdcc70bdf66f0b55dfed0915927fd044951cd0598b999f4db78",
+  "descriptive_intervals_sha256": "40b44d5ffc9eccad0d7b4e99e75da7315004fb2ce1330a0abcc6c0967770931f",
+  "matrix_summary_sha256": "b6cf3ce0d18be4bf1f50ffd6fd372327929e607acf90e8683b040eabc497a4fc",
+  "method_freeze_sha256": "a45bedb74ea508420605c2bf7bc5a647c0c24c6a3443d200e3fdd8de4ab31308",
+  "proposal_artifact_sha256": "d8f426e048789165cc6c861bedbb55ac2c5a241fdab7fb0c02e53d03bf2179aa",
+  "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+  "publication_gate_sha256": "03e7678a80627830e758af696e302c83e9f609ac3d41d7bff11189ca7b3efba1",
+  "publication_replacement_authorized": true,
+  "schema_version": "oracle-round5-confirmation-analysis-v1",
+  "source_commit": "c6af3ec29071ef08cd29c1bd27db6275e4322536",
+  "status": "confirmation_pass"
+}

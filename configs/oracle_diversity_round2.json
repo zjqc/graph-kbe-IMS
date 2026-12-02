@@ -1,0 +1,539 @@
+{
+  "schema_version": "oracle-diversity-protocol-round2",
+  "status": "preflight_round2_design_approved_before_new_truth",
+  "result_namespace": "oracle_diversity_round2",
+  "result_roots": {
+    "run_root": "artifacts/runs/oracle_diversity_round2",
+    "current_root": "artifacts/results/current/oracle_diversity_round2"
+  },
+  "lineage": {
+    "supersedes_schema_version": "oracle-diversity-protocol-v1",
+    "round1_protocol_path": "configs/oracle_diversity.json",
+    "round1_protocol_file_sha256": "c7b385a7feadbd8b3d0054c98fd504f93b1f0a568ea8c9e0ec6c6a9396590ed8",
+    "round1_grid_r002_qualification_matrix_summary_path": "artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/qualification_matrix_summary.json",
+    "round1_grid_r002_qualification_matrix_summary_file_sha256": "79d33dd3e26e586cb5f7efb83fcfecc63a00a500c93567dcf107438fdcb81b78",
+    "round1_grid_r002_matrix_summary_sha256": "07c0f2fed1dbf9dfdb8387784d08734e7e7daf7b6464c3bc4100ee142f9df723",
+    "round1_grid_r002_matrix_identity_sha256": "16b364e779074b820f8ec78735ad7f11e3375f1d24eec6fa564993d45833f6f4",
+    "round1_grid_r002_scientific_sha256": "ee63197eddc2a0f6a04d7e27b97d9ad7a6e54e55f39dbc01c20c7b79e7579ee7",
+    "round1_buffer_r008_diagnostic_matrix_summary_path": "artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_matrix_summary.json",
+    "round1_buffer_r008_diagnostic_matrix_summary_file_sha256": "0073e409ccf3335675946837446e152d813059b85e0cf731c543a92a799f99a0",
+    "round1_buffer_r008_diagnostic_summary_path": "artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_summary.json",
+    "round1_buffer_r008_diagnostic_summary_file_sha256": "95b73be562786686171942a04116dcfb0f83dba96166c4247cebe0c0157188e3",
+    "round1_buffer_r008_design_sha256": "b55de2840d247fd3e0aa76d02a7eaa465afc6dec4b01c2e22d94380c26a1da1b",
+    "round1_buffer_r008_matrix_summary_sha256": "fe214ed62bbb9bfd095c82e6f06afd2bc59d7407be4d5420f9337c45c3c3b419",
+    "round1_buffer_r008_matrix_identity_sha256": "38d4bd0d1f18333e1c02aca6e7d514952f96f8217c3e22d00969283ab741cc65",
+    "round1_buffer_r008_scientific_sha256": "69e92f7e0b53d5f761aae8e50a4405171f212961e66b5b890fb1008904306dab",
+    "round1_buffer_r008_summary_sha256": "72968c4ea0d20863c2a7649aa5da87788c07525dad531ad7c4fb16bad7d4555b",
+    "round1_deadline_switch_pilot_r002_diagnostic_design_path": "artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_design.json",
+    "round1_deadline_switch_pilot_r002_diagnostic_design_file_sha256": "20fa7f7d59e3ed6658e462f2cdfa04df2d15d724123b991998deb5d58ccee1ae",
+    "round1_deadline_switch_pilot_r002_diagnostic_matrix_summary_path": "artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_matrix_summary.json",
+    "round1_deadline_switch_pilot_r002_diagnostic_matrix_summary_file_sha256": "6f1c2140b75401c5b337a78c72d89874cf0feb5d8caaeee6925881d475598b79",
+    "round1_deadline_switch_pilot_r002_diagnostic_summary_path": "artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_summary.json",
+    "round1_deadline_switch_pilot_r002_diagnostic_summary_file_sha256": "3445ede5ab58ad750d29ef35178c5458c998f9ab1545fa822889415eadd41d10",
+    "round1_deadline_switch_pilot_r002_design_sha256": "82935ac24014ebb25721a286e12dca04035ce1239015a8956eae55fca625c0e1",
+    "round1_deadline_switch_pilot_r002_matrix_summary_sha256": "51a6800a81aec84b9d0e80b19610b07beeb19def78ddae7e1847d47267bc676a",
+    "round1_deadline_switch_pilot_r002_matrix_identity_sha256": "5d61c7c8e00b740c714cc50d4a8df04409e7cdf58df300e1f58ed34cb0576bc0",
+    "round1_deadline_switch_pilot_r002_scientific_sha256": "982d37fdf4d334e818bbbfc829327e9ae9a2b4028b00ffa28bb650c37efe1a9f",
+    "round1_deadline_switch_pilot_r002_summary_sha256": "1920468f579af401cad571926bb1bb6bf4ecb1fcf4dbb06dafc84f7bf233a68e"
+  },
+  "sources": {
+    "catalog_spec_path": "configs/budgeted_engineering_action_catalog.json",
+    "catalog_spec_file_sha256": "64350208f932cdccac0bb76ccb6dd9b3e4a65199950134ec8dfaabac12917778",
+    "catalog_variant_id": "budgeted_integer_under_100",
+    "graph_protocol_path": "configs/full_state_graph_kbe_preregistration.json",
+    "graph_protocol_file_sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e",
+    "design_spec_path": "docs/design/2026-08-12-oracle-diversity-round2-design.md",
+    "design_spec_file_sha256": "331a796ad1eddc3d37f344fd04c4e798fbd78b1d750433931d28ad5f68bd503c"
+  },
+  "primary_estimand": {
+    "budget_level": 1.0,
+    "expected_action_count": 18,
+    "truth_oracle_id_semantics": "exact_action_id",
+    "mechanism_family_role": "selection_quota_and_reporting_only",
+    "structural_maximality_role": "dominance_audit_not_eligibility_gate",
+    "exact_id_drift_required_for_family_diversity": true,
+    "frozen_signature_family_map": {
+      "G_machine": "machine",
+      "AGV": "transport",
+      "AGV+G_input_buffer": "transport",
+      "G_input_buffer": "buffer",
+      "D_output_buffer": "buffer",
+      "G_input_buffer+D_output_buffer": "buffer"
+    },
+    "tie_break": [
+      "lower_normalized_cost",
+      "action_id"
+    ],
+    "tie_break_never_establishes_eligibility": true
+  },
+  "context_development": {
+    "grid_version": 1,
+    "formal_grid_limit_per_major_version": 1,
+    "physical_cells": [
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv128",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.28,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv132",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.32,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv136",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.36,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv140",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.4,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr075_tcv128",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.75,
+          "transport_cv_multiplier": 1.28,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr075_tcv132",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.75,
+          "transport_cv_multiplier": 1.32,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr075_tcv136",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.75,
+          "transport_cv_multiplier": 1.36,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr075_tcv140",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.75,
+          "transport_cv_multiplier": 1.4,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr076_tcv128",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.76,
+          "transport_cv_multiplier": 1.28,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr076_tcv132",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.76,
+          "transport_cv_multiplier": 1.32,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr076_tcv136",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.76,
+          "transport_cv_multiplier": 1.36,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr076_tcv140",
+        "cell_role": "transition_grid",
+        "base_case": "mini_terminal_g",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.76,
+          "transport_cv_multiplier": 1.4,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        }
+      },
+      {
+        "physical_cell_id": "variant2_buffer_dmean055_fixedsd1875",
+        "cell_role": "buffer_discriminating",
+        "base_case": "mini_buffer_propagation",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "machines_per_stage": {
+            "T": 5,
+            "M": 5,
+            "D": 6,
+            "G": 6
+          },
+          "agv_count": 6,
+          "buffer_in_capacity": {
+            "G": 2
+          },
+          "buffer_out_capacity": {
+            "D": 1
+          },
+          "demand_multiplier": 1.0,
+          "release_window_min": 50.0,
+          "process_time_stages": {
+            "G": {
+              "mean_multiplier": 1.0,
+              "sd_multiplier": 0.5
+            },
+            "D": {
+              "mean_multiplier": 0.55,
+              "absolute_sd_multiplier_from_base": 1.875
+            }
+          },
+          "transport_time_multiplier": 1.0
+        }
+      },
+      {
+        "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+        "cell_role": "buffer_discriminating",
+        "base_case": "mini_buffer_propagation",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "machines_per_stage": {
+            "T": 5,
+            "M": 5,
+            "D": 6,
+            "G": 6
+          },
+          "agv_count": 6,
+          "buffer_in_capacity": {
+            "G": 2
+          },
+          "buffer_out_capacity": {
+            "D": 1
+          },
+          "demand_multiplier": 1.0,
+          "release_window_min": 50.0,
+          "process_time_stages": {
+            "G": {
+              "mean_multiplier": 1.0,
+              "sd_multiplier": 0.5
+            },
+            "D": {
+              "mean_multiplier": 0.65,
+              "absolute_sd_multiplier_from_base": 1.875
+            }
+          },
+          "transport_time_multiplier": 1.0
+        }
+      },
+      {
+        "physical_cell_id": "variant2_buffer_dmean075_fixedsd1875",
+        "cell_role": "buffer_discriminating",
+        "base_case": "mini_buffer_propagation",
+        "deadline_rule": "all_midpoints_between_adjacent_unique_lateness_values",
+        "deadline_contexts_min": [],
+        "overrides": {
+          "machines_per_stage": {
+            "T": 5,
+            "M": 5,
+            "D": 6,
+            "G": 6
+          },
+          "agv_count": 6,
+          "buffer_in_capacity": {
+            "G": 2
+          },
+          "buffer_out_capacity": {
+            "D": 1
+          },
+          "demand_multiplier": 1.0,
+          "release_window_min": 50.0,
+          "process_time_stages": {
+            "G": {
+              "mean_multiplier": 1.0,
+              "sd_multiplier": 0.5
+            },
+            "D": {
+              "mean_multiplier": 0.75,
+              "absolute_sd_multiplier_from_base": 1.875
+            }
+          },
+          "transport_time_multiplier": 1.0
+        }
+      }
+    ]
+  },
+  "context_gate": {
+    "required_family_ids": [
+      "machine",
+      "transport",
+      "buffer"
+    ],
+    "context_count": 8,
+    "physical_cell_count": 4,
+    "contexts_per_physical_cell": 2,
+    "minimum_deadline_separation_min": 8.0,
+    "minimum_same_trace_oracle_switch_count": 2,
+    "minimum_family_frequency": 2,
+    "maximum_family_frequency": 4,
+    "pooled_baseline_success_min": 0.1,
+    "pooled_baseline_success_max": 0.9,
+    "split_baseline_success_min": 0.05,
+    "split_baseline_success_max": 0.95,
+    "pooled_oracle_uplift_min": 0.05,
+    "pooled_oracle_margin_min": 0.04,
+    "split_oracle_margin_min": 0.02
+  },
+  "buffer_discriminating_branch": {
+    "stage_a_pairs_per_action_cell": 128,
+    "stage_b_pairs_per_action_cell": 256,
+    "d_process_mean_multiplier": [
+      0.55,
+      0.65,
+      0.75
+    ],
+    "d_process_absolute_sd_multiplier_from_base": 1.875,
+    "go_condition": "adjacent_D_mean_levels_same_exact_buffer_oracle_and_original_pooled_split_gates_pass",
+    "stage_a_preliminary_selection_after_buffer_go": {
+      "requires_complete_eight_context_selection": true,
+      "selected_physical_cell_count": 4,
+      "contexts_per_selected_cell": 2,
+      "must_include_replicated_adjacent_buffer_evidence": true,
+      "freeze_fields_before_stage_b": [
+        "physical_cell_id",
+        "due_shift_min",
+        "oracle_action_id",
+        "split_oracle_action_ids",
+        "oracle_mechanism_family"
+      ]
+    },
+    "stage_b_complete_replication": {
+      "scope": "all_four_preliminarily_selected_physical_cells_full18_x_256",
+      "recensor_scope": "only_eight_frozen_stage_a_deadlines",
+      "requires_disjoint_stage_a_seeds": true,
+      "requires_unchanged_exact_oracle_action_id": true,
+      "requires_unchanged_split_oracle_action_ids": true,
+      "requires_original_context_gates_for_all_eight": true,
+      "requires_selector_metrics_reproduced": true,
+      "any_drift_policy": "no_go_no_context_freeze",
+      "context_freeze_after": "stage_b_complete_replication_only"
+    },
+    "no_go_policy": "no_lowered_gates_no_same_partition_seed_extension_no_manuscript_replacement"
+  },
+  "runtime": {
+    "truth_worker_plan": {
+      "worker_slots": 48,
+      "outer_action_units": 12,
+      "inner_workers_per_unit": 4,
+      "native_threads_per_worker": 1
+    }
+  },
+  "sampling": {
+    "seed_stride": 10000,
+    "seed_roots": {
+      "context_scout": 202800000000,
+      "context_qualification": 202801000000,
+      "method_proposal": 202802000000,
+      "method_truth": 202803000000,
+      "confirmation_proposal": 202804000000,
+      "confirmation_truth": 202805000000,
+      "bootstrap": 202806000000,
+      "seeded_random": 202807000000
+    },
+    "pairs_per_action_cell": {
+      "context_scout": 128,
+      "context_qualification": 256,
+      "method_proposal": 64,
+      "method_truth": 512,
+      "confirmation_proposal": 64,
+      "confirmation_truth": 1024,
+      "bootstrap": 20000,
+      "seeded_random": 1000
+    },
+    "historical_seed_ranges": [
+      {
+        "range_id": "prospective_design_proposal",
+        "start": 202620000000,
+        "stop": 202621000000
+      },
+      {
+        "range_id": "prospective_design_truth",
+        "start": 202621000000,
+        "stop": 202622000000
+      },
+      {
+        "range_id": "budgeted_runtime_through_random",
+        "start": 202629000000,
+        "stop": 202635000000
+      },
+      {
+        "range_id": "oracle_v1_context_scout",
+        "start": 202640000000,
+        "stop": 202641000000
+      },
+      {
+        "range_id": "oracle_v1_context_qualification",
+        "start": 202650000000,
+        "stop": 202652000000
+      },
+      {
+        "range_id": "oracle_v1_diagnostics_reserved",
+        "start": 202720000000,
+        "stop": 202730000000
+      }
+    ]
+  },
+  "method_gate": {
+    "proposal_unit_count": 8,
+    "truth_unit_count": 4,
+    "truth_unit_semantics": "physical_cell_level_truth_for_eight_frozen_context_proposals",
+    "minimum_exact_top1_matches": 6,
+    "minimum_macro_family_recall": 1.0,
+    "minimum_top3_contains_oracle": 7,
+    "minimum_mean_ndcg_at_5": 0.85,
+    "maximum_mean_uplift_regret": 0.03
+  },
+  "confirmation": {
+    "fixed_look_count": 1,
+    "adaptive_sample_size_allowed": false,
+    "context_reselection_allowed": false,
+    "method_retuning_allowed": false,
+    "proposal_unit_count": 8,
+    "truth_unit_count": 4,
+    "truth_unit_semantics": "physical_cell_level_truth_for_eight_frozen_context_proposals"
+  },
+  "publication": {
+    "replacement_requires_all_confirmation_gates": true,
+    "old_results_may_not_enter_current_main_body_after_better_round2_result": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "additional_action_des_trajectories": 0,
+  "design_sha256": "ee6766ffdf4b344a4cd7f5187f5da0e41cd5f6c48adb62be5246376e92eb4ef1",
+  "outputs": {
+    "e1_by_batch.csv": "86f6c8e0735c8febbc24468e4c2e216296aac2fc0da59726a6c1e5ab97be71eb",
+    "e1_summary.csv": "e36ccf98d29b1fb7f2e172d69b3368a5270019bad01f55f83bede8a3d97ab7cb",
+    "e1_training_time.csv": "78ca7a6eb56bc54e78aaf99621f141787de82b6cd2ec66dd1a428286872d5f3f"
+  },
+  "paired_truth_sha256": "4b6e84da1a1d1db6a6b0db113686f6f4f58408764ab1470fe7d97a74231fe75b",
+  "passed": true,
+  "phase": "e1",
+  "proposal_sha256": "8f5b99d1077705c0bc3545cb7175b04248dce7c2fe9804c5b5661bbc6dc696a6",
+  "reference_des_trajectories_reused": 110592,
+  "refit_ranking_freeze_sha256": {
+    "far_capacity": "81b81550813b448b473e3019000407099f776a59015ec75ebf846705e68746cd",
+    "split_grinding_adjacent": "cace17cc5a75a96ce6bdc937190d7528efa96be2acf3d76c7fc7dc10a1a7345b",
+    "split_grinding_separate": "651d5263b127a1f5a52f1520b1985521463b6c7b8ac3630e2542bb2cdce571e5"
+  }
+}

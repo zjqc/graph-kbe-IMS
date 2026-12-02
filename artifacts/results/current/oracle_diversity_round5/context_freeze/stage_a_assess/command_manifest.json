@@ -1,0 +1,10 @@
+{
+  "command": {
+    "additional_truth_simulation_count": 0,
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "source_commit": "9281b99517d750a8d72e5aedc249db9111db4d88",
+    "stage": "stage-a-assess"
+  },
+  "command_manifest_sha256": "fc91fbad5267e939a65f9715bce242b6e7ed1dffd7efa407dda28873f42eef45",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

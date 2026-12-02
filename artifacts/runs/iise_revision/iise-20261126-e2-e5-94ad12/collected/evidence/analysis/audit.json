@@ -1,0 +1,20 @@
+{
+  "additional_action_des_trajectories": 0,
+  "design_sha256": "fd59ce4aa5767104278301a5368ebfac405048a3bc90c058d08843fa76d7ed07",
+  "outputs": {
+    "e2_by_batch.csv": "b8304dc6e82de6cd3646dcf2d548c727d3025e35a9f25744c34c615dfffeffd7",
+    "e2_summary.csv": "53904e7f77f970e760ba94db4b42efe97550018dc6db5ae029ee53d979614dcd",
+    "e3_by_context.csv": "3ddd91104fcd90f475aa48c920191046ce7a9e84fafb767896739a24e6bf4844",
+    "e3_rankings.csv": "a26a6b715233638372b0f5d6d7f1859772cdfcfc1bc8def97217e12159af9dc1",
+    "e3_summary.csv": "02c40f58d86d87db1dd65b33f60fe5faa1d64a29b0a1d4d4fe552fdd85990264",
+    "e4_throughput.csv": "0713b402b1bdb846b703f47659f987874443c71941361e19e4176a9a1fe379c0",
+    "e5_screening_wall_time.csv": "05b0bc26b5aebe332f78a2da38b7a48dfb4318d5f533a0922124643301d71dcc",
+    "e5_wall_time_summary.csv": "24dfdf6d7c691c149e4a0b7197f52d2a7b237b9d6dfc87d541e398f28acca040"
+  },
+  "paired_truth_sha256": "4b6e84da1a1d1db6a6b0db113686f6f4f58408764ab1470fe7d97a74231fe75b",
+  "passed": true,
+  "phase": "e2-e5",
+  "proposal_sha256": "8f5b99d1077705c0bc3545cb7175b04248dce7c2fe9804c5b5661bbc6dc696a6",
+  "reference_des_trajectories_reused": 110592,
+  "refit_ranking_freeze_sha256": {}
+}

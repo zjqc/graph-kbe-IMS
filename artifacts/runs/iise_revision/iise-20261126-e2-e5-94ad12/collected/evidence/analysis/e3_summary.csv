@@ -1,0 +1,3 @@
+method_id,mechanism_family_match_count,practical_top1_match_count,raw_exact_top1_match_count,top3_practical_coverage_count,macro_family_recall,mean_ndcg_at_5,mean_uplift_regret,maximum_uplift_regret,machine_recall,transport_recall
+static_workload,8,8,8,8,1.0,0.9779464696053868,0.0,0.0,1.0,1.0
+G2_KBE_1,8,8,4,8,1.0,0.9760728322966599,0.0,0.0,1.0,1.0

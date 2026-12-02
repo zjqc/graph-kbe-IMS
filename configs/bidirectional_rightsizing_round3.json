@@ -1,0 +1,216 @@
+{
+  "schema_version": "bidirectional-rightsizing-protocol-round3",
+  "status": "frozen_after_development_before_validation_outcomes",
+  "scope": {
+    "domain": "synthetic_four_stage_acyclic_manufacturing_island",
+    "case_role": "compact_market_downturn_companion_precision_replication",
+    "action_domain": "terminal_G_machine_and_shared_AGV_atomic_modules_only",
+    "catalog_complete_relative_to_declared_grammar": true,
+    "buffer_removal_in_scope": false,
+    "graph_kbe_negative_transform_in_scope": true,
+    "real_plant_feasibility_verified": false
+  },
+  "chronology": {
+    "development_pilot_role": "case_and_path_selection_only",
+    "development_seed_namespace": "2027100000 + 10000*round_index + pair_index_minus_one",
+    "development_vectors_poolable_with_validation": false,
+    "validation_outcomes_opened": false,
+    "post_validation_retuning_allowed": false,
+    "failed_or_unresolved_validation_retained": true,
+    "development_evidence": {
+      "status": "retrospective_reproduction_of_development_pilot",
+      "claim_role": "case_and_path_selection_only_not_confirmation",
+      "pairs_per_action_round": 64,
+      "seed_formula": "2027100000 + 10000*round_index + pair_index_minus_one",
+      "files": [
+        "artifacts/results/current/bidirectional_rightsizing/development_pilot/development_pilot.json",
+        "artifacts/results/current/bidirectional_rightsizing/development_pilot/development_success_vectors.npz"
+      ]
+    }
+  },
+  "case": {
+    "base_case_id": "mini_buffer_propagation",
+    "profile": "validation",
+    "replicate": 0,
+    "due_shift_min": -8.0,
+    "demand_counts": {
+      "A": 4,
+      "B": 5,
+      "C": 4,
+      "D": 5,
+      "E": 4
+    },
+    "fixed_machines_per_stage": {
+      "T": 3,
+      "M": 3,
+      "D": 3
+    },
+    "buffer_in_capacity": {
+      "T": 6,
+      "M": 5,
+      "D": 5,
+      "G": 4
+    },
+    "buffer_out_capacity": {
+      "T": 3,
+      "M": 3,
+      "D": 3,
+      "G": 999999
+    }
+  },
+  "hard_constraints": {
+    "decision_epoch": "between_production_horizons_with_zero_wip_and_idle_resources",
+    "atomic_single_module_only": true,
+    "minimum_g_machines": 1,
+    "maximum_g_machines": 4,
+    "minimum_agv_count": 1,
+    "maximum_agv_count": 4,
+    "layout_unchanged": true,
+    "control_policy_unchanged": true,
+    "safety_scope": "synthetic_integer_resource_bounds_only"
+  },
+  "action_grammar": {
+    "expected_action_ids": [
+      "no_action",
+      "g_machine_plus_1",
+      "g_machine_minus_1",
+      "agv_plus_1",
+      "agv_minus_1"
+    ],
+    "g_machine": {
+      "module_step": 1,
+      "expansion_net_cost": 1.0,
+      "released_capacity_value": 1.0,
+      "contraction_transition_fraction": 0.1,
+      "contraction_net_cost": -0.9
+    },
+    "agv": {
+      "module_step": 1,
+      "expansion_net_cost": 0.9,
+      "released_capacity_value": 0.9,
+      "contraction_transition_fraction": 0.1,
+      "contraction_net_cost": -0.81
+    }
+  },
+  "graph_kbe_negative_transform": {
+    "schema_version": "signed-graph-kbe-transform-v1",
+    "status": "frozen_outcome_blind",
+    "score_role": "proposal_only_not_effect_estimator",
+    "catalog_generation": "no_action_plus_signed_atomic_module_per_declared_resource_node",
+    "hard_transform_rules": [
+      "integer_bounds",
+      "atomic_single_module",
+      "zero_wip_idle_decision_epoch",
+      "layout_unchanged",
+      "control_policy_unchanged"
+    ],
+    "resource_nodes": [
+      {
+        "resource_key": "g_machines",
+        "node_id": "terminal_G_machine",
+        "resource_family": "machine",
+        "grammar_key": "g_machine",
+        "workload_units_per_job": 1.0
+      },
+      {
+        "resource_key": "agv_count",
+        "node_id": "shared_AGV",
+        "resource_family": "transport",
+        "grammar_key": "agv",
+        "workload_units_per_job": 3.0
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "round_index": 0,
+      "round_id": "validation_initial_downturn",
+      "baseline_resources": {
+        "g_machines": 3,
+        "agv_count": 3
+      },
+      "expected_decision": "g_machine_minus_1"
+    },
+    {
+      "round_index": 1,
+      "round_id": "round2_after_machine_contraction",
+      "baseline_resources": {
+        "g_machines": 2,
+        "agv_count": 3
+      },
+      "expected_decision": "agv_minus_1"
+    },
+    {
+      "round_index": 2,
+      "round_id": "round3_after_transport_contraction",
+      "baseline_resources": {
+        "g_machines": 2,
+        "agv_count": 2
+      },
+      "expected_decision": "no_action"
+    }
+  ],
+  "expected_decision_path": [
+    "g_machine_minus_1",
+    "agv_minus_1",
+    "no_action"
+  ],
+  "sampling": {
+    "validation_replicates": 2,
+    "pairs_per_action_round": 2048,
+    "fixed_look_count": 1,
+    "simultaneous_scope_count": 6,
+    "global_alpha": 0.05,
+    "paired_all_action_pairs_family_alpha": 0.025,
+    "absolute_service_family_alpha": 0.025,
+    "validation_seed_formula": "202741000000 + 1000000*replicate_index + 10000*round_index + pair_index",
+    "pair_index_origin": 1
+  },
+  "precision": {
+    "primary_bound": "exact_paired_discordance_clopper_pearson_bonferroni",
+    "target_all_tie_radius": 0.005,
+    "reference_round2_pairs_per_action_round": 256,
+    "reference_round2_all_tie_radius": 0.035184541997912246,
+    "interpretation": "resolution diagnostic for the frozen paired-discordance family, not a universal maximum interval width"
+  },
+  "context_contract": {
+    "reference_protocol": "round2",
+    "context_configuration_changed": false,
+    "context_mutations_allowed": [
+      "analysis.n_rep",
+      "execution"
+    ],
+    "context_comparison": "normalize simulator configs after removing analysis, execution, and action identity metadata"
+  },
+  "economics": {
+    "business_value_per_success_probability": 10.0,
+    "cost_scale": 1.0,
+    "minimum_contraction_success_probability": 0.95,
+    "probability_equivalent_regret_tolerance": 0.03,
+    "currency_claim_authorized": false,
+    "cost_units": "normalized_net_lifecycle_units"
+  },
+  "runtime": {
+    "n_jobs": 48,
+    "chunk_size": 32,
+    "max_pending_chunks": 96,
+    "show_progress": true,
+    "log_every_sec": 30.0,
+    "fallback_to_serial": false,
+    "native_threads_per_worker": 1,
+    "logical_cpu_count_expected": 56,
+    "reserved_logical_cpus": 8
+  },
+  "artifact_contract": {
+    "runtime_root": "artifacts/runs/bidirectional_rightsizing/round3",
+    "evidence_root": "artifacts/results/current/bidirectional_rightsizing_round3",
+    "raw_vectors_allow_pickle": false,
+    "required_files": [
+      "protocol_freeze.json",
+      "validation_results.json",
+      "case_gate.json",
+      "case_summary.md",
+      "sha256_manifest.json"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+# Preserve exact bytes across checkouts: several frozen protocols and result
+# manifests authenticate file content by SHA-256.
+* -text
+
+# Result manifests hash exact bytes; never rewrite line endings in this tree.
+configs/engineering_action_catalog.json -text
+artifacts/results/current/prospective_design/frozen_proposals/proposal_results.json -text
+artifacts/results/current/prospective_design/paired_truth/truth_results.json -text
+artifacts/results/current/prospective_design/prospective_analysis/prospective_analysis.json -text
+configs/budgeted_engineering_action_catalog.json -text
+artifacts/results/current/budgeted_action_ranking/** -text whitespace=cr-at-eol
+artifacts/results/current/budgeted_action_ranking/**/recovery_evidence/*.log whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+
+# Oracle round3 protocols authenticate these exact bytes across checkouts.
+configs/oracle_diversity_round3.json -text
+artifacts/results/current/oracle_diversity_round3/development/** -text
+
+# Oracle round5 authenticates these exact source bytes across platform checkouts.
+configs/oracle_diversity.json -text
+configs/oracle_diversity_round2.json -text
+configs/oracle_diversity_round4.json -text
+artifacts/results/current/oracle_diversity_round4/development/development_context_freeze.json -text
+artifacts/results/current/oracle_diversity_round4/development/build_round4_development_package.py -text
+artifacts/results/current/oracle_diversity_round4/development/machine_pressure_pilot_r001.py -text
+artifacts/results/current/oracle_diversity_round4/development/round4_rounded_candidate_probe.py -text
+artifacts/results/current/oracle_diversity_round4/development/selected_raw_vector_manifest.json -text
+artifacts/results/current/oracle_diversity_round4/development/transport_pressure_pilot_r001.py -text
+artifacts/results/current/oracle_diversity_round5/development/build_round5_development_package.py -text
+artifacts/results/current/oracle_diversity_round5/development/round5_second_machine_rounded_probe.py -text
+artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/assessments.json -text whitespace=cr-at-eol
+
+# The successor protocol authenticates this fixed-epoch CRLF source by exact bytes.
+artifacts/runs/main/full_state_graph_kbe/development/model_selection/candidate_reports.json -text whitespace=cr-at-eol

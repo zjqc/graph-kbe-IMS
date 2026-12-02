@@ -1,0 +1,34 @@
+{
+  "baseline_service_bracket": null,
+  "catalog_service_bracket": [
+    31,
+    32
+  ],
+  "completed_simulations_verified": 405504,
+  "confidence_method": "Joint exact 95% bands across all loads and actions; separate approximate 95% throughput family",
+  "design_sha256": "a0ac33338b13c800fc4ff1e79bc099d93ddd448c21e3ed3c42af610b15159ae0",
+  "outputs": {
+    "load_grid.csv": "a25314006b09d98c6d4f39d6d77fe2d44ccf46836d2fd7250c6a28b63c62d148",
+    "screening_by_load.csv": "78ba0fa067c41aa7f6e590707a6bb82f259c27c3da01349b993bb203bdac4721",
+    "success_by_action.csv": "b05c76098f70bdf610b34c925948f15d00c24a1785684433bddd883534c97161",
+    "throughput_by_action.csv": "e8c557f13b0e84c9d5b619a557f55940b5164ecde8bc805d39c6d02615bfdee5"
+  },
+  "paired_paths_per_action_per_load": 4096,
+  "passed": true,
+  "release_totals": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "screening_tolerance": 0.02,
+  "service_reference": 0.95,
+  "transfer_audit_sha256": "fd51009af3ab1a4674337b607c23d72df07e3598a987411b27da7526f3cf9496"
+}

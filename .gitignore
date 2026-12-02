@@ -1,0 +1,18 @@
+# Python caches and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# OS and editor residue
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Regenerable figure outputs (rebuilt by scripts/figures/build_all_figures.py)
+figures/generated/

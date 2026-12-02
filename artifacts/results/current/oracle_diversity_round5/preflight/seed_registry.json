@@ -1,0 +1,48 @@
+{
+  "ranges": [
+    {
+      "range_id": "context_qualification",
+      "start": 202930000000,
+      "stop": 202931000000
+    },
+    {
+      "range_id": "context_replication",
+      "start": 202931000000,
+      "stop": 202932000000
+    },
+    {
+      "range_id": "method_proposal",
+      "start": 202932000000,
+      "stop": 202933000000
+    },
+    {
+      "range_id": "method_truth",
+      "start": 202933000000,
+      "stop": 202934000000
+    },
+    {
+      "range_id": "confirmation_proposal",
+      "start": 202934000000,
+      "stop": 202935000000
+    },
+    {
+      "range_id": "confirmation_truth",
+      "start": 202935000000,
+      "stop": 202936000000
+    },
+    {
+      "range_id": "bootstrap",
+      "start": 202936000000,
+      "stop": 202937000000
+    },
+    {
+      "range_id": "seeded_random",
+      "start": 202937000000,
+      "stop": 202938000000
+    }
+  ],
+  "schema_version": "oracle-round5-seed-registry-v1",
+  "seed_registry_artifact_sha256": "c4512f3410f53449e914d8fd34a799cf842ecfbcc791b03655b735afa38cd3dc",
+  "seed_registry_sha256": "5b1c2da5e99ee5d0ef029586b5b17a4b8156f8ac9400b9ab0c964599092ce87a",
+  "seed_stride": 10000
+}

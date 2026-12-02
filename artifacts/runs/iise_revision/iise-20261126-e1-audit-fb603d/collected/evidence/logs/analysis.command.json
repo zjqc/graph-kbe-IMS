@@ -1,0 +1,29 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_followup",
+                      "e1",
+                      "--design",
+                      "configs/iise_revision_followup.json",
+                      "--transfer-design",
+                      "configs/iise_revision_transfer.json",
+                      "--sensitivity-design",
+                      "configs/iise_revision_sensitivity.json",
+                      "--proposal-run",
+                      "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+                      "--des-run",
+                      "C:/Users/dell/makespan-doob-h-remote/iise-20261125-des-3ace99",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261126-e1-audit-fb603d/analysis",
+                      "--refit-root",
+                      "far_capacity=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-far-fb603d/refit",
+                      "--refit-root",
+                      "split_grinding_adjacent=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-adj-fb603d/refit",
+                      "--refit-root",
+                      "split_grinding_separate=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-sep-fb603d/refit"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261126-e1-audit-fb603d\\workspace",
+    "start_utc":  "2026-11-26T16:48:49.0267942Z",
+    "job_file_sha256":  "fc53ca887c875574b06b211a6b2ea639a2ca921b998651c9464962c07e103d11"
+}

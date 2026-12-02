@@ -1,0 +1,14 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "pytest",
+                      "-q",
+                      "-p",
+                      "no:cacheprovider",
+                      "tests/test_iise_revision_designs.py"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-dense-gate-07b31e\\workspace",
+    "start_utc":  "2026-11-28T08:10:33.2727069Z",
+    "job_file_sha256":  "e8b0934fb63ae3abd8896af0b27e15e4d6418e50b9911774d1af5b6fea1dabbc"
+}

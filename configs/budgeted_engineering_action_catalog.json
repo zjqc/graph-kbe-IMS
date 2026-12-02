@@ -1,0 +1,148 @@
+{
+  "schema_version": "budgeted-engineering-action-catalog-contract-v1",
+  "status": "prospective_catalog_catalog_design_approved",
+  "scope": {
+    "domain": "synthetic_manufacturing_island_case",
+    "evidence_mode": "catalog_prospective_catalog_preflight",
+    "outcome_blind": true,
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "formal_truth_authorized": false,
+    "claim": "complete_within_declared_budgeted_engineering_grammar_only",
+    "freeze_boundary": "catalog design is frozen before any new budgeted proposal or paired action truth is opened"
+  },
+  "expected_baseline_resources": {
+    "machines_per_stage": {
+      "T": 2,
+      "M": 2,
+      "D": 2,
+      "G": 2
+    },
+    "buffer_in_capacity": {
+      "T": 5,
+      "M": 5,
+      "D": 5,
+      "G": 4
+    },
+    "buffer_out_capacity": {
+      "T": 2,
+      "M": 2,
+      "D": 2,
+      "G": 999999
+    },
+    "agv_count": 2
+  },
+  "cost_model": {
+    "unit": "dimensionless_normalized_cost",
+    "use": "budget_feasibility_method_comparison_and_sensitivity_only",
+    "real_currency_status": "unavailable_until_traceable_inputs",
+    "unit_costs": {
+      "machines_per_stage": 1.0,
+      "agv_count": 0.9,
+      "buffer_in_capacity": 0.08,
+      "buffer_out_capacity": 0.11
+    }
+  },
+  "catalog_grammar": {
+    "infinite_capacity_sentinel": 999999,
+    "opportunities": [
+      {
+        "opportunity_id": "machine_G",
+        "field": "machines_per_stage",
+        "location": "G",
+        "max_increment": 1,
+        "engineering_basis": "approved_paper_scale_assumption:one_reserved_terminal_G_machine_bay"
+      },
+      {
+        "opportunity_id": "agv_fleet",
+        "field": "agv_count",
+        "location": null,
+        "max_increment": 1,
+        "engineering_basis": "approved_paper_scale_assumption:controller_and_dock_support_one_additional_AGV"
+      },
+      {
+        "opportunity_id": "buffer_in_G",
+        "field": "buffer_in_capacity",
+        "location": "G",
+        "max_increment": 4,
+        "engineering_basis": "approved_paper_scale_assumption:G_input_buffer_slots_are_individually_configurable"
+      },
+      {
+        "opportunity_id": "buffer_out_D",
+        "field": "buffer_out_capacity",
+        "location": "D",
+        "max_increment": 2,
+        "engineering_basis": "approved_paper_scale_assumption:D_output_buffer_slots_are_individually_configurable"
+      }
+    ],
+    "budgeted_variants": {
+      "budgeted_integer_under_100": {
+        "generation_mode": "budgeted_pairwise_compatibility_graph",
+        "maximum_changed_opportunities": 3,
+        "maximum_normalized_cost": 2.5,
+        "budget_levels": [
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "maximum_action_count": 100,
+        "opportunity_domains": [
+          {
+            "opportunity_id": "machine_G",
+            "minimum_increment": 1,
+            "maximum_increment": 1,
+            "increment_step": 1
+          },
+          {
+            "opportunity_id": "agv_fleet",
+            "minimum_increment": 1,
+            "maximum_increment": 1,
+            "increment_step": 1
+          },
+          {
+            "opportunity_id": "buffer_in_G",
+            "minimum_increment": 1,
+            "maximum_increment": 4,
+            "increment_step": 1
+          },
+          {
+            "opportunity_id": "buffer_out_D",
+            "minimum_increment": 1,
+            "maximum_increment": 2,
+            "increment_step": 1
+          }
+        ],
+        "compatible_opportunity_pairs": [
+          [
+            "machine_G",
+            "agv_fleet"
+          ],
+          [
+            "machine_G",
+            "buffer_in_G"
+          ],
+          [
+            "machine_G",
+            "buffer_out_D"
+          ],
+          [
+            "agv_fleet",
+            "buffer_in_G"
+          ],
+          [
+            "agv_fleet",
+            "buffer_out_D"
+          ],
+          [
+            "buffer_in_G",
+            "buffer_out_D"
+          ]
+        ],
+        "engineering_basis": "approved_paper_scale_assumption:selected_resource_interfaces_are_pairwise_compatible_up_to_three_changed_opportunities",
+        "claim_boundary": "complete_only_within_this_budgeted_synthetic_engineering_grammar"
+      }
+    }
+  }
+}

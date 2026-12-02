@@ -1,0 +1,25 @@
+{
+  "command": {
+    "protocol_freeze_sha256": "9aa323a2d038bdb02a088f263fea7079b190bec4c4c26355f11465b8a36393aa",
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "raw_root": "<DRIVE>\\<REPO>\\artifacts\\runs\\oracle_diversity_round5\\context_qualification\\stage_b\\raw_action_matrix",
+    "source_commit": "9281b99517d750a8d72e5aedc249db9111db4d88",
+    "stage": "stage-b-truth",
+    "stage_a_pretruth_binding_audit": {
+      "assessment_count": 8,
+      "matrix_scientific_result_sha256": "6dcc357e5efbee3c3510b881d101671e171070eb26b1d34f19a560b13d084a1a",
+      "matrix_summary_sha256": "fcd68decccb6f5903ba9f4788fbe593bf210b5baeac80ecb7daeef1945d81478",
+      "protocol_freeze_sha256": "9aa323a2d038bdb02a088f263fea7079b190bec4c4c26355f11465b8a36393aa",
+      "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+      "reference_stage_a_assessments_sha256": null,
+      "schema_version": "oracle-round5-stage-chain-audit-v1",
+      "source_commit": "9281b99517d750a8d72e5aedc249db9111db4d88",
+      "stage": "stage-a",
+      "stage_a_assessments_sha256": "9f6c9377d15e4a1af2af1a2941643e81be790c71cf3b603b0925791a4d00ab92",
+      "stage_a_verdict_sha256": "5cb2f926a8587360a2bc70eeeb095a2fa1990fd0cebc1732727a075721107c35",
+      "valid": true
+    }
+  },
+  "command_manifest_sha256": "dccfa8e06c761f35fa65478231fb46d564a3469b2f7df53010802a633d2f9269",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

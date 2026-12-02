@@ -1,0 +1,58 @@
+{
+  "candidate_id": "G2_KBE_1",
+  "checkpoint_metadata_sha256": "92ba0587ee6e5941dcc17799d802974f4e39e47ed1d809675e18b9041e8fa8f1",
+  "checkpoint_state_sha256": "d0c217ffc52bdb861a0673736425f14af41e79f4b0638308b9003809e82957b3",
+  "coalesce_graph_transfers": false,
+  "confirmation_outcomes_used": false,
+  "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+  "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+  "device": "cuda:0",
+  "epoch_count": 44,
+  "fit_execution": {
+    "attempted_fit_count": 1,
+    "completed_fit_count": 1,
+    "completed_neural_fits": 1,
+    "completed_ridge_fits": 0,
+    "epochs_completed": 44,
+    "expected_fit_count": 1,
+    "expected_fit_schedule_sha256": "1653a513fc72ab219738efa766ed01dd453219868d7e80cb88b9c7c376b52d11",
+    "failed_fit_count": 0,
+    "fit_event_sha256": "029495df4a530e7ab2a2a71c8e746b2463ea29d0fbce2bce0c81260c51aaa88d",
+    "optimizer_steps_completed": 8800,
+    "path_exposures_completed": 70400,
+    "records": [
+      {
+        "epochs_completed": 44,
+        "exception_type": null,
+        "fit_id": "final/selected/seed=2026109002",
+        "kind": "neural",
+        "optimizer_steps_completed": 8800,
+        "path_exposures_completed": 70400,
+        "row_exposures_completed": 844800,
+        "sequence_index": 0,
+        "status": "completed"
+      }
+    ],
+    "row_exposures_completed": 844800
+  },
+  "fit_id": "final/selected/seed=2026109002",
+  "imported_prefix_manifest_sha256": "5060a771ec8a19f4df7633a0e3539b74321c466728d173029b7e8e672a016b00",
+  "prediction_values_sha256": "cc4c0f4b348fff24faed5744e84264a87415695887d4811e22d881d0122b292e",
+  "prefetch_batches": true,
+  "profile": "seed-workers-3",
+  "protocol_sha256": "e6fa6e17155a6c3efa250849391f95df16d58cc66753cf991c2b6278e843bd12",
+  "role": "selected",
+  "schema": "g3r2r1_fit_worker_v1",
+  "seed": 2026109002,
+  "source_commit": "23020939eb79a2b947e5c8000b939fce46274fb7",
+  "training_data_provenance": {
+    "calendar_sequence_sha256": "18d01858df7d47ef7d79a94f398ac0b4f3eb35b83ee92697d63b6a74be6717a3",
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "graph_context_sha256": "d96e766940d9d146bb7907d50387dd3cccd5825b4b079881a72fc923ef72dd45",
+    "raw_freeze_sha256": "ed4c7a49fa065bc2a1eb1a7b7ba81e7b005303dbe2e7c1f1ff51ba0a248956ac",
+    "schema": "graph_kbe_training_data_provenance_v1",
+    "terminal_t": 257.0
+  },
+  "training_wall_seconds": 13597.9024251
+}

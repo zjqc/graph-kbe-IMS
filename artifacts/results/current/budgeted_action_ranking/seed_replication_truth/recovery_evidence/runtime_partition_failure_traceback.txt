@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<HOME>\.conda\envs\ADGenv\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<HOME>\.conda\envs\ADGenv\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "<SOURCE_ROOT>\budgeted_action_ranking\src\budgeted_action_ranking_replication_runner.py", line 790, in <module>
+    raise SystemExit(main())
+  File "<SOURCE_ROOT>\budgeted_action_ranking\src\budgeted_action_ranking_replication_runner.py", line 766, in main
+    truth = run_replication_truth_stage(
+  File "<SOURCE_ROOT>\budgeted_action_ranking\src\budgeted_action_ranking_replication_runner.py", line 577, in run_replication_truth_stage
+    build_budgeted_runtime_row(
+  File "<SOURCE_ROOT>\budgeted_action_ranking\src\budgeted_action_ranking.py", line 1597, in build_budgeted_runtime_row
+    raise ValueError("runtime partition ID is unsupported")
+ValueError: runtime partition ID is unsupported

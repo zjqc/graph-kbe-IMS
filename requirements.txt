@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Exact reproduction environment matching the recorded Windows workstation.
+# Python: 3.10.20; CUDA-enabled PyTorch: 2.10.0+cu128.
+numpy==2.2.5
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.8
+scikit-learn==1.7.2
+joblib==1.5.2
+psutil==7.0.0
+Pillow==11.3.0
+torch==2.10.0+cu128

@@ -1,0 +1,23 @@
+{
+  "transfer_proposal_sha256": "8f5b99d1077705c0bc3545cb7175b04248dce7c2fe9804c5b5661bbc6dc696a6",
+  "transfer_truth_sha256": "4b6e84da1a1d1db6a6b0db113686f6f4f58408764ab1470fe7d97a74231fe75b",
+  "transfer_audit_sha256": "597d728748c623a77af7b7113da45c36e04ff9b183a2385d206c8a9d1c2b6a6e",
+  "fit_protocol_sha256": "23fb815704540c3accb85b5e3b28254d8d3da6371ff6f0a3c20cae5600448369",
+  "e1": {
+    "development_base_seeds": {
+      "far_capacity": 2026180001,
+      "split_grinding_adjacent": 2026182049,
+      "split_grinding_separate": 2026184097
+    },
+    "path_counts": [400, 800],
+    "subset_seed": 202611261,
+    "rows_per_path": 12,
+    "target_fractions": [0.2, 0.5, 0.8],
+    "block_length": 4,
+    "epochs": {"fine_tune": 15, "from_scratch": 44},
+    "fine_tune_learning_rate_multiplier": 0.1
+  },
+  "e2": {"budget": 1.0, "shortlist_size": 3, "beta": 10.0, "kappa": 1.0},
+  "e4": {"alpha": 0.05, "simultaneous_family": "eight non-null comparisons against baseline within each batch"},
+  "e5": {"proposal_workers": 54, "des_workers": 54}
+}

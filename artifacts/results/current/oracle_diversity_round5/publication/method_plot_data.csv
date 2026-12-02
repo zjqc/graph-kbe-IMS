@@ -1,0 +1,8 @@
+is_primary,macro_family_recall,maximum_uplift_regret,mean_ndcg_at_5,mean_uplift_regret,mechanism_family_match_count,method_id,method_label,practical_top1_match_count,raw_exact_top1_match_count,top3_practical_coverage_count
+True,1.0,0.0,0.9760728322966599,0.0,8,G2_KBE_1,Graph-KBE,8,4,8
+False,1.0,0.0,0.9848899364512255,0.0,8,G2_KBE_1_mechanism_stratified_epsilon_cost,G2 mech.+cost,8,4,8
+False,0.75,0.650390625,0.757908955074219,0.1171875,6,G2_score_per_cost,G2 / cost,6,6,6
+False,0.75,0.6435546875,0.7617195800054539,0.1163330078125,6,RA_G2_025_fixed_weight_no_retune,RA fixed,6,2,6
+False,0.25,0.7822265625,0.27365076227940843,0.377685546875,2,projected_ridge,Projected ridge,2,2,2
+False,0.0,0.775390625,0.17549996841847937,0.517822265625,0,seeded_random,Seeded random,0,0,1
+False,0.25,0.7802734375,0.26741787215970525,0.421142578125,2,structural_bottleneck,Structural,2,2,2

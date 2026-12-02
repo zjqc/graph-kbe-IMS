@@ -1,0 +1,56 @@
+{
+  "action_count": 52,
+  "analysis_context_count": 8,
+  "original_confirmation_status": "failed_negative_result",
+  "original_primary_macro_metrics": {
+    "mean_ndcg_at_10": 0.9467503965806898,
+    "mean_oracle_top5_recall_at_10": 0.74,
+    "mean_selected_action_uplift_regret": 0.001513671875
+  },
+  "replication_primary_macro_metrics": {
+    "mean_ndcg_at_10": 0.9330636736418105,
+    "mean_oracle_top5_recall_at_10": 0.7700000000000001,
+    "mean_practical_top5_coverage_at_10": 0.9949999999999999,
+    "mean_selected_action_uplift_regret": 0.003466796875
+  },
+  "replication_status": "passed",
+  "claim_boundary": {
+    "complete_only_within_declared_budgeted_synthetic_grammar": true,
+    "evidence_role": "independent_seed_replication_on_previously_studied_contexts",
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "simulator_replacement_claimed": false,
+    "untouched_context_confirmation_claimed": false
+  },
+  "matrix_scientific_result_sha256": "d05d0f672db799d4edd505ab93f8a9a78453f471a82ba75563dad9b3c87ca5a7",
+  "physical_cell_count": 4,
+  "post_replication_truth_retuning_allowed": false,
+  "practical_tolerance_delta_p": 0.02,
+  "replication_fixed_look_count": 1,
+  "runtime_recovery_audit": {
+    "gate_or_threshold_change_count": 0,
+    "initial_attempt_end_to_end_wall_seconds": 17083.113749,
+    "initial_attempt_exit_code": 1,
+    "initial_attempt_failure": "runtime partition ID is unsupported",
+    "initial_attempt_finished_utc": "2026-08-09T14:09:35.3429957Z",
+    "initial_attempt_launcher_log_sha256": "c8cb4754f895b5034d7b16733c4a9ee05dff883cdaf0dd2025fdd82446a2eb00",
+    "initial_attempt_started_utc": "2026-08-09T09:24:52.2233287Z",
+    "ranking_or_metric_change_count": 0,
+    "recovery_cache_validation_wall_seconds": 1.8156850000377744,
+    "recovery_end_to_end_wall_seconds": 36.60766360000707,
+    "recovery_scope": "runtime_partition_metadata_whitelist_only",
+    "recovery_script_sha256": "bf132ff90a85073c4de5529123620fbdb33549ea518e2bc86854413ff2d0d029",
+    "resumed_action_cell_count": 208,
+    "seed_or_sample_size_change_count": 0,
+    "simulation_action_cell_rerun_count": 0,
+    "simulation_path_rerun_count": 0,
+    "truth_parallel_wall_source": "held_initial_attempt_elapsed_until_post_matrix_metadata_validation_failure"
+  },
+  "status": "original_negative_preserved_and_replication_seed_replication_passed",
+  "strict_identity_recall_is_secondary": true,
+  "supports_independent_seed_replication_claim": true,
+  "supports_untouched_context_confirmation_claim": false,
+  "truth_action_path_count": 212992,
+  "truth_pairs_per_action_cell": 1024,
+  "truth_parallel_wall_seconds": 17083.113749
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": "oracle-diversity-protocol-v1",
+  "status": "preflight_design_approved_before_new_truth",
+  "sources": {
+    "catalog_spec_path": "configs/budgeted_engineering_action_catalog.json",
+    "catalog_spec_file_sha256": "64350208f932cdccac0bb76ccb6dd9b3e4a65199950134ec8dfaabac12917778",
+    "catalog_variant_id": "budgeted_integer_under_100",
+    "graph_protocol_path": "configs/full_state_graph_kbe_preregistration.json",
+    "graph_protocol_file_sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e",
+    "design_spec_path": "docs/design/2026-08-11-oracle-diversity-design.md",
+    "design_spec_file_sha256": "1c94929612f7d9f69dd62ce5252a6ab7153a3468c521340022ba754a72f5777a"
+  },
+  "primary_estimand": {
+    "budget_level": 1.0,
+    "expected_action_count": 18,
+    "expected_maximal_action_ids": [
+      "g_machine_plus_1",
+      "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+      "agv_plus_1_and_g_input_buffer_plus_1"
+    ],
+    "tie_break": [
+      "lower_normalized_cost",
+      "action_id"
+    ],
+    "tie_break_never_establishes_eligibility": true
+  },
+  "context_action_binding": {
+    "reference_catalog_resources_unchanged": true,
+    "physical_baseline_overrides": [
+      "resources.buffer_in_capacity.G",
+      "resources.buffer_out_capacity.D"
+    ],
+    "action_transforms_remain_incremental": true,
+    "action_ids_costs_and_increment_envelopes_remain_frozen": true,
+    "minimum_physical_buffer_capacity": 1,
+    "context_envelope_is_synthetic_not_real_plant_feasibility": true
+  },
+  "context_development": {
+    "grid_version": 2,
+    "g_process_time_multiplier": [
+      0.8,
+      1.0,
+      1.25
+    ],
+    "transport_time_multiplier": [
+      0.75,
+      1.0,
+      1.35
+    ],
+    "g_input_buffer_capacity": [
+      1,
+      2
+    ],
+    "d_output_buffer_capacity": [
+      1,
+      2
+    ],
+    "deadline_contexts_min": [
+      0,
+      -4,
+      -8,
+      -12,
+      -16,
+      -20,
+      -24
+    ],
+    "scout_pairs_per_action_cell": 64,
+    "qualification_pairs_per_action_cell": 256,
+    "qualification_physical_cell_limit": 24,
+    "formal_grid_limit_per_major_version": 3
+  },
+  "context_gate": {
+    "required_oracle_action_ids": [
+      "g_machine_plus_1",
+      "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+      "agv_plus_1_and_g_input_buffer_plus_1"
+    ],
+    "pooled_baseline_success_min": 0.1,
+    "pooled_baseline_success_max": 0.9,
+    "split_baseline_success_min": 0.05,
+    "split_baseline_success_max": 0.95,
+    "pooled_oracle_uplift_min": 0.05,
+    "pooled_oracle_margin_min": 0.04,
+    "split_oracle_margin_min": 0.02,
+    "physical_cell_count": 4,
+    "contexts_per_physical_cell": 2,
+    "minimum_deadline_separation_min": 8,
+    "minimum_oracle_frequency": 2,
+    "maximum_oracle_frequency": 4,
+    "minimum_same_trace_oracle_switch_count": 2,
+    "minimum_process_level_count": 2,
+    "minimum_transport_level_count": 2,
+    "minimum_g_input_buffer_level_count": 2
+  },
+  "sampling": {
+    "method_development_pairs_per_action_cell": 512,
+    "confirmation_pairs_per_action_cell": 1024,
+    "proposal_paths_per_context": 64,
+    "seed_stride": 10000,
+    "grid_version_seed_offset": 1000000,
+    "seed_roots": {
+      "context_scout": 202640000000,
+      "context_qualification": 202650000000,
+      "method_proposal": 202660000000,
+      "method_truth": 202670000000,
+      "confirmation_proposal": 202680000000,
+      "confirmation_truth": 202690000000,
+      "bootstrap": 202700000000,
+      "seeded_random": 202710000000
+    },
+    "historical_seed_ranges": [
+      {
+        "range_id": "prospective_design_proposal",
+        "start": 202620000000,
+        "stop": 202621000000
+      },
+      {
+        "range_id": "prospective_design_truth",
+        "start": 202621000000,
+        "stop": 202622000000
+      },
+      {
+        "range_id": "budgeted_runtime_through_random",
+        "start": 202629000000,
+        "stop": 202635000000
+      }
+    ]
+  },
+  "method_gate": {
+    "minimum_exact_top1_matches": 6,
+    "minimum_signature_matches": 7,
+    "minimum_top3_contains_oracle": 7,
+    "minimum_macro_signature_recall": 0.75,
+    "minimum_mean_ndcg_at_5": 0.85,
+    "maximum_mean_uplift_regret": 0.03,
+    "maximum_context_uplift_regret": 0.08,
+    "minimum_deterministic_comparator_metric_wins": 3,
+    "random_permutation_replicates": 1000
+  },
+  "confirmation": {
+    "fixed_look_count": 1,
+    "bootstrap_resamples": 20000,
+    "family_alpha": 0.05,
+    "simultaneous_contrast_count": 16,
+    "adaptive_sample_size_allowed": false,
+    "context_reselection_allowed": false,
+    "method_retuning_allowed": false
+  },
+  "runtime": {
+    "candidate_worker_slots": [
+      42,
+      48,
+      52
+    ],
+    "starting_worker_plan": {
+      "worker_slots": 48,
+      "outer_action_units": 3,
+      "inner_workers_per_unit": 16
+    },
+    "near_best_fraction": 0.97,
+    "maximum_ram_fraction": 0.8,
+    "minimum_reserved_logical_cpus": 4,
+    "native_threads_per_worker": 1,
+    "gpu_device": "cuda:0",
+    "cpu_truth_concurrency_with_gpu_scoring": false,
+    "selected_plan": {
+      "inner_workers_per_unit": 16,
+      "outer_action_units": 3,
+      "worker_slots": 48
+    },
+    "selection_evidence": {
+      "pilot_summary_sha256": "20de9c96617ac6cc87997a96f01cc3deff0e0bb2d781100a6b0f9ec76073c9cf",
+      "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+      "selected_cpu_profile_sha256": "f6cd5912446b9708f45171906aca0fd1202db96a10b0bbf0a5791b938098945e",
+      "workload_sha256": "dc38709f3afc9e8d5fcb47e8455ad5f7796f286b19e83677d81eb4761e2ccdea"
+    }
+  },
+  "publication": {
+    "current_manuscript_date": "2026-08-11",
+    "replacement_requires_all_confirmation_gates": true,
+    "historical_ped_results_allowed_in_current_main_body": false
+  }
+}

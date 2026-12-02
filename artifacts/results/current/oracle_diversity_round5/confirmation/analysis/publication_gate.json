@@ -1,0 +1,23 @@
+{
+  "adaptive_sample_size_used": false,
+  "checks": {
+    "complete_fixed_look_matrix": true,
+    "confirmation_method_gate": true,
+    "no_adaptive_sample_extension": true,
+    "no_context_reselection": true,
+    "no_method_retuning": true,
+    "same_frozen_contexts_and_oracle_families": true,
+    "same_frozen_method": true
+  },
+  "context_reselection_used": false,
+  "failed_round3_may_enter_main_body": false,
+  "failed_round4_may_enter_main_body": false,
+  "fixed_look_count": 1,
+  "method_retuning_used": false,
+  "old_all_ma_values_may_enter_revised_main_body": false,
+  "passed": true,
+  "publication_gate_sha256": "92a778217f57a55fb9fed50d66def17485e347899bf8456bf7783e721549f0a9",
+  "publication_replacement_authorized": true,
+  "schema_version": "oracle-round5-publication-gate-v1",
+  "status": "pass"
+}

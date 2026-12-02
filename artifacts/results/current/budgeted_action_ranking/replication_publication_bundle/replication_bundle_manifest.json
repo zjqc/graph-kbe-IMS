@@ -1,0 +1,61 @@
+{
+  "bundle_identity_sha256": "fb3c35c6e841d4a1552b646939a2590fd64aa19ace0bba027f0e751b48fc49ee",
+  "files": [
+    {
+      "filename": "F4_replication_metrics_vs_action_count.png",
+      "sha256": "64c07e54b75fdc3d4aa2b89eb70597ba128b1a0cc68a12f0a0996d49a0ea9623",
+      "size_bytes": 282061
+    },
+    {
+      "filename": "F5_replication_method_comparison.png",
+      "sha256": "af634f344d0c563e004090541f5e10c01d8a945853ea2aa83c89dd774b88cdce",
+      "size_bytes": 97216
+    },
+    {
+      "filename": "F6_replication_compute_evidence.png",
+      "sha256": "ac0afe35a4fa24336458e28bdadb3ad2d0feeb2585ad1a345f77788923589832",
+      "size_bytes": 76368
+    },
+    {
+      "filename": "replication_compute_comparison.json",
+      "sha256": "63e249f74f4f3d1f2d65d770c9e44b6c120e7668630c254ebb0d55ade9922065",
+      "size_bytes": 562
+    },
+    {
+      "filename": "replication_manuscript_insert_en.md",
+      "sha256": "7d5b96992a3e39dda81a8de72d2f3094a51dab49406926c0ba6f142253d9699b",
+      "size_bytes": 833
+    },
+    {
+      "filename": "replication_manuscript_insert_zh.md",
+      "sha256": "80bffd1ab0a1aa09e97446e4ddb48fbecb1efb3bfa7a2f8ce8a70cbac509af97",
+      "size_bytes": 688
+    },
+    {
+      "filename": "replication_metrics_by_budget_method.csv",
+      "sha256": "e969ef0af67e10f25a194a38c6b3453bbef558908dc2fb949a465d984a726011",
+      "size_bytes": 2451
+    },
+    {
+      "filename": "replication_metrics_by_context_budget_method.csv",
+      "sha256": "f46d28389c358ccb940c40c5d71076aa88fb0b6165e642e15734fc05f8da5453",
+      "size_bytes": 63153
+    },
+    {
+      "filename": "replication_verdict.json",
+      "sha256": "876020052e8ef611de8afe958f97159e7a7123fd89bccabeba7df36fda5eb54c",
+      "size_bytes": 2704
+    }
+  ],
+  "schema_version": "budgeted-action-ranking-replication-bundle-v1",
+  "source_artifact_sha256": {
+    "confirmation_proposal": "35f4699f13940cf5553f53ce577e86c29e6642dfb378678309cf180e99d12317",
+    "development_proposal": "2c597845648c348b2b1ab7b93d35ec9995f38820a366054194838282aae30a23",
+    "initial_attempt_launcher_log": "1c028297c28f174b8532b8f793d993503d2624d390d858de3cf7240da83b0784",
+    "original_confirmation_truth": "303689356532a78211bcf806d205486f124ea949ca10ed14150a3afd32b0a016",
+    "replication_freeze": "58c0b7024a4123ae6e4f76290f389d5cdb1dee3b11f3f400870bc36be12c9cd0",
+    "replication_proposal": "aae6f963896b883d7a43631f45f1f88eeece44273e37f3e2b7532ca1c61eaac3",
+    "replication_truth": "4dfd8006271ce200af0c3f62e9d8414fbf091a8e097dde980f8b63e77944ac5d",
+    "runtime_partition_recovery_script": "40a49311607531988351d073f4e229e4e128e19bfcf6c6469fc51aa19cac8571"
+  }
+}

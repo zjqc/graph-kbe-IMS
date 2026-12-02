@@ -1,0 +1,27 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_followup",
+                      "e2-e5",
+                      "--design",
+                      "configs/iise_revision_followup.json",
+                      "--transfer-design",
+                      "configs/iise_revision_transfer.json",
+                      "--sensitivity-design",
+                      "configs/iise_revision_sensitivity.json",
+                      "--proposal-run",
+                      "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+                      "--des-run",
+                      "C:/Users/dell/makespan-doob-h-remote/iise-20261125-des-3ace99",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261126-e2-e5-94ad12/analysis",
+                      "--case1",
+                      "artifacts/results/current/v15_oracle_diversity_hardening_v5/ODH4_v5_confirmation",
+                      "--case-protocol",
+                      "configs/v15_oracle_diversity_hardening_v5.json"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261126-e2-e5-94ad12\\workspace",
+    "start_utc":  "2026-11-26T03:40:56.7152171Z",
+    "job_file_sha256":  "876bbdb322e17cff05272c217268d971c1a0ccde45ee5972a910e16b7a964800"
+}

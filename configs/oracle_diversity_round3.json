@@ -1,0 +1,295 @@
+{
+  "schema_version": "oracle-diversity-protocol-round3",
+  "status": "development_round3_design_approved_before_new_truth",
+  "result_namespace": "oracle_diversity_round3",
+  "approved_science_contract_sha256": "977eec5b4debbe896d0d868379d2ca2f8d49285ab3849221dc9b704916b11723",
+  "result_roots": {
+    "run_root": "artifacts/runs/oracle_diversity_round3",
+    "current_root": "artifacts/results/current/oracle_diversity_round3"
+  },
+  "lineage": {
+    "supersedes_schema_version": "oracle-diversity-protocol-round2",
+    "round2_protocol_path": "configs/oracle_diversity_round2.json",
+    "round2_protocol_file_sha256": "f41985c79d36df077e70df9bfe46cfb2a9243c37174cc9dd90488fdc9a5d31b5",
+    "round2_stage_a_matrix_scientific_result_sha256": "4994beaf6854f0bafbe71b2ebc708b974b2316bdf8412b8131ff0e5830a3e83f",
+    "round2_stage_a_assessment_file_sha256": "70bb6c7009681e62d1247adecf84ac31b7cdf8247ed2ef47278469bafe1a0a0d",
+    "round2_stage_a_assessment_identity_sha256": "b7cfe0f410ec7eefb3af165ae0454ad06df97d21ddb59dc8b5bc2212aebe3c2a",
+    "development_context_freeze_path": "artifacts/results/current/oracle_diversity_round3/development/development_context_freeze.json",
+    "development_context_freeze_file_sha256": "213cf8ca0fdc5c3edd6f518aa82e07f7ef29ce874432a19c798da85ce0a798f5",
+    "development_context_freeze_sha256": "a88ebec93c604c805124d7bb3c321320c92b735622d35470a8cf6577a8823bad"
+  },
+  "sources": {
+    "catalog_spec_path": "configs/budgeted_engineering_action_catalog.json",
+    "catalog_spec_file_sha256": "64350208f932cdccac0bb76ccb6dd9b3e4a65199950134ec8dfaabac12917778",
+    "catalog_variant_id": "budgeted_integer_under_100",
+    "graph_protocol_path": "configs/full_state_graph_kbe_preregistration.json",
+    "graph_protocol_file_sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e",
+    "design_spec_path": "docs/design/2026-08-12-oracle-diversity-round3-design.md",
+    "design_spec_file_sha256": "2fe27d4b71c67b2995f335223cb4f65b6bc92454c7c24c2e9262bb59be484ae2"
+  },
+  "primary_estimand": {
+    "budget_level": 1.0,
+    "expected_action_count": 18,
+    "primary_oracle_semantics": "winning_mechanism_family",
+    "raw_exact_oracle_role": "retained_secondary_truth",
+    "practical_oracle_tolerance": 0.02,
+    "practical_reporting_tie_break": [
+      "lower_normalized_cost",
+      "action_id"
+    ],
+    "frozen_signature_family_map": {
+      "G_machine": "machine",
+      "AGV": "transport",
+      "AGV+G_input_buffer": "transport",
+      "G_input_buffer": "buffer",
+      "D_output_buffer": "buffer",
+      "G_input_buffer+D_output_buffer": "buffer"
+    }
+  },
+  "context_development": {
+    "source": "authenticated_round2_stage_a_development_only",
+    "physical_cells": [
+      {
+        "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+        "cell_role": "buffer_discriminating",
+        "interpretation_role": "bottleneck_migration_development",
+        "base_case": "mini_buffer_propagation",
+        "proposal_config_sha256": "080d626ddd68cf373c78b2c9deabe46af085e84c35afbd0ca418350cdb7723e4",
+        "overrides": {
+          "machines_per_stage": {
+            "T": 5,
+            "M": 5,
+            "D": 6,
+            "G": 6
+          },
+          "agv_count": 6,
+          "buffer_in_capacity": {
+            "G": 2
+          },
+          "buffer_out_capacity": {
+            "D": 1
+          },
+          "demand_multiplier": 1.0,
+          "release_window_min": 50.0,
+          "process_time_stages": {
+            "G": {
+              "mean_multiplier": 1.0,
+              "sd_multiplier": 0.5
+            },
+            "D": {
+              "mean_multiplier": 0.65,
+              "absolute_sd_multiplier_from_base": 1.875
+            }
+          },
+          "transport_time_multiplier": 1.0
+        },
+        "frozen_contexts": [
+          {
+            "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000120452530",
+            "due_shift_min": -120.45253
+          },
+          {
+            "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000112429085",
+            "due_shift_min": -112.429085
+          }
+        ]
+      },
+      {
+        "physical_cell_id": "variant2_buffer_dmean075_fixedsd1875",
+        "cell_role": "buffer_discriminating",
+        "interpretation_role": "bottleneck_migration_development",
+        "base_case": "mini_buffer_propagation",
+        "proposal_config_sha256": "0aa8eb4610860080b427f1aaf18ff312b9e52022103e6a5b719aeee737cf6052",
+        "overrides": {
+          "machines_per_stage": {
+            "T": 5,
+            "M": 5,
+            "D": 6,
+            "G": 6
+          },
+          "agv_count": 6,
+          "buffer_in_capacity": {
+            "G": 2
+          },
+          "buffer_out_capacity": {
+            "D": 1
+          },
+          "demand_multiplier": 1.0,
+          "release_window_min": 50.0,
+          "process_time_stages": {
+            "G": {
+              "mean_multiplier": 1.0,
+              "sd_multiplier": 0.5
+            },
+            "D": {
+              "mean_multiplier": 0.75,
+              "absolute_sd_multiplier_from_base": 1.875
+            }
+          },
+          "transport_time_multiplier": 1.0
+        },
+        "frozen_contexts": [
+          {
+            "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000117120075",
+            "due_shift_min": -117.120075
+          },
+          {
+            "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000108653824",
+            "due_shift_min": -108.653824
+          }
+        ]
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv128",
+        "cell_role": "transition_grid",
+        "interpretation_role": "machine_anchor_development",
+        "base_case": "mini_terminal_g",
+        "proposal_config_sha256": "9d6c06988321215e49b5c7595aa82b46b32023cb3630964399276bebc8a2ba57",
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.28,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        },
+        "frozen_contexts": [
+          {
+            "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000031613851",
+            "due_shift_min": -31.613851
+          },
+          {
+            "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000023246058",
+            "due_shift_min": -23.246058
+          }
+        ]
+      },
+      {
+        "physical_cell_id": "variant2_transition_tr074_tcv136",
+        "cell_role": "transition_grid",
+        "interpretation_role": "machine_anchor_development",
+        "base_case": "mini_terminal_g",
+        "proposal_config_sha256": "0fc1fe2c0213fce193814ded102d4e16e63311c6a85ca282e278635b82627fbb",
+        "overrides": {
+          "g_process_time_multiplier": 0.8,
+          "transport_time_multiplier": 0.74,
+          "transport_cv_multiplier": 1.36,
+          "buffer_in_capacity": {
+            "G": 1
+          },
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        },
+        "frozen_contexts": [
+          {
+            "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000030662159",
+            "due_shift_min": -30.662159
+          },
+          {
+            "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000022659602",
+            "due_shift_min": -22.659602
+          }
+        ]
+      }
+    ]
+  },
+  "context_gate": {
+    "required_family_ids": [
+      "machine",
+      "transport"
+    ],
+    "optional_family_ids": [
+      "buffer"
+    ],
+    "context_count": 8,
+    "physical_cell_count": 4,
+    "contexts_per_physical_cell": 2,
+    "minimum_deadline_separation_min": 8.0,
+    "minimum_same_trace_practical_action_switch_count": 2,
+    "minimum_distinct_practical_reporting_action_count": 3,
+    "maximum_practical_reporting_action_frequency": 4,
+    "maximum_family_frequency": 4,
+    "pooled_baseline_success_min": 0.1,
+    "pooled_baseline_success_max": 0.9,
+    "split_baseline_success_min": 0.05,
+    "split_baseline_success_max": 0.95,
+    "pooled_oracle_uplift_min": 0.05,
+    "pooled_oracle_margin_min": 0.04,
+    "split_oracle_margin_min": 0.02,
+    "practical_equivalence_tolerance": 0.02,
+    "buffer_monotonicity_required": false,
+    "buffer_quota_required": false
+  },
+  "qualification": {
+    "stage_a_pairs_per_action_cell": 256,
+    "stage_b_pairs_per_action_cell": 512,
+    "stage_a_scope": "four_frozen_cells_full18_eight_frozen_deadlines",
+    "stage_b_scope": "same_four_cells_full18_same_eight_deadlines",
+    "stage_b_requires_stage_a_go": true,
+    "replication_requires_family_identity": true,
+    "replication_requires_practical_set_overlap": true,
+    "replication_requires_raw_exact_identity": false,
+    "no_go_policy": "no_gate_change_no_context_change_no_seed_extension_no_manuscript_replacement"
+  },
+  "runtime": {
+    "truth_worker_plan": {
+      "worker_slots": 48,
+      "outer_action_units": 12,
+      "inner_workers_per_unit": 4,
+      "native_threads_per_worker": 1
+    }
+  },
+  "sampling": {
+    "seed_stride": 10000,
+    "seed_roots": {
+      "context_qualification": 202900000000,
+      "context_replication": 202901000000,
+      "method_proposal": 202902000000,
+      "method_truth": 202903000000,
+      "confirmation_proposal": 202904000000,
+      "confirmation_truth": 202905000000,
+      "bootstrap": 202906000000,
+      "seeded_random": 202907000000
+    },
+    "pairs_per_action_cell": {
+      "context_qualification": 256,
+      "context_replication": 512,
+      "method_proposal": 64,
+      "method_truth": 512,
+      "confirmation_proposal": 64,
+      "confirmation_truth": 1024,
+      "bootstrap": 20000,
+      "seeded_random": 1000
+    }
+  },
+  "method_gate": {
+    "proposal_unit_count": 8,
+    "truth_unit_count": 4,
+    "primary_match_semantics": "mechanism_family_and_practical_set",
+    "raw_exact_match_role": "secondary",
+    "minimum_mechanism_family_matches": 7,
+    "minimum_practical_top1_matches": 6,
+    "minimum_macro_family_recall": 1.0,
+    "minimum_top3_practical_coverage": 7,
+    "minimum_mean_ndcg_at_5": 0.85,
+    "maximum_mean_uplift_regret": 0.03
+  },
+  "confirmation": {
+    "fixed_look_count": 1,
+    "adaptive_sample_size_allowed": false,
+    "context_reselection_allowed": false,
+    "method_retuning_allowed": false,
+    "proposal_unit_count": 8,
+    "truth_unit_count": 4
+  },
+  "publication": {
+    "manuscript_replacement_before_confirmation": false,
+    "replacement_requires_all_confirmation_gates": true,
+    "old_all_ma_values_may_enter_revised_main_body": false,
+    "failed_round3_may_enter_main_body": false
+  }
+}

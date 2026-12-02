@@ -1,0 +1,14 @@
+{
+  "gpu_owned_by_cpu_truth": false,
+  "native_thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "native_threads_per_worker": 1,
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python_version": "3.10.20",
+  "runtime_environment_sha256": "db0016dbe09323777f85a413fdf028bca0f30e3d69efa3b8908b5812e5f2c63f",
+  "schema_version": "oracle-diversity-runtime-environment-v1"
+}

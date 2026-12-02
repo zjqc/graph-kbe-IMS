@@ -1,0 +1,258 @@
+{
+  "bank_generation": {
+    "block_length": 4,
+    "case_id": "mini_terminal_g",
+    "doob_successor_mode": "exact_event_csr",
+    "evidence_partition": "successor_development_qualification",
+    "replicate": 0,
+    "target_terminal_fractions": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  "candidate_family": [
+    {
+      "design_alternative": 0.0035,
+      "id": "RA_G2_025",
+      "weight": 0.25
+    },
+    {
+      "design_alternative": 0.0045,
+      "id": "RA_G2_050",
+      "weight": 0.5
+    }
+  ],
+  "d0": {
+    "dataset_directory": "artifacts/runs/main/full_state_graph_kbe/development/materialized_v3",
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "oof_path": "artifacts/runs/main/full_state_graph_kbe/development/model_selection/cross_fitted_predictions.npz",
+    "oof_sha256": "96b0027fed7fa9d7b9817d6bdbb0d511eaf61d282116e3abf985b0eda3a088c5",
+    "role": "design_only_not_formal_qualification"
+  },
+  "d1": {
+    "dataset_output_directory": "artifacts/runs/main/full_state_graph_kbe_successor/d1/materialized_v1",
+    "path_count": 3800,
+    "qualification_output_directory": "artifacts/runs/main/full_state_graph_kbe_successor/d1/qualification_v1",
+    "raw_output_directory": "artifacts/runs/main/full_state_graph_kbe_successor/d1/raw_n3800_seed2026140001",
+    "rows_per_path": 12,
+    "seed_range": [
+      2026140001,
+      2026143800
+    ],
+    "seed_values_sha256": "3aa18c7668e9c445acae9468ddeef49079142403f1ab85c1d767d6ff70831528",
+    "worker_slots": 42
+  },
+  "development_gate": {
+    "calibration_bins": 10,
+    "family_alpha": 0.05,
+    "family_size": 2,
+    "gate5a_null_margin": 0.0025,
+    "gate5b_null_margin": 0.0,
+    "maximum_absolute_calibration_gap": 0.05,
+    "maximum_ece": 0.05,
+    "minimum_brier_skill": 0.05,
+    "selection_rule": "maximum_gate5a_lower_then_smaller_weight"
+  },
+  "information_boundary": {
+    "completed_validation_partition_read_allowed": false,
+    "forbidden_path_components": [
+      "validation/one_look"
+    ],
+    "historical_gate5_reopen_allowed": false,
+    "open_allowed_before_V2_fixed_sequence_pass": false,
+    "validation_generation_allowed_before_D1_pass_and_new_freeze": false
+  },
+  "materialization": {
+    "artifact_schema": "full_state_graph_dataset_artifact_v3",
+    "compression": "npz_compressed",
+    "graph_shard_size": 2048,
+    "pickle_allowed": false,
+    "round_trip_validation_required": true
+  },
+  "model": {
+    "activation": "silu",
+    "calibrator": "none",
+    "dropout": 0.05,
+    "fold_count": 5,
+    "fold_seed": 2026149011,
+    "hidden_dim": 96,
+    "message_blocks": 3,
+    "mlp_layers": 2,
+    "model_seeds": [
+      2026149001,
+      2026149002,
+      2026149003
+    ],
+    "variance_seed": 2026149031
+  },
+  "predecessor": {
+    "completed_validation_reuse_allowed": false,
+    "completed_validation_seed_range": [
+      2026110001,
+      2026117900
+    ],
+    "gate5_evaluation_sha256": "99a93a2943b89108e99878282413a8e7b926ea064a309d384dabe6f1dec7ce02",
+    "gate5_result_manifest_sha256": "6d0d5582514e6a2e1763acd67e0fd1fbedd834d2b282fb700a233a9b9dfbdea8",
+    "open_allowed": false,
+    "post_gate5_diagnostic_identity": "43690fb312fff8836a1eb5f836affc4d4628c0c623726c2197678d85594f0559",
+    "terminal_status": "G5A_failed_G5B_not_tested"
+  },
+  "projected_ridge": {
+    "historical_checkpoint_allowed": false,
+    "penalty": 0.001,
+    "standardization": "training_paths_only"
+  },
+  "runtime": {
+    "deterministic_algorithms": true,
+    "gpu_device": "cuda:0",
+    "mixed_precision": false,
+    "native_threads_per_worker": 1,
+    "python_executable": "<DRIVE>\\Users\\user\\.conda\\envs\\ADGenv\\python.exe",
+    "tf32": false
+  },
+  "schema_version": "ridge-anchored-graph-kbe-successor-v1",
+  "seed_namespaces": {
+    "d0": {
+      "count": 1600,
+      "first": 2026100001,
+      "last": 2026101600,
+      "partition": "historical_development"
+    },
+    "d0_exact_oracle": {
+      "count": 1,
+      "first": 2026109021,
+      "last": 2026109021,
+      "partition": "historical_development"
+    },
+    "d0_fold": {
+      "count": 1,
+      "first": 2026109011,
+      "last": 2026109011,
+      "partition": "historical_development"
+    },
+    "d0_model_1": {
+      "count": 1,
+      "first": 2026109001,
+      "last": 2026109001,
+      "partition": "historical_development"
+    },
+    "d0_model_2": {
+      "count": 1,
+      "first": 2026109002,
+      "last": 2026109002,
+      "partition": "historical_development"
+    },
+    "d0_model_3": {
+      "count": 1,
+      "first": 2026109003,
+      "last": 2026109003,
+      "partition": "historical_development"
+    },
+    "d0_variance": {
+      "count": 1,
+      "first": 2026109031,
+      "last": 2026109031,
+      "partition": "historical_development"
+    },
+    "d1": {
+      "count": 3800,
+      "first": 2026140001,
+      "last": 2026143800,
+      "partition": "successor_development_qualification",
+      "seed_values_sha256": "3aa18c7668e9c445acae9468ddeef49079142403f1ab85c1d767d6ff70831528"
+    },
+    "d1_fold": {
+      "count": 1,
+      "first": 2026149011,
+      "last": 2026149011,
+      "partition": "successor_development_qualification"
+    },
+    "d1_model_1": {
+      "count": 1,
+      "first": 2026149001,
+      "last": 2026149001,
+      "partition": "successor_development_qualification"
+    },
+    "d1_model_2": {
+      "count": 1,
+      "first": 2026149002,
+      "last": 2026149002,
+      "partition": "successor_development_qualification"
+    },
+    "d1_model_3": {
+      "count": 1,
+      "first": 2026149003,
+      "last": 2026149003,
+      "partition": "successor_development_qualification"
+    },
+    "d1_variance": {
+      "count": 1,
+      "first": 2026149031,
+      "last": 2026149031,
+      "partition": "successor_development_qualification"
+    },
+    "historical_pilot": {
+      "count": 64,
+      "first": 2026091001,
+      "last": 2026091064,
+      "partition": "historical_development_pilot"
+    },
+    "historical_validation_reserved": {
+      "count": 20000,
+      "first": 2026110001,
+      "last": 2026130000,
+      "partition": "sealed_historical_validation"
+    },
+    "sealed_strict_validation": {
+      "count": 10000,
+      "first": 2026080001,
+      "last": 2026090000,
+      "partition": "sealed_forbidden_input"
+    },
+    "round2_reserved": {
+      "count": 20000,
+      "first": 2026150001,
+      "last": 2026170000,
+      "partition": "future_independent_validation"
+    }
+  },
+  "status": "preregistered_before_D1_generation",
+  "storage": {
+    "logical_run_root": "artifacts/runs/main/full_state_graph_kbe_successor",
+    "maximum_peak_ram_fraction": 0.7,
+    "maximum_projected_disk_fraction": 0.7,
+    "physical_run_root": "<DRIVE>\\<DATA>\\runs\\main\\full_state_graph_kbe_successor",
+    "tracked_historical_evidence_deletion_allowed": false
+  },
+  "training": {
+    "batch_paths": 8,
+    "checkpoint_metric": "none_fixed_before_outer_evaluation",
+    "early_stopping_allowed": false,
+    "epoch_rule": "candidate_specific_median_of_15_authenticated_D0_fold_best_epochs",
+    "fixed_epoch_counts": {
+      "G0_ENDPOINT": 35,
+      "G2_KBE_1": 44
+    },
+    "fixed_epoch_source": {
+      "path": "artifacts/runs/main/full_state_graph_kbe/development/model_selection/candidate_reports.json",
+      "sha256": "12d0c53a56108e4387595a99a0eba4478e5addcb9e74f770c43dd7789accfd9b"
+    },
+    "gradient_clip_norm": 1.0,
+    "learning_rate": 0.0003,
+    "maximum_epochs": 80,
+    "optimizer": "adamw",
+    "shuffle_rule": "deterministic_seed_plus_epoch_whole_paths",
+    "weight_decay": 0.0001
+  },
+  "round2_sizing": {
+    "inflation": 1.2,
+    "maximum_n": 20000,
+    "minimum_n": 5000,
+    "one_sided_alpha": 0.05,
+    "power": 0.8,
+    "round_to": 100,
+    "validation_seed_first": 2026150001
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "schema_version": "engineering-action-catalog-contract-v1",
+  "status": "retrospective_catalog_closure_frozen",
+  "scope": {
+    "domain": "synthetic_manufacturing_island_case",
+    "evidence_mode": "E0_retrospective_catalog_audit",
+    "outcome_blind": true,
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "historical_action_truth_reuse_only": true,
+    "claim": "complete_within_declared_engineering_grammar_only",
+    "freeze_boundary": "the compiler and sensitivity variants are frozen before the new E0 catalog audit; the historical seven-action choice itself predates this formal grammar and is therefore reconstructed retrospectively"
+  },
+  "expected_baseline_resources": {
+    "machines_per_stage": {
+      "T": 2,
+      "M": 2,
+      "D": 2,
+      "G": 2
+    },
+    "buffer_in_capacity": {
+      "T": 5,
+      "M": 5,
+      "D": 5,
+      "G": 4
+    },
+    "buffer_out_capacity": {
+      "T": 2,
+      "M": 2,
+      "D": 2,
+      "G": 999999
+    },
+    "agv_count": 2
+  },
+  "cost_model": {
+    "unit": "dimensionless_normalized_cost",
+    "use": "method_comparison_and_sensitivity_only",
+    "real_currency_status": "unavailable_until_traceable_inputs",
+    "unit_costs": {
+      "machines_per_stage": 1.0,
+      "agv_count": 0.9,
+      "buffer_in_capacity": 0.08,
+      "buffer_out_capacity": 0.11
+    }
+  },
+  "catalog_grammar": {
+    "infinite_capacity_sentinel": 999999,
+    "opportunities": [
+      {
+        "opportunity_id": "machine_T",
+        "field": "machines_per_stage",
+        "location": "T",
+        "module_size": 1,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 1,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_reserved_T_machine_bay",
+        "catalog_order": 101
+      },
+      {
+        "opportunity_id": "machine_M",
+        "field": "machines_per_stage",
+        "location": "M",
+        "module_size": 1,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 1,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_reserved_M_machine_bay",
+        "catalog_order": 102
+      },
+      {
+        "opportunity_id": "machine_D",
+        "field": "machines_per_stage",
+        "location": "D",
+        "module_size": 1,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 1,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_reserved_D_machine_bay",
+        "catalog_order": 103
+      },
+      {
+        "opportunity_id": "machine_G",
+        "field": "machines_per_stage",
+        "location": "G",
+        "module_size": 1,
+        "max_increment": 1,
+        "candidate_packages": [
+          {
+            "step": 1,
+            "modes": [
+              "standalone",
+              "bundle"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:one_reserved_terminal_G_machine_bay",
+        "catalog_order": 10
+      },
+      {
+        "opportunity_id": "agv_fleet",
+        "field": "agv_count",
+        "location": null,
+        "module_size": 1,
+        "max_increment": 1,
+        "candidate_packages": [
+          {
+            "step": 1,
+            "modes": [
+              "standalone",
+              "bundle"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:controller_and_dock_support_one_additional_AGV",
+        "catalog_order": 20
+      },
+      {
+        "opportunity_id": "buffer_in_T",
+        "field": "buffer_in_capacity",
+        "location": "T",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_T_input_rack_extension",
+        "catalog_order": 111
+      },
+      {
+        "opportunity_id": "buffer_in_M",
+        "field": "buffer_in_capacity",
+        "location": "M",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_M_input_rack_extension",
+        "catalog_order": 112
+      },
+      {
+        "opportunity_id": "buffer_in_D",
+        "field": "buffer_in_capacity",
+        "location": "D",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_D_input_rack_extension",
+        "catalog_order": 113
+      },
+      {
+        "opportunity_id": "buffer_in_G",
+        "field": "buffer_in_capacity",
+        "location": "G",
+        "module_size": 2,
+        "max_increment": 4,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "bundle"
+            ]
+          },
+          {
+            "step": 4,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:G_input_staging_uses_two-slot_modules_with_four-slot_standalone_package",
+        "catalog_order": 30
+      },
+      {
+        "opportunity_id": "buffer_out_T",
+        "field": "buffer_out_capacity",
+        "location": "T",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_T_output_lane_extension",
+        "catalog_order": 121
+      },
+      {
+        "opportunity_id": "buffer_out_M",
+        "field": "buffer_out_capacity",
+        "location": "M",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:no_M_output_lane_extension",
+        "catalog_order": 122
+      },
+      {
+        "opportunity_id": "buffer_out_D",
+        "field": "buffer_out_capacity",
+        "location": "D",
+        "module_size": 2,
+        "max_increment": 2,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:one_two-slot_D_output_lane_module",
+        "catalog_order": 40
+      },
+      {
+        "opportunity_id": "buffer_out_G",
+        "field": "buffer_out_capacity",
+        "location": "G",
+        "module_size": 2,
+        "max_increment": 0,
+        "candidate_packages": [
+          {
+            "step": 2,
+            "modes": [
+              "standalone"
+            ]
+          }
+        ],
+        "engineering_basis": "synthetic_case_assumption:G_is_terminal_and_its_output_store_is_mousered_as_unbounded",
+        "catalog_order": 123
+      }
+    ],
+    "bundle_rules": [
+      {
+        "rule_id": "G_machine_AGV_joint_package",
+        "members": [
+          {
+            "opportunity_id": "machine_G",
+            "step": 1
+          },
+          {
+            "opportunity_id": "agv_fleet",
+            "step": 1
+          }
+        ],
+        "compatible": true,
+        "engineering_basis": "synthetic_case_assumption:machine_bay_and_AGV_fleet_changes_use_noninterfering_interfaces",
+        "catalog_order": 50
+      },
+      {
+        "rule_id": "G_machine_input_buffer_joint_package",
+        "members": [
+          {
+            "opportunity_id": "machine_G",
+            "step": 1
+          },
+          {
+            "opportunity_id": "buffer_in_G",
+            "step": 2
+          }
+        ],
+        "compatible": true,
+        "engineering_basis": "synthetic_case_assumption:shared_G_installation_package_exposes_one_two-slot_input_module",
+        "catalog_order": 60
+      }
+    ],
+    "variants": {
+      "nominal": {
+        "max_bundle_order": 2,
+        "promote_to_standalone": []
+      },
+      "atomic_only": {
+        "max_bundle_order": 1,
+        "promote_to_standalone": []
+      },
+      "half_module_standalone": {
+        "max_bundle_order": 2,
+        "promote_to_standalone": [
+          {
+            "opportunity_id": "buffer_in_G",
+            "step": 2
+          }
+        ]
+      }
+    }
+  },
+  "evaluation_binding": {
+    "source": "frozen_production_design_positive_action_support",
+    "evaluated_action_ids": [
+      "no_action",
+      "g_machine_plus_1",
+      "agv_plus_1",
+      "g_input_buffer_plus_4",
+      "d_output_buffer_plus_2",
+      "g_machine_plus_1_and_agv_plus_1",
+      "g_machine_plus_1_and_g_input_buffer_plus_2"
+    ]
+  }
+}

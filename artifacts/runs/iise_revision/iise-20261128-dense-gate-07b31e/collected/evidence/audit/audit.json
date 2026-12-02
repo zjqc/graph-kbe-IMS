@@ -1,0 +1,36 @@
+{
+  "archived_screen_score_max_delta": 1.3877787807814457e-17,
+  "design_sha256": "c35f8ccb46badbd5c961537b7b54f266af816f293de06344e359bddbf4ad262b",
+  "expanded_summary_sha256": "25329b0ab023752c3134a5631072720e52b912194b47a95e6ba380f30a786d7b",
+  "fit_subset_receipt_sha256": {
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-fit400-41294c\\fits\\whole_path_subsets.json": "c9da71f2301fdb51c60244c1c5a42270c335b375598958e600c9922784772200",
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-fit800-4a8a61\\fits\\whole_path_subsets.json": "c9da71f2301fdb51c60244c1c5a42270c335b375598958e600c9922784772200",
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-dense-l1-ac47d2\\fits\\whole_path_subsets.json": "27175b9353acd7b76caf6753e668f7ceb7d2c18ff0c407b0db3fe933e64ed74e",
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-dense-l2-ac47d2\\fits\\whole_path_subsets.json": "27175b9353acd7b76caf6753e668f7ceb7d2c18ff0c407b0db3fe933e64ed74e",
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-dense-l3-ac47d2\\fits\\whole_path_subsets.json": "27175b9353acd7b76caf6753e668f7ceb7d2c18ff0c407b0db3fe933e64ed74e",
+    "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-dense-l4-ac47d2\\fits\\whole_path_subsets.json": "27175b9353acd7b76caf6753e668f7ceb7d2c18ff0c407b0db3fe933e64ed74e"
+  },
+  "frozen_truth_sha256": "b055a4687bc570af9b53c4fce4248f327212f118e28c0d264ed058818a443a67",
+  "passed": true,
+  "path_counts": [
+    400,
+    500,
+    600,
+    700,
+    800,
+    1600
+  ],
+  "reference": {
+    "maximum_absolute_delta": 0.0,
+    "path_counts": [
+      400,
+      800,
+      1600
+    ],
+    "summary_sha256": "8e439045d7facb5de3ca48cae02a641e56ba70fb3671f38f6f3128387842e870"
+  },
+  "screen_summary_sha256": "65b51d07424ef2abb08589a1b836d4763bf6e7b8de6d868cd4543ea9c6081d53",
+  "screening_contexts": 8,
+  "validation_paths": 7900,
+  "validation_summary_sha256": "eae146efe5391097979fd0dcb3ade58a8eaa37d5b25a14d79c9f0ebecdf033b6"
+}

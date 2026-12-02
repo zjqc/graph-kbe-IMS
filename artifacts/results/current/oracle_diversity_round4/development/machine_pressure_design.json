@@ -1,0 +1,137 @@
+{
+  "analysis_context_rule": {
+    "description": "Evaluate every midpoint between adjacent distinct lateness values pooled over the frozen full-18 action catalog.",
+    "formal_grid_evidence": false,
+    "outcome_derived": true,
+    "proposal_blind": true
+  },
+  "base_case": "mini_terminal_g",
+  "cells": [
+    {
+      "agv_count": 4,
+      "base_case": "mini_terminal_g",
+      "buffer_capacity": 6,
+      "cell_role": "machine_discriminating",
+      "config_sha256": "4a256b34ad3fcc6ecbbb38477eb6cb7fd55cac1d5c1c7fc3ca3e88af2c3f59a6",
+      "demand_multiplier": 1.0,
+      "g_machine_count": 2,
+      "g_process_time_multiplier": 1.0,
+      "non_g_machine_count": 3,
+      "non_g_process_time_multiplier": 0.85,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "physical_cell_index": 0
+    },
+    {
+      "agv_count": 4,
+      "base_case": "mini_terminal_g",
+      "buffer_capacity": 6,
+      "cell_role": "machine_discriminating",
+      "config_sha256": "6859214b8f1d11c5ff998c26e0508349946caf53e9099dcef1390aff3c9b4318",
+      "demand_multiplier": 1.0,
+      "g_machine_count": 2,
+      "g_process_time_multiplier": 1.15,
+      "non_g_machine_count": 3,
+      "non_g_process_time_multiplier": 0.85,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "physical_cell_index": 1
+    },
+    {
+      "agv_count": 4,
+      "base_case": "mini_terminal_g",
+      "buffer_capacity": 6,
+      "cell_role": "machine_discriminating",
+      "config_sha256": "bd5ba109b316c753eeec5fede6bdb66aaa1b12696f846e551d9623fc71300c23",
+      "demand_multiplier": 1.15,
+      "g_machine_count": 2,
+      "g_process_time_multiplier": 1.0,
+      "non_g_machine_count": 3,
+      "non_g_process_time_multiplier": 0.85,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "physical_cell_index": 2
+    },
+    {
+      "agv_count": 4,
+      "base_case": "mini_terminal_g",
+      "buffer_capacity": 6,
+      "cell_role": "machine_discriminating",
+      "config_sha256": "5caeb73f6b21f182c30f218e19254e64f5f7da4c9c890b9c8d8bcb95b6e49da4",
+      "demand_multiplier": 1.15,
+      "g_machine_count": 2,
+      "g_process_time_multiplier": 1.15,
+      "non_g_machine_count": 3,
+      "non_g_process_time_multiplier": 0.85,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "physical_cell_index": 3
+    }
+  ],
+  "confirmation_truth_used": false,
+  "development_basis": "oracle round3 Stage A retained one machine context but the transition cells had narrow margins. This pilot raises T/M/D, AGV, and buffer capacity while keeping G at two machines and varying only demand and G process time.",
+  "diagnostic_design_sha256": "8be37a0f2929887006caea1e4984141e906acee48fe8ef3c2eebbe02067c832d",
+  "diagnostic_script_path": "artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/machine_pressure_pilot_r001.py",
+  "diagnostic_script_sha256": "fbcd60cc49f37239d85d643ef05db87e395161bb04e2568c5317afc24356b1cd",
+  "factor_levels": {
+    "demand_multiplier": [
+      1.0,
+      1.15
+    ],
+    "g_process_time_multiplier": [
+      1.0,
+      1.15
+    ]
+  },
+  "fixed_context_changes": {
+    "agv_count": 4,
+    "buffer_capacity": 6,
+    "g_machine_count": 2,
+    "horizon_min": 700.0,
+    "non_g_machine_count": 3,
+    "non_g_process_time_multiplier": 0.85
+  },
+  "formal_grid_evidence": false,
+  "minimum_deadline_separation_min": 8.0,
+  "n_pairs_per_action_cell": 64,
+  "physical_cell_count": 4,
+  "pilot_id": "machine_pressure_pilot_r001",
+  "required_family": "machine",
+  "schema_version": "oracle-round3-machine-pressure-design-v1",
+  "scientific_question": "Does an explicit terminal-G capacity bottleneck yield broad, split-stable machine-family uplift under the unchanged full-18 action catalog and unchanged round3 gates?",
+  "seed_root": 202911000000,
+  "seed_stride": 10000,
+  "source_commit": "ea5cca87f6ef7d87eadf3b528d1153a08ff20abd",
+  "source_status_before_truth": [
+    " M artifacts/results/current/oracle_diversity/context_development/grid_verdict.json",
+    " M artifacts/results/current/oracle_diversity/context_freeze/attempt_ledger.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/environment_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/qualification_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/stage_summary.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r001/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/oracle_r008_mechanism_probe.py",
+    "?? artifacts/results/current/oracle_diversity_round2/",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/"
+  ],
+  "status": "frozen_before_diagnostic_truth",
+  "round1_execution_protocol_sha256": "67d8799c66f12117e34bd4d4413b9de2fde2d0e850f39b25ad9778c31d122b0e",
+  "round3_gate_protocol_sha256": "b862de8b2c1e56400710a23c06d98c5438fa7ddbe6d5136226cc009a8bcc775d",
+  "worker_plan": {
+    "inner_workers_per_unit": 4,
+    "outer_action_units": 12,
+    "worker_slots": 48
+  }
+}

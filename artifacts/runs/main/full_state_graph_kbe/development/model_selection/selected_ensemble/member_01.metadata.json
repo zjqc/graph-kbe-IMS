@@ -1,0 +1,98 @@
+{
+  "context_sha256": "d96e766940d9d146bb7907d50387dd3cccd5825b4b079881a72fc923ef72dd45",
+  "feature_schema": {
+    "edge_numeric_features": [
+      "position",
+      "queue_kind",
+      "segment_idx",
+      "phases",
+      "rate"
+    ],
+    "edge_types": [
+      "job_to_subclass",
+      "subclass_route_stage",
+      "machine_to_stage",
+      "input_buffer_to_stage",
+      "output_buffer_to_stage",
+      "job_to_input_buffer",
+      "job_to_output_buffer",
+      "queue_predecessor",
+      "job_to_machine",
+      "job_to_agv",
+      "agv_source_stage",
+      "agv_destination_stage",
+      "stage_transport_stage",
+      "reverse_job_to_subclass",
+      "reverse_subclass_route_stage",
+      "reverse_machine_to_stage",
+      "reverse_input_buffer_to_stage",
+      "reverse_output_buffer_to_stage",
+      "reverse_job_to_input_buffer",
+      "reverse_job_to_output_buffer",
+      "reverse_queue_predecessor",
+      "reverse_job_to_machine",
+      "reverse_job_to_agv",
+      "reverse_agv_source_stage",
+      "reverse_agv_destination_stage",
+      "reverse_stage_transport_stage"
+    ],
+    "graph_numeric_features": [
+      "terminal_time",
+      "terminal_target",
+      "absorbing_failure",
+      "terminal_processed",
+      "job_count",
+      "stage_count",
+      "subclass_count",
+      "unreleased_count"
+    ],
+    "graph_schema": "full_state_manufacturing_graph_v1",
+    "node_categorical_features": [
+      "identity_0",
+      "identity_1",
+      "identity_2",
+      "class_idx",
+      "stage_pos",
+      "loc_kind",
+      "stage_idx",
+      "aux_idx",
+      "slot_idx",
+      "phase_left",
+      "flag",
+      "product_idx"
+    ],
+    "node_numeric_features": [
+      "absolute_due_time",
+      "absolute_release_time",
+      "required_count",
+      "completed_count",
+      "deadline_snapshot",
+      "deadline_processed",
+      "capacity",
+      "ready_rank"
+    ],
+    "node_types": [
+      "global",
+      "stage",
+      "input_buffer",
+      "output_buffer",
+      "machine",
+      "agv",
+      "subclass",
+      "job"
+    ]
+  },
+  "metadata_sha256": "f01423128d2d85e19a9f91aec6017f3ed3bd68ca97613cb06f5723eede453cee",
+  "model_config": {
+    "activation": "silu",
+    "dropout": 0.05,
+    "hidden_dim": 96,
+    "message_blocks": 3,
+    "mlp_layers": 2
+  },
+  "schema_version": "full_state_graph_committor_checkpoint_v1",
+  "seed": 2026109002,
+  "source_commit": "23020939eb79a2b947e5c8000b939fce46274fb7",
+  "weights_file": "member_01.weights.pt",
+  "weights_sha256": "aad5fbc61640684406ad1e8c2980bac949a8baf73ee9d90f796f01ce99099227"
+}

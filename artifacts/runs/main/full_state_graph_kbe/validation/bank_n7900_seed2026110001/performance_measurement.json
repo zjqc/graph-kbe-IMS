@@ -1,0 +1,18 @@
+{
+  "completed_replications": 7900,
+  "elapsed_seconds": 824.8236260999984,
+  "fallback_to_serial": false,
+  "measured": false,
+  "peak_ram_fraction": 0.022115619365647786,
+  "peak_ram_gib": 2.8142166137695312,
+  "pilot_repeat": null,
+  "raw_total_size_bytes": 16552665446,
+  "repeat_index": null,
+  "result_sha256": "7f902356a69fd2e34be64a493743dfbc4b517cdf1e8e76dcb042b85d0aafb3f0",
+  "retained_row_count": 94800,
+  "schema_version": "full_state_graph_performance_measurement_v1",
+  "seed_manifest_sha256": "0b0576f357e3f395956df6cf4e9d6daa326023edd2d62d6efca07e7875381ebf",
+  "worker_failures": 0,
+  "worker_slots": 42,
+  "workload_sha256": "a85468a6b6dd9be3ce850d0087a6ff1b1b4e680a221d2f84a6fa7f680e526f99"
+}

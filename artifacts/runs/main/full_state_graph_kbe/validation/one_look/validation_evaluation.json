@@ -1,0 +1,47 @@
+{
+  "endpoint_minus_graph_kbe": null,
+  "gate": {
+    "failed_predicates": [
+      "projected_minus_graph_kbe_ci_lower_strict"
+    ],
+    "gate5a_passed": false,
+    "gate5b_passed": false,
+    "gate5b_tested": false,
+    "predicate_results": {
+      "graph_kbe_brier_skill_minimum": true,
+      "graph_kbe_calibration_gap_maximum": true,
+      "graph_kbe_ece_maximum": true,
+      "integrity_error_count_zero": true,
+      "projected_minus_graph_kbe_ci_lower_strict": false,
+      "validation_look_count_exact": true
+    },
+    "schema": "graph_kbe_validation_gate_v1",
+    "status": "G5A_failed_G5B_not_tested"
+  },
+  "graph_kbe_metrics": {
+    "absolute_calibration_gap": 0.022521727110045804,
+    "brier": 0.13114255502742184,
+    "brier_skill_vs_reference": 0.20452534957261004,
+    "calibration_gap": 0.022521727110045804,
+    "ece": 0.022531521201903514,
+    "log_loss": 0.41372069892428004,
+    "n_independent_path_clusters": 7900,
+    "n_rows": 94800,
+    "predictive_checkpoint_metric": 0.15366917918339648,
+    "reference_brier": 0.16486075949367085,
+    "reference_mode": "scalar_training_climatology",
+    "reference_probability": 0.8
+  },
+  "integrity_error_count": 0,
+  "projected_minus_graph_kbe": {
+    "ci_lower": -0.0055458318294327,
+    "cluster_contribution": "mean_paired_brier_difference_within_path",
+    "cluster_standard_error": 0.0008827645856709602,
+    "confidence_level": 0.95,
+    "estimate": -0.004093642987747224,
+    "interval_sides": "lower",
+    "n_independent_path_clusters": 7900
+  },
+  "schema": "graph_kbe_validation_evaluation_v1",
+  "validation_look_count": 1
+}

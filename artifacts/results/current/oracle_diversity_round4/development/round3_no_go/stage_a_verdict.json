@@ -1,0 +1,164 @@
+{
+  "buffer_monotonicity_required": false,
+  "buffer_quota_required": false,
+  "context_set_verdict": {
+    "buffer_quota_required": false,
+    "context_count": 8,
+    "distinct_practical_reporting_action_count": 4,
+    "eligible": false,
+    "family_counts": {
+      "buffer": 4,
+      "machine": 3,
+      "transport": 1
+    },
+    "minimum_deadline_separation_min": 8.002557,
+    "physical_cell_count": 4,
+    "practical_reporting_action_counts": {
+      "agv_plus_1_and_g_input_buffer_plus_1": 2,
+      "g_input_buffer_plus_1_and_d_output_buffer_plus_1": 1,
+      "g_input_buffer_plus_2": 4,
+      "g_machine_plus_1": 1
+    },
+    "reasons": [
+      "candidate_gate_failure"
+    ],
+    "same_trace_practical_action_switch_count": 3,
+    "schema_version": "oracle-round3-context-set-verdict-v1",
+    "selected_context_ids": [
+      "variant2_buffer_dmean065_fixedsd1875__due_m000112429085",
+      "variant2_buffer_dmean065_fixedsd1875__due_m000120452530",
+      "variant2_buffer_dmean075_fixedsd1875__due_m000108653824",
+      "variant2_buffer_dmean075_fixedsd1875__due_m000117120075",
+      "variant2_transition_tr074_tcv128__due_m000023246058",
+      "variant2_transition_tr074_tcv128__due_m000031613851",
+      "variant2_transition_tr074_tcv136__due_m000022659602",
+      "variant2_transition_tr074_tcv136__due_m000030662159"
+    ],
+    "selected_rows_sha256": "bc1756b867d5e9fe51cd6c766da8430a83f63758ca68419cb1df8f90c58102c7"
+  },
+  "gate_lowered": false,
+  "manuscript_replacement_authorized": false,
+  "protocol_freeze_sha256": "b3bcd10d2c73b91eacb56a482aa5f3c4658e03afb263916ca0dd33091e0135c1",
+  "protocol_sha256": "b862de8b2c1e56400710a23c06d98c5438fa7ddbe6d5136226cc009a8bcc775d",
+  "raw_exact_id_drift_count": 4,
+  "reasons": [
+    "candidate_gate_failure",
+    "oracle_mechanism_family_drift",
+    "practical_oracle_set_disjoint"
+  ],
+  "replication_audits": [
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000112429085",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [],
+      "raw_exact_id_drift": true,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "oracle_mechanism_family_drift",
+        "practical_oracle_set_disjoint"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000120452530",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [],
+      "raw_exact_id_drift": true,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "practical_oracle_set_disjoint"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000108653824",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_input_buffer_plus_2"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "candidate_gate_failure"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000117120075",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [],
+      "raw_exact_id_drift": true,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "practical_oracle_set_disjoint"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000023246058",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "candidate_gate_failure"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000031613851",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "candidate_gate_failure"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000022659602",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": true,
+      "raw_exact_identity_required": false,
+      "reasons": [
+        "candidate_gate_failure",
+        "oracle_mechanism_family_drift"
+      ],
+      "replicated": false,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000030662159",
+      "mechanism_family_identity_required": true,
+      "practical_set_intersection": [
+        "g_machine_plus_1"
+      ],
+      "raw_exact_id_drift": false,
+      "raw_exact_identity_required": false,
+      "reasons": [],
+      "replicated": true,
+      "schema_version": "oracle-diversity-round3-context-replication-audit-v1"
+    }
+  ],
+  "schema_version": "oracle-round3-stage-verdict-v1",
+  "seed_extension_used": false,
+  "source_commit": "ea5cca87f6ef7d87eadf3b528d1153a08ff20abd",
+  "stage": "stage-a",
+  "stage_a_assessments_sha256": "dc4c17a2802d056997a6910944ae4496a810c78125d7eea37688f92d1b7f59db",
+  "stage_a_verdict_sha256": "b97d3175b3be4efcbcbe16d89f7a616f9956b39d93ff65351083a01e6837602b",
+  "status": "no_go_stage_a"
+}

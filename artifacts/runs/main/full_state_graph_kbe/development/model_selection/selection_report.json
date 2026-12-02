@@ -1,0 +1,13 @@
+{
+  "brier_difference_between_kbe_candidates": 0.0008727633042982519,
+  "development_gate_passed": true,
+  "endpoint_final_epoch_count": 35,
+  "endpoint_mean_brier": 0.13071787673504043,
+  "final_epoch_count": 44,
+  "selected_candidate": "G2_KBE_1",
+  "selected_mean_brier": 0.13156146498881222,
+  "selected_minus_endpoint_brier": 0.0008435882537717876,
+  "selection_reason": "strictly_lower_brier",
+  "status": "development_kbe_candidate_selected",
+  "validation_bank_allowed": true
+}

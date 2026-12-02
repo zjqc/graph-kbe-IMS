@@ -1,0 +1,34 @@
+{
+  "candidate_context_count": 336,
+  "candidate_context_sha256": "3df4bb948bcb01daa04984aacc0fb1128e5a4cff187ae7cd4edf6c9f941d189d",
+  "catalog_sha256": "89fa2fc31a68cdc914a5bb92df8d71743e2e113bf0584661f5073e96c921c1a8",
+  "catalog_source_file_sha256": "34739f544d278b7a449d5da681b0dad94301734e0d3e42cede25ddc06508861a",
+  "confirmation_truth_opened": false,
+  "full_action_count": 52,
+  "historical_renderer_refactored": false,
+  "maximal_action_ids": [
+    "g_machine_plus_1",
+    "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_1"
+  ],
+  "physical_grid_count": 48,
+  "physical_grid_sha256": "53de42e8943d053794319368d2bf792781cb21ec168de80e7cf0f6853bba0408",
+  "pilot_summary_sha256": "746148eaafffe9bd4307a9fc488fde73d599e4fa328b6b21a12c14c799a108d1",
+  "primary_action_count": 18,
+  "protocol_file_sha256": "aaa4cde6fe1b8ad601b5579893d12c8f05cef990682d9331659fa6d711b55ad4",
+  "protocol_freeze_identity_sha256": "c9cac4e275d04a62aa637f2cd09e822ee1469cb0f53af7a4182e4b8b594e8657",
+  "protocol_path": "<DRIVE>\\<REPO>\\configs\\oracle_diversity.json",
+  "protocol_sha256": "707e5b39251e7294eba30ec195ed38e1642706d9d7c95edbb2d4c62be83f3bf3",
+  "schema_version": "oracle-protocol-freeze-v1",
+  "seed_collision_audit_sha256": "744d3187ea70c8b49f8d5351a2ca38a9759dca3f1c980962111613bc776176dc",
+  "seed_registry_sha256": "3cf9e490693a4f092cb19c2165ab1c2a1901b9d0955e510f90c69d8b0b5a0e90",
+  "selected_cpu_profile_sha256": "b18690ee30d3be42424063194622bf88555b4943ab15dae9143af56dc82a94fa",
+  "smoke_scientific_result_sha256": "04a2816995525577820daee64b3737f501997b7f68810faf8009ae04750116ec",
+  "source_identity": {
+    "source_commit": "bd1c8263b5941f36ea5562cf1391abdd55a3fee2",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "frozen_before_context_truth"
+}

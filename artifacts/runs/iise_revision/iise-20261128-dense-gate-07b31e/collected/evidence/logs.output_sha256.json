@@ -1,0 +1,21 @@
+{
+    "logs/audit.command.json":  "f7e6d93ef7063fa3768ee056153fed7e9614dd8e02e018e807cc8da0490c2662",
+    "logs/audit.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/audit.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/audit.stdout.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/environment.json":  "a86f3be7745584f0a9ce26fb2a3e61cc10251fefd9c39f33c904c571f923871b",
+    "logs/environment.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/screen.command.json":  "c3b421da3bae167f35842a1ac2dce13f67dc614f90ac2e0d0092fb064cbd7739",
+    "logs/screen.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/screen.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/screen.stdout.log":  "620e54f598cfa0c3f35df3c013a7cd65626cfb0b67470232df8ea9e5bcbf24c2",
+    "logs/tests.command.json":  "da4f1a6db9e93d849920b54a2942692c5d94d2c1befa667e2ac6ec14ecf544ce",
+    "logs/tests.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/tests.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/tests.stdout.log":  "8249a4d09c47156130cc11fc17eb5cf691b39c7bbbbf64e0389278d0b6a80fc4",
+    "logs/validation.command.json":  "40dfa484e6d569fc2281532e012e576c8ec8881d85353e0acfbd859d908e5eb0",
+    "logs/validation.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/validation.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/validation.stdout.log":  "2577bda8e90d4859956cbef0f799b13372751d78d43c1cd2c47f1c4bf5dedf0f"
+}

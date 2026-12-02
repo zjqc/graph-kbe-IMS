@@ -1,0 +1,11 @@
+{
+  "command": {
+    "protocol_freeze_sha256": "9aa323a2d038bdb02a088f263fea7079b190bec4c4c26355f11465b8a36393aa",
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "raw_root": "<DRIVE>\\<REPO>\\artifacts\\runs\\oracle_diversity_round5\\context_qualification\\stage_a\\raw_action_matrix",
+    "source_commit": "9281b99517d750a8d72e5aedc249db9111db4d88",
+    "stage": "stage-a-truth"
+  },
+  "command_manifest_sha256": "6b052f626d52c72f0f79e262cb46d9704e5793420e5b173874263ca13f78f240",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

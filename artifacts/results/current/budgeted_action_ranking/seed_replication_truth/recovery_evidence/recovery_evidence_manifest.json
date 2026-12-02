@@ -1,0 +1,61 @@
+{
+  "schema_version": "budgeted-action-ranking-replication-runtime-recovery-evidence-v1",
+  "status": "replication_runtime_metadata_recovery_complete",
+  "frozen_simulation_source_commit": "98ecb040eec4e956ec6a2ca5bffae4fd9e50a26e",
+  "truth_artifact_commit": "e1d2a3a53f854d1b2b1bd3ffd25580f369fdfbee",
+  "truth_artifact_sha256": "3fce42216c9bbedbdd346f16dc3ceb4b5a512f30bcbc13dc5c45a2503325e4bf",
+  "matrix_scientific_result_sha256": "d05d0f672db799d4edd505ab93f8a9a78453f471a82ba75563dad9b3c87ca5a7",
+  "initial_attempt": {
+    "started_utc": "2026-08-09T09:24:52.2233287Z",
+    "finished_utc": "2026-08-09T14:09:35.3429957Z",
+    "end_to_end_wall_seconds": 17083.113749,
+    "exit_code": 1,
+    "failure": "runtime partition ID is unsupported"
+  },
+  "recovery_contract": {
+    "scope": "runtime_partition_metadata_whitelist_only",
+    "resumed_action_cell_count": 208,
+    "simulation_action_cell_rerun_count": 0,
+    "simulation_path_rerun_count": 0,
+    "ranking_or_metric_change_count": 0,
+    "seed_or_sample_size_change_count": 0,
+    "gate_or_threshold_change_count": 0
+  },
+  "files": [
+    {
+      "filename": "README.md",
+      "sha256": "021b1c9ff5ddde6320d4aeba2def23e8c82cf75aac3599df34e39195fe4daebb",
+      "size_bytes": 1475
+    },
+    {
+      "filename": "attempt1_launcher.log",
+      "sha256": "c8cb4754f895b5034d7b16733c4a9ee05dff883cdaf0dd2025fdd82446a2eb00",
+      "size_bytes": 301
+    },
+    {
+      "filename": "attempt1_stderr.log",
+      "sha256": "011471ef1296f5d812a0b1d214a9baa46cb038a839e2a551d41135a28396f2d1",
+      "size_bytes": 483
+    },
+    {
+      "filename": "attempt2_stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "filename": "attempt2_stdout.log",
+      "sha256": "e54d01146895e5b2fe796eb067f47c835d650cb5419be4fcac10f4171e0fee27",
+      "size_bytes": 1096
+    },
+    {
+      "filename": "runtime_partition_failure_traceback.txt",
+      "sha256": "bd10216935f45b1d0623c3e44d52bdf24bd5b8a5ede54058fd581c2ddb5f0630",
+      "size_bytes": 1022
+    },
+    {
+      "filename": "runtime_partition_recovery.py",
+      "sha256": "bf132ff90a85073c4de5529123620fbdb33549ea518e2bc86854413ff2d0d029",
+      "size_bytes": 5225
+    }
+  ]
+}

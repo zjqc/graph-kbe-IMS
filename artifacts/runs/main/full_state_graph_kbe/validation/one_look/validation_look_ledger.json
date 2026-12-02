@@ -1,0 +1,12 @@
+{
+  "fit_or_recalibrate_on_validation": false,
+  "input_identity_sha256": "8e5fc61e2119f23d0b74f5ff2b102ba808c6bfa442b793096ea2cbdbacd053dc",
+  "rerun_permitted": false,
+  "schema": "graph_kbe_validation_look_ledger_v1",
+  "source_commit": "ca0ed149f026c79f432de89999824ce686965941",
+  "started_at": "2026-07-23T11:03:09.887194+00:00",
+  "status": "validation_look_started",
+  "validation_freeze_sha256": "66b6ef1a6ad595f1d828eadac65461f8e6122c173206dc30a3ae7f40463376a9",
+  "validation_look_count": 1,
+  "validation_path_count": 7900
+}

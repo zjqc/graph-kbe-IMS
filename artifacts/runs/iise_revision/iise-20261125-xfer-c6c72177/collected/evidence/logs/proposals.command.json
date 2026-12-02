@@ -1,0 +1,21 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_transfer",
+                      "proposals",
+                      "--design",
+                      "configs/iise_revision_transfer.json",
+                      "--protocol",
+                      "configs/v15_full_state_graph_kbe_preregistration.json",
+                      "--published",
+                      "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\development\\model_selection_v3",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-xfer-c6c72177/proposals",
+                      "--workers",
+                      "54"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-xfer-c6c72177\\workspace",
+    "start_utc":  "2026-11-25T11:41:03.3408540Z",
+    "job_file_sha256":  "d1e32abde1f5ebb49b516ebcba46d115874fefc1f6f133ae609f21848bab99ea"
+}

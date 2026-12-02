@@ -1,0 +1,161 @@
+{
+  "schema_version": "prospective-engineering-design-protocol-v1",
+  "status": "prospective_protocol_frozen_before_outcomes",
+  "scope": {
+    "domain": "synthetic_four_stage_acyclic_manufacturing_island",
+    "claim_domain": "declared_synthetic_engineering_grammar_and_frozen_factorial_only",
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "network_role": "gray_box_counterfactual_action_screening",
+    "simulation_role": "independent_paired_crn_truth_and_decision_certificate",
+    "broad_topology_generalization_authorized": false
+  },
+  "chronology": {
+    "formal_outcomes_opened": false,
+    "formal_truth_stage_must_follow_committed_protocol": true,
+    "proposal_rankings_must_be_committed_before_truth": true,
+    "post_outcome_retuning_allowed": false,
+    "cell_replacement_allowed": false,
+    "adaptive_sample_size_allowed": false,
+    "failed_and_unresolved_cells_retained": true
+  },
+  "frozen_predictor": {
+    "model_family": "ridge_anchored_full_state_graph_KBE",
+    "selected_candidate": "G2_KBE_1",
+    "model_identity_sha256": "0c33fefc9a469935ebe448cc668490795c123cb9c234fc518528c30d67e46fb5",
+    "development_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "training_data_provenance_sha256": "2c0da0bd98afaf3feee2e651d3b14615316d90f7fe4066028e5be7d6469cbf51",
+    "predictor_identities": {
+      "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+      "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+    },
+    "graph_protocol_path": "configs/full_state_graph_kbe_preregistration.json",
+    "graph_protocol_file_sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e",
+    "fit_reexecution_allowed": false,
+    "weight_retuning_allowed": false,
+    "validation_outcomes_may_be_reopened": false
+  },
+  "action_catalog": {
+    "source_spec_path": "configs/engineering_action_catalog.json",
+    "source_spec_file_sha256": "036bf7dae799c4b7256ed4f0e776076a73adb88576b8d4453f5fb402d7b059b0",
+    "variant_id": "half_module_standalone",
+    "expected_action_ids": [
+      "no_action",
+      "g_machine_plus_1",
+      "agv_plus_1",
+      "g_input_buffer_plus_2",
+      "g_input_buffer_plus_4",
+      "d_output_buffer_plus_2",
+      "g_machine_plus_1_and_agv_plus_1",
+      "g_machine_plus_1_and_g_input_buffer_plus_2"
+    ],
+    "catalog_complete_relative_to_declared_grammar": true,
+    "maximum_bundle_order": 2
+  },
+  "case_design": {
+    "base_case_id": "mini_terminal_g",
+    "base_profile": "validation",
+    "base_replicate": -1,
+    "physical_factors": [
+      {
+        "factor_id": "g_process_time_multiplier",
+        "levels": [
+          1.0,
+          1.1
+        ],
+        "application": "multiply_G_process_mean_and_standard_deviation"
+      },
+      {
+        "factor_id": "transport_time_multiplier",
+        "levels": [
+          1.0,
+          1.15
+        ],
+        "application": "multiply_travel_load_and_unload_durations"
+      }
+    ],
+    "physical_factorial": "full_2_by_2_cartesian",
+    "deadline_contexts_min": [
+      0.0,
+      -8.0
+    ],
+    "deadline_context_role": "same_physical_trace_recensoring",
+    "physical_cell_count": 4,
+    "analysis_context_count": 8
+  },
+  "sampling": {
+    "proposal_paths_per_context": 32,
+    "truth_pairs_per_action_cell": 1024,
+    "proposal_seed_formula": "202620000000 + 10000*context_index + pair_index",
+    "truth_seed_formula": "202621000000 + 10000*physical_cell_index + pair_index",
+    "pair_index_origin": 1,
+    "family_alpha": 0.05,
+    "simultaneous_analysis_context_count": 8,
+    "planned_non_no_action_count": 7,
+    "regret_tolerance": 0.03,
+    "all_tie_width_target": 0.017,
+    "fixed_look_count": 1
+  },
+  "estimands": {
+    "primary_endpoint": "all_jobs_complete_by_due",
+    "primary_truth": "paired_crn_action_minus_no_action_success_probability",
+    "primary_screening_model": "G2_KBE_1",
+    "proposal_comparators": [
+      "projected_ridge",
+      "factor_aware_engineering_heuristic",
+      "no_action"
+    ],
+    "proposal_ablation": "RA_G2_025_fixed_weight_no_retune",
+    "screening_metrics": [
+      "cellwise_action_kendall",
+      "cellwise_top3_recall",
+      "selected_action_uplift_regret",
+      "top3_contains_uplift_oracle"
+    ],
+    "decision_evidence": [
+      "normalized_cost",
+      "simultaneous_paired_interval",
+      "utility_lcb",
+      "robust_pareto",
+      "regret_ucb"
+    ],
+    "benefit_per_success_grid": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      10.0,
+      20.0,
+      30.0,
+      80.0
+    ],
+    "cost_scale_grid": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "secondary_mechanism_diagnostic": "known_factor_to_explicit_resource_intervention_alignment",
+    "runtime_comparison": "amortized_frozen_model_screening_including_state_bank_vs_full_eight_action_truth",
+    "training_time_excluded_from_per_decision_runtime": true
+  },
+  "runtime": {
+    "logical_cpu_count": 56,
+    "outer_physical_cells": 3,
+    "inner_workers_per_cell": 16,
+    "native_threads_per_worker": 1,
+    "reserved_logical_cpus": 8,
+    "gpu_device": "cuda:0"
+  },
+  "artifact_contract": {
+    "runtime_root": "artifacts/runs/prospective_design/round1",
+    "tracked_root": "artifacts/results/current/prospective_design",
+    "protocol_freeze_path": "artifacts/results/current/prospective_design/protocol_freeze/protocol_freeze.json",
+    "proposal_stage": "frozen_proposals",
+    "truth_stage": "paired_truth",
+    "analysis_stage": "prospective_analysis",
+    "raw_vectors_allow_pickle": false
+  }
+}

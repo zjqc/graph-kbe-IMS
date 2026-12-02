@@ -1,0 +1,34 @@
+{
+  "file_sizes": {
+    "checkpoint.json": 2646,
+    "predictions.npz": 90357,
+    "weights.pt": 9470747,
+    "worker.json": 2635
+  },
+  "files": {
+    "checkpoint.json": "c1235f2f1c07a000bd6d658daf11e5f66d22ebdcaa0017dc6d81223f1a95af1b",
+    "predictions.npz": "406a91f810cfd6f9c8cbc3980f4d1f2eaeb8d402c6fdb5dc57fb84a7c1b544f8",
+    "weights.pt": "dbc8bd3eafc8f1dc87db08cd7cc2e68ba0f11d65929ce9908292dfce22020050",
+    "worker.json": "54f1f011ef12b5184248a93db0ee13ce2ba16ecc558a0807780465a279e425f8"
+  },
+  "fit_id": "final/endpoint/seed=2026109002",
+  "metadata": {
+    "candidate_id": "G0_ENDPOINT",
+    "checkpoint_state_sha256": "ec7bdee73aa60b1cae1148cd09dae1f23b17e9c019c241d5c6a2b9d44560b14a",
+    "coalesce_graph_transfers": false,
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "device": "cuda:0",
+    "epoch_count": 35,
+    "imported_prefix_manifest_sha256": "5060a771ec8a19f4df7633a0e3539b74321c466728d173029b7e8e672a016b00",
+    "prediction_values_sha256": "96354d3824a4a64b333bbe284a583d54b5f61e8c940444e8e20f37eaa6ef0b0c",
+    "prefetch_batches": true,
+    "profile": "seed-workers-3",
+    "protocol_sha256": "e6fa6e17155a6c3efa250849391f95df16d58cc66753cf991c2b6278e843bd12",
+    "seed": 2026109002,
+    "source_commit": "23020939eb79a2b947e5c8000b939fce46274fb7"
+  },
+  "receipt_sha256": "b7c537b8b35d2a329753a16c8a7b54d3516cc1ad561ace3b8353124df82ac47b",
+  "schema": "g3r2r1_fit_complete_v1",
+  "sequence_index": 4
+}

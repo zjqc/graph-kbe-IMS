@@ -1,0 +1,22 @@
+{
+  "frozen_worker_slots": 48,
+  "host_capacity_sufficient": true,
+  "legacy_process_exclusivity_audit": {
+    "competing_process_count": 0,
+    "current_pid": 35504,
+    "exclusive": true,
+    "scanned_process_count": 286,
+    "schema_version": "full_state_graph_process_audit_v1"
+  },
+  "logical_cpu_count": 56,
+  "performance_tuned_from_outcomes": false,
+  "preflight_runtime_audit_sha256": "aae20190f35440d93b9fb672384db0ed3d00feeb2a32fa9e448403db49c321c5",
+  "process_exclusivity_audit": {
+    "conflicting_processes": [],
+    "current_pid": 35504,
+    "exclusive": true,
+    "repo_root": "<DRIVE>\\<REPO>",
+    "schema_version": "oracle-diversity-round2-host-formal-process-audit-v1"
+  },
+  "schema_version": "oracle-round2-preflight-runtime-audit-v1"
+}

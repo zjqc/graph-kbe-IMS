@@ -1,0 +1,54 @@
+{
+  "best_median_throughput_replications_per_second": 11.118825600685932,
+  "best_median_throughput_worker_slots": 48,
+  "candidate_summaries": {
+    "42": {
+      "eligible": true,
+      "maximum_throughput": 8.490432827175642,
+      "median_throughput": 8.476816317416242,
+      "minimum_throughput": 8.32971591739368,
+      "peak_ram_gib": 3.9749984741210938,
+      "worker_slots": 42
+    },
+    "48": {
+      "eligible": true,
+      "maximum_throughput": 11.218126864047798,
+      "median_throughput": 11.118825600685932,
+      "minimum_throughput": 11.096998272372867,
+      "peak_ram_gib": 4.522193908691406,
+      "worker_slots": 48
+    },
+    "52": {
+      "eligible": true,
+      "maximum_throughput": 8.545565113414241,
+      "median_throughput": 8.481687480672502,
+      "minimum_throughput": 8.481328269122976,
+      "peak_ram_gib": 4.894931793212891,
+      "worker_slots": 52
+    }
+  },
+  "environment_manifest_sha256": "03ec096e2a9fe468bf196d0bccbc9a22a36ea03475ad50dacb276dcd45b50192",
+  "logical_cpu_count": 56,
+  "near_optimal_fraction": 0.97,
+  "ram_total_gib": 127.25018310546875,
+  "result_identity_verified": true,
+  "result_sha256": "1a2da30e85fc86358d88c8198d93c46b16d19f2da4d80dac919770f45f5b5b87",
+  "schema_version": "oracle-selected-cpu-profile-v1",
+  "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+  "selected_cpu_profile_sha256": "7f4b16005096aadcfb0f7b107f6ef4785c7025e29b62663c733279f33921366d",
+  "selected_plan": {
+    "inner_workers_per_unit": 16,
+    "outer_action_units": 3,
+    "worker_slots": 48
+  },
+  "selected_worker_slots": 48,
+  "selection_threshold_replications_per_second": 10.785260832665355,
+  "source_identity": {
+    "source_commit": "bd1c8263b5941f36ea5562cf1391abdd55a3fee2",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "selected_before_context_truth",
+  "workload_sha256": "7630625c97ff64ad4f8619085f2e9bd87688a5e8f14c524ffe67c0b52490727e"
+}

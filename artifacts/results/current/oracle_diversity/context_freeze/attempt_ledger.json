@@ -1,0 +1,26 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "attempt-0001",
+      "attempt_identity_sha256": "2064c8dbfd2e691be6a4fb217bced290998666644bc39d970f5a5997fb7ebe50",
+      "attempt_index": 1,
+      "confirmation_truth_used": false,
+      "evidence_partition": "development",
+      "previous_attempt_identity_sha256": null,
+      "source_hashes": {
+        "configuration_sha256": "de363632c0d0a884596528d5c073e7c90516cf5bbfbcc6b6b5f04c5028149c5d",
+        "protocol_sha256": "23bc27f68baf0815be223e48e036dfd7c95c6f618f55350e72acc7a328b110a6",
+        "result_manifest_sha256": "8ee0b3e40bdb2cdf18916646a57069ab9e63f30b91247ba1b7f13f3df52403a9",
+        "seed_manifest_sha256": "3cf9e490693a4f092cb19c2165ab1c2a1901b9d0955e510f90c69d8b0b5a0e90",
+        "source_commit": "7e83404ff2f19959a329257beeca0f0d80de3a86"
+      },
+      "stage_id": "context_r001_context_development",
+      "terminal": {
+        "failure_category": "missing_buffer_package",
+        "status": "failed"
+      }
+    }
+  ],
+  "ledger_identity_sha256": "8aeb445adad793a0bd88c58d513ca23205662ee1b9ed2e798fc443a8e395f374",
+  "schema_version": "oracle-attempt-ledger-v1"
+}

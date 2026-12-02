@@ -1,0 +1,14 @@
+{
+  "action_id": "agv_plus_1",
+  "base_seed": 202920030000,
+  "config_sha256": "22c1b68041f4f1d8379479400158136668a8f44317e642444915d4695357ac5f",
+  "elapsed_seconds": 198.46947040001396,
+  "matrix_identity_sha256": "631edea84382967f9c68a2eb0a44c3e47cf3e43763e557ce5fdcatalog_auditc5874ac83",
+  "metrics_sha256": "56178450d07f9d7e132de17088fada98e8ec2984beedc38d3621beb0f983f33d",
+  "n_pairs": 256,
+  "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+  "raw_npz_sha256": "23f662900abaee9dd4369d77405d26ab58523bf5184aeba2ecbc7f738811f6ca",
+  "schema_version": "budgeted-action-result-v1",
+  "seed_vector_sha256": "78f402e4f8ab18e145f5837db67112e1d3606eca1612b5be87f4d6c9d4743d3c",
+  "timer": "time.perf_counter"
+}

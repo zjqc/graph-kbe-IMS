@@ -1,0 +1,43 @@
+{
+  "expected_decision_path": [
+    "agv_minus_1",
+    "no_action"
+  ],
+  "failure_reasons": [],
+  "manuscript_claim_gate_passed": true,
+  "replicate_paths": [
+    {
+      "decision_status_path": [
+        "certified_action",
+        "certified_no_change"
+      ],
+      "failures": [],
+      "replicate_id": "validation_round4_0",
+      "selected_action_path": [
+        "agv_minus_1",
+        "no_action"
+      ]
+    },
+    {
+      "decision_status_path": [
+        "certified_action",
+        "certified_no_change"
+      ],
+      "failures": [],
+      "replicate_id": "validation_round4_1",
+      "selected_action_path": [
+        "agv_minus_1",
+        "no_action"
+      ]
+    }
+  ],
+  "schema_version": "bidirectional-rightsizing-gate-round4",
+  "status": "tightened_shrinkage_case_supported_round4",
+  "supported_claim": "Within the frozen signed terminal-G/shared-AGV grammar and a tightened due-date companion, the same paired-DES reliability/utility/Pareto/regret chain certifies one contraction that is not all-success, rejects the competing machine removal, and certifies no-change when further removal fails the service gate.",
+  "unsupported_claims": [
+    "negative expansion scores prove excess capacity",
+    "Graph-KBE supports arbitrary negative state transforms",
+    "buffer contraction is validated",
+    "the synthetic result is a real-plant decommissioning certificate"
+  ]
+}

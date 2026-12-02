@@ -1,0 +1,41 @@
+{
+  "confirmation_outcomes_used": false,
+  "dataset_manifest_sha256": "7d42584f1d95a56475c8df278a9e15281baaf77342cf70f631ffc40c9290ea65",
+  "evaluation_sha256": "0ea877bec3b4e455f1702d8268c7ab61046f1a3fd9acb99104f46a273f854ab2",
+  "files": {
+    "development_model_preflight.json": "660094726752073981bd12634947f2256fc88044ff64b3886f329b6fc978a13d",
+    "validation_evaluation.json": "5e98a0a95402c69e022f9d2a936ce8b57377883a7586e86559954ce476360653",
+    "validation_input_preflight.json": "0ca80c17ff14d9fd3099198ce21cd6e5a3bbbb898ef611adb6f60a1ba0e3b6d5",
+    "validation_look_ledger.json": "b67437ba8d95c911d306f0b3ec427fce4eff12241346c8b512ba46d58faae652",
+    "validation_predictions.npz": "16ec2fea203125fd863faf621497f51e8b0c49cf7cd8aea96b59a9e76ae9e440",
+    "validation_terminal.json": "d1f72fef4fbb9165841f4c56f30905acca7eec7e0529a200b013c3cdd023a3d4"
+  },
+  "fit_reexecution_count": 0,
+  "gate": {
+    "failed_predicates": [
+      "projected_minus_graph_kbe_ci_lower_strict"
+    ],
+    "gate5a_passed": false,
+    "gate5b_passed": false,
+    "gate5b_tested": false,
+    "predicate_results": {
+      "graph_kbe_brier_skill_minimum": true,
+      "graph_kbe_calibration_gap_maximum": true,
+      "graph_kbe_ece_maximum": true,
+      "integrity_error_count_zero": true,
+      "projected_minus_graph_kbe_ci_lower_strict": false,
+      "validation_look_count_exact": true
+    },
+    "schema": "graph_kbe_validation_gate_v1",
+    "status": "G5A_failed_G5B_not_tested"
+  },
+  "input_identity_sha256": "8e5fc61e2119f23d0b74f5ff2b102ba808c6bfa442b793096ea2cbdbacd053dc",
+  "materialized_dataset_manifest_sha256": "7d42584f1d95a56475c8df278a9e15281baaf77342cf70f631ffc40c9290ea65",
+  "model_identity_sha256": "0c33fefc9a469935ebe448cc668490795c123cb9c234fc518528c30d67e46fb5",
+  "open_allowed": false,
+  "predictions_sha256": "16ec2fea203125fd863faf621497f51e8b0c49cf7cd8aea96b59a9e76ae9e440",
+  "schema": "graph_kbe_validation_terminal_v1",
+  "source_commit": "ca0ed149f026c79f432de89999824ce686965941",
+  "status": "formal_G5_validation_complete",
+  "validation_look_count": 1
+}

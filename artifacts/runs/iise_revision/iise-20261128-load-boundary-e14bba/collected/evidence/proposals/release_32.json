@@ -1,0 +1,1226 @@
+{
+  "bank_manifest_sha256": "195e0b01c7e6054e41bb2866d69503c371d84b80304a2960db366351a85eee08",
+  "bank_metadata": {
+    "case_id": "release_32",
+    "completed_replications_per_second": 3.3341185703758804,
+    "confirmation_outcomes_used_for_tuning": false,
+    "elapsed_seconds": 19.195478099863976,
+    "evidence_partition": "proposal_before_independent_truth",
+    "fallback_to_serial": false,
+    "integrity_error_count": 0,
+    "native_threads_per_worker": 1,
+    "path_bank_timing": {
+      "chunk_size": 1,
+      "elapsed_sec": 19.193096900125965,
+      "max_pending_chunks": 32,
+      "n_jobs": 16,
+      "path_tape_dir": "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-load-boundary-e14bba\\proposals\\banks\\release_32\\raw_tapes\\run_1795871600_37176",
+      "path_tape_storage": "npz_shards",
+      "payload_guard": null,
+      "rep_per_sec": 3.3345322192157516,
+      "section": "Graph-KBE iise_revision_transfer release_32 workers=16"
+    },
+    "path_count": 64,
+    "peak_process_tree_ram_fraction": 0.009960852714107894,
+    "peak_process_tree_ram_gib": 1.2674522399902344,
+    "phase": "iise_revision_transfer",
+    "ram_total_gib": 127.24334716796875,
+    "raw_audit": {
+      "calendar_sequence_sha256": "efc0f91e0420a7829ec42e6659b01aec4ced369e4dbdbe7e7ac6b50485d87d8f",
+      "context_sha256": "b6c4e4d009170ada77eb15d2596ca3a0c65e0858701b06e5b065c41a3be5dd4c",
+      "enabled_event_count": 5724,
+      "information_structure": "conditioned_calendar",
+      "integrity_error_count": 0,
+      "interface_count": 3008,
+      "missing_successor_event_count": 0,
+      "partial_row_count": 0,
+      "path_count": 64,
+      "retained_row_count": 768,
+      "schema_version": "v15_full_state_graph_raw_audit_v1",
+      "scientific_result_sha256": "00eb7e77de028e91d893e43c4a8be2ddffbcb49fea7b4cde5bdcfc67469e4ec9"
+    },
+    "raw_path_tape_manifest_sha256": "256a28b61b26c2544df0fe13179e5d1d94f06ec74c0eb6f78ad652fd66d28007",
+    "raw_path_tape_shard_count": 64,
+    "raw_total_size_bytes": 144760508,
+    "repeat": null,
+    "replicate": 0,
+    "schema_version": "v15_full_state_graph_bank_v1",
+    "scientific_result_sha256": "00eb7e77de028e91d893e43c4a8be2ddffbcb49fea7b4cde5bdcfc67469e4ec9",
+    "seed_manifest_sha256": "ae2ff02e4f648e8fc551f57198d1421702a31f51266fc4c4018bf16df9cbe0e1",
+    "seed_range": [
+      2026204097,
+      2026204160
+    ],
+    "source_commit": "e526e9ba62c75b5c293dd455e90eb35a515a15cf",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true,
+    "worker_failures": 0,
+    "worker_slots": 16,
+    "workload_contract": {
+      "base_seed": 2026204097,
+      "case_id": "release_32",
+      "config_source": "authenticated_config_override",
+      "doob_information_structure": "conditioned_calendar",
+      "doob_max_successor_slices_per_path": 12,
+      "doob_short_trajectory_block_length": 4,
+      "doob_short_trajectory_target_fractions": [
+        0.2,
+        0.5,
+        0.8
+      ],
+      "doob_successor_mode": "exact_event_csr",
+      "doob_successors_on_short_trajectory_state": true,
+      "external_release_state_contract": {
+        "admission_rule": "finite_input_capacity_fcfs",
+        "inbound_agv_reservations_precede_external_admission": true,
+        "input_buffer_capacity_may_be_exceeded": false,
+        "location_kind": 0,
+        "pending_release_flag": 0,
+        "released_waiting_admission_flag": 1
+      },
+      "n_rep": 64,
+      "record_doob_compact_action_state": true,
+      "record_doob_short_trajectory_state": true,
+      "record_doob_transition_tape": true,
+      "replicate": 0,
+      "require_full_successor_state": true,
+      "schema_version": "v15_full_state_graph_workload_v1",
+      "source_commit": "e526e9ba62c75b5c293dd455e90eb35a515a15cf",
+      "source_config_sha256": "857db14cf28b91e618408799051a55b28b40ddd6d896ee61ce9e0d84e91d2e3f",
+      "state_schema": "compact_markov_v3_graph_kbe",
+      "tape_schema": "doob_transition_tape_v4_full_state_kbe",
+      "tau_min": 0.0
+    },
+    "workload_sha256": "ff01434f88cb14f79312a5b68389e7c98a4763d712eab81f61b515ac11d2410a"
+  },
+  "bank_seconds": 22.346658900147304,
+  "cell_id": "release_32",
+  "closure_and_scoring_seconds": 155.81072740000673,
+  "config": {
+    "alignment": {
+      "emit_alignment_index": true,
+      "emit_paper_code_output_alignment": true,
+      "emit_theory_registry": true
+    },
+    "analysis": {
+      "alpha_soft": 2.0,
+      "chernoff_theta_grid": [
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "cvar_beta": 0.95,
+      "delta_conf": 0.05,
+      "n_rep": 480,
+      "tail_metric_mode": "positive_part_lateness",
+      "tail_metric_tau0": 0.0,
+      "tau_list_min": [
+        0
+      ]
+    },
+    "case_description": "Compact terminal-G convergence case",
+    "case_design_rationale": {
+      "deadlock_avoidance": "removes the M->D / D->M bidirectional pair that can cause circular blocking under finite buffers",
+      "development_replicate": -1,
+      "effective_due_window_min_approx": 280,
+      "expected_mechanisms": [
+        "G terminal convergence",
+        "upstream M->D and T->M propagation without routing cycles",
+        "D->G terminal transport pressure",
+        "shared AGV transport competition without circular deadlock"
+      ],
+      "final_replicates": [
+        0,
+        1
+      ],
+      "nominal_total_demand": 72,
+      "purpose": "Compact terminal-G convergence case",
+      "quantitative_load_target": {
+        "deadline_effective_agv_load_approx": 0.826,
+        "deadline_effective_stage_load_approx": {
+          "D": 0.902,
+          "G": 0.952,
+          "M": 0.894,
+          "T": 0.905
+        },
+        "mean_due_minus_mean_release_min": 279.9
+      },
+      "release_window_min": 120,
+      "reverse_design_attempt_cap": 6,
+      "route_topology": "acyclic; no D->M edge; active transport edges are T->M, T->D, M->D, M->G, D->G",
+      "target_stage_load_window": "primary terminal bottleneck around 0.94-0.96, secondary stages around 0.89-0.91, AGV around 0.80-0.85 under the effective due window"
+    },
+    "case_id": "release_32",
+    "case_options_resolved": {
+      "due_shift_min": 0.0,
+      "phase": "D",
+      "profile": "validation",
+      "replicate": 0,
+      "smoke": false
+    },
+    "demand": {
+      "counts": {
+        "A": 6,
+        "B": 9,
+        "C": 6,
+        "D": 6,
+        "E": 5
+      },
+      "due_base_min": {
+        "A": 235.0,
+        "B": 247.0,
+        "C": 233.0,
+        "D": 245.0,
+        "E": 237.0
+      },
+      "due_buckets_min": [
+        -10,
+        0,
+        10
+      ],
+      "release_window_min": 60.0
+    },
+    "design_guidance": {
+      "context_occupancy_weight": 0.05,
+      "delta_clip": 0.5,
+      "enable": false,
+      "enable_eta_guidance": false,
+      "force_eta_guidance": false,
+      "merge_existing_actions": true,
+      "min_exposure_frac": 0.001,
+      "n_rep_match_bank": 2400,
+      "rate_epsilon": 0.0001,
+      "report_top_pairs": 10,
+      "seed": 20260424,
+      "use_eta_top_k": 6,
+      "use_structural_top_k": 12
+    },
+    "doob_h_learning": {
+      "action_device": "cpu",
+      "batch_slices": 256,
+      "bce_weight_mode": "unweighted",
+      "dropout": 0.05,
+      "early_stop_min_delta": 5e-05,
+      "early_stop_patience": 8,
+      "early_stopping": true,
+      "enable": true,
+      "epochs": 60,
+      "eval_residual_max_slices": 4096,
+      "generator_weight_mode": "risk",
+      "grad_clip_norm": 5.0,
+      "group_eval_max_enabled": 300000,
+      "h_eps": 0.0001,
+      "hidden_dim": 32,
+      "lambda_bce": 1.0,
+      "lambda_calibration": 5.0,
+      "lambda_generator": 0.1,
+      "lambda_interface_consistency": 1.0,
+      "lambda_terminal_boundary": 1.0,
+      "lr": 0.0003,
+      "max_fit_slices": 12000,
+      "max_slices_per_path": 32,
+      "message_steps": 1,
+      "min_epochs_before_early_stop": 18,
+      "n_layers": 2,
+      "output_scale": 0.0,
+      "potential_model": "doob_h_gnn",
+      "print_every_epoch": 3,
+      "residual_scale": 0.25,
+      "seed": 2026072031,
+      "selection_calibration_gap_weight": 0.5,
+      "selection_ece_weight": 0.5,
+      "selection_residual_weight": 0.2,
+      "split_seed": 2026072032,
+      "stratify_split_by_outcome": true,
+      "train_mode": "doob_h_martingale",
+      "use_cuda": true,
+      "use_layer_norm": true,
+      "warmup_epochs": 6,
+      "weight_decay": 0.0001
+    },
+    "doob_screening": {
+      "agv_steps": [
+        1,
+        2
+      ],
+      "allow_buffer_contraction": true,
+      "buffer_contraction_steps": [
+        1,
+        2
+      ],
+      "buffer_steps": [
+        1,
+        2,
+        4
+      ],
+      "candidate_top_edge_count": 4,
+      "candidate_top_stage_count": 4,
+      "closure_value_jump_weight": 1.0,
+      "cost_weight": 0.1,
+      "doob_response_weight": 1.0,
+      "enable": true,
+      "exact_action_action_progress_every": 5,
+      "exact_action_bootstrap_reps": 64,
+      "exact_action_consistency_checks": true,
+      "exact_action_consistency_max_checks": 32,
+      "exact_action_max_slices": 160,
+      "exact_action_n_jobs": 4,
+      "exact_action_parallel_backend": "thread",
+      "exact_action_progress_every": 100,
+      "failure_proxy_weight": 0.1,
+      "force_doob_primary_scoring": true,
+      "machine_steps": [
+        1
+      ],
+      "max_abs_delta_allowed": 4.0,
+      "max_generated_candidates": 20,
+      "mechanism_combo_max": 2,
+      "merge_existing_actions": true,
+      "min_buffer_capacity": 1,
+      "min_ess_abs": 500,
+      "min_ess_frac": 0.1,
+      "min_group_enabled_count": 20,
+      "min_group_support_mass": 1e-06,
+      "min_validation_objective": -1.0,
+      "primary_model": "doob_h_martingale",
+      "progress_every_actions": 20,
+      "rank_by_closure_plus_generator": true,
+      "report_top_actions": 15,
+      "response_weight": 0.2,
+      "structural_weight": 0.2,
+      "top_group_count": 8,
+      "use_doob_top_k": 12
+    },
+    "doob_variational": {
+      "augment_failure_geometry_features": true,
+      "augment_graph_interaction_features": false,
+      "enable": true,
+      "exp_clip": 3.0,
+      "fallback_to_linear_on_bad_gnn_validation": true,
+      "gnn": {
+        "batch_events": 65536,
+        "batch_rows": 1024,
+        "checkpoint_warmup_epochs": 10,
+        "delta_excess_reg": 0.0001,
+        "delta_excess_threshold": 0.75,
+        "delta_l2_reg": 0.0,
+        "dropout": 0.05,
+        "early_stop_eval_every": 5,
+        "early_stop_min_delta": 1e-08,
+        "early_stopping": true,
+        "epochs": 80,
+        "generator_residual_reg": 1e-05,
+        "grad_clip_norm": 1.0,
+        "hidden_dim": 32,
+        "lr": 0.0003,
+        "message_steps": 1,
+        "min_epochs_before_early_stop": 20,
+        "min_usable_val_objective": 0.0,
+        "min_usable_val_objective_per_row": 0.0,
+        "mlp_layers": 2,
+        "objective_scale": 256.0,
+        "output_scale": 1.5,
+        "patience": 5,
+        "print_every_epoch": 5,
+        "residual_scale": 0.25,
+        "seed": 2026052901,
+        "terminal_anchor_weight": 0.0,
+        "terminal_time_floor": 0.05,
+        "terminal_time_power": 2.0,
+        "use_cuda": true,
+        "use_layer_norm": true,
+        "weight_decay": 0.0001
+      },
+      "grad_clip": 50.0,
+      "interaction_features": {
+        "augment_graph_interactions": false
+      },
+      "l2_reg": 0.01,
+      "learning_rate": 0.03,
+      "max_fit_paths": 0,
+      "max_fit_slices": 12000,
+      "max_iter": 240,
+      "max_slices_per_path": 32,
+      "numerical_exp_clip": 3.0,
+      "optimizer": "AdamW",
+      "patience": 60,
+      "potential_model": "doob_h_gnn",
+      "print_every_iter": 5,
+      "require_realized_event": true,
+      "risk_temperature": 1.0,
+      "risk_temperature_list": [
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "risk_weight_mode": "failure_shortfall",
+      "seed": 2026052111,
+      "show_progress": true,
+      "split_seed": 2026052112,
+      "theta_bound": 8.0,
+      "tilt_l2_reg": 0.001,
+      "train_frac": 0.8,
+      "train_mode": "doob_h_martingale",
+      "use_exact_successors": true
+    },
+    "economic_design": {
+      "business_value": 10.0,
+      "confidence_delta": 0.1,
+      "enable": true,
+      "max_radius": 0.15,
+      "min_accepts": 1,
+      "reliability_threshold": 0.88,
+      "treat_contraction_cost_as_saving": true
+    },
+    "eta_variational": {
+      "enable": false
+    },
+    "execution": {
+      "chunk_size": 32,
+      "log_every_sec": 5.0,
+      "n_jobs": 12,
+      "offload_path_tapes_to_disk": true,
+      "path_tape_chunk_size": 1,
+      "path_tape_max_inflight_rep": 24,
+      "path_tape_max_workers": 12,
+      "path_tape_temp_dir": "./_path_tape_cache/small/mini_terminal_g/replicate_0",
+      "prefer_processes": true,
+      "show_progress": true,
+      "state_bank_chunk_size": 12,
+      "state_bank_max_inflight_rep": 36,
+      "state_bank_max_workers": 12
+    },
+    "failure_geometry": {
+      "augment_regime_features": true,
+      "critical_prefixes": [
+        "critical",
+        "due_critical",
+        "propagation"
+      ],
+      "critical_quantile": 0.72,
+      "diagnostic_fields_as_model_inputs": false,
+      "due_critical_quantile": 0.84,
+      "due_gate_floor": 0.22,
+      "due_gate_scale": 0.08,
+      "enable": true,
+      "enrich_event_groups": true,
+      "failure_margin_clip": 0.16,
+      "failure_margin_epsilon": 0.05,
+      "failure_margin_quantile": 0.78,
+      "failure_proxy_gate_mix": 0.68,
+      "failure_soft_scale": 0.07,
+      "fallback_screen_weight": 1.15,
+      "gnn_input_policy": "physical_continuous_only",
+      "hit_entry_proxy_threshold": 0.7,
+      "hit_exit_proxy_threshold": 0.44,
+      "hit_persistence_slices": 2,
+      "include_hit_phase_groups": true,
+      "include_special_groups": true,
+      "pressure_gate_quantile": 0.8,
+      "pressure_gate_scale": 0.09,
+      "propagation_quantile": 0.76,
+      "summary_quantile": 0.9
+    },
+    "layout": {
+      "col_spacing_m": 17.0,
+      "dock_offset_m": 4.0,
+      "load_min": 1.1,
+      "row_spacing_m": 8.0,
+      "speed_m_per_min": 19.0,
+      "transport_cv": 0.38,
+      "unload_min": 1.1
+    },
+    "learned_risk_model": {
+      "ablation_models": [
+        "doob_h_mlp",
+        "legacy_v_gnn_doob",
+        "lgbm_surrogate",
+        "heuristics"
+      ],
+      "auxiliary": [
+        "lgbm_surrogate"
+      ],
+      "final_acceptance_gate": "paired_crn_economic_reliability_design",
+      "primary": "doob_h_gnn_martingale"
+    },
+    "legacy_duration_elbo": {
+      "enable": false
+    },
+    "lgbm_surrogate": {
+      "artifact_dir": "experiments/results/X1_lgbm_10k",
+      "enable": true,
+      "slice_artifact_dir": "experiments/results/X3_slice_auc",
+      "use_as_primary_guidance": false,
+      "use_as_teacher": false
+    },
+    "optimization": {
+      "action_costs": {
+        "agv": 0.9,
+        "buffer_in_unit": 0.08,
+        "buffer_out_unit": 0.11,
+        "machine": 1.0,
+        "release_window_unit": 0.02
+      },
+      "action_generation": {
+        "agv_step": 1,
+        "buffer_in_step": 2,
+        "buffer_out_step": 2,
+        "include_combos": true,
+        "include_noop": true,
+        "machine_step": 1,
+        "max_combo_count": 16,
+        "top_stage_count": 4
+      },
+      "actions": [
+        {
+          "apply": {
+            "machines_per_stage": {
+              "G": 1
+            }
+          },
+          "cost": 1.0,
+          "name": "G\u5217\u673a\u5668 +1"
+        },
+        {
+          "apply": {
+            "buffer_in_capacity": {
+              "G": 1
+            }
+          },
+          "cost": 0.08,
+          "name": "G\u8f93\u5165\u7f13\u51b2 +1"
+        },
+        {
+          "apply": {
+            "agv_count": 1
+          },
+          "cost": 0.9,
+          "name": "AGV +1"
+        },
+        {
+          "apply": {
+            "buffer_out_capacity": {
+              "D": 1
+            }
+          },
+          "cost": 0.11,
+          "name": "D\u8f93\u51fa\u7f13\u51b2 +1"
+        },
+        {
+          "apply": {
+            "buffer_in_capacity": {
+              "G": 1
+            },
+            "machines_per_stage": {
+              "G": 1
+            }
+          },
+          "cost": 1.08,
+          "name": "G\u5217\u673a\u5668 +1 \u4e14 G\u8f93\u5165\u7f13\u51b2 +1"
+        },
+        {
+          "apply": {
+            "buffer_out_capacity": {
+              "M": 1
+            }
+          },
+          "cost": 0.11,
+          "name": "M\u8f93\u51fa\u7f13\u51b2 +1"
+        }
+      ],
+      "chernoff_theta_grid": [
+        0.5,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "cost_screen_weight": 0.08,
+      "cvar_beta": 0.95,
+      "cvar_limit": 7.0,
+      "doob_screen_weight": 1.0,
+      "enable": true,
+      "eta_screen_weight": 1.0,
+      "eval_action_inner_n_jobs": 12,
+      "eval_action_n_jobs": 1,
+      "eval_action_outer_serial": true,
+      "eval_action_total_workers": 12,
+      "evaluate_screened_actions": true,
+      "include_noop_in_evaluations": true,
+      "max_eval_actions": 6,
+      "n_rep_eval": 120,
+      "objective_lambda": 0.035,
+      "preserve_benchmark_top_k": 6,
+      "preserve_response_top_k": 3,
+      "preserve_structural_top_k": 4,
+      "response_screen_weight": 0.4,
+      "reuse_primary_noop": false,
+      "screen_only_mode": false,
+      "seed": 2026072041,
+      "structured_combo_max": 12,
+      "structured_search_enable": true,
+      "structured_top_atomic": 8,
+      "success_threshold": 0.88,
+      "tail_metric_mode": "positive_part_lateness",
+      "tail_metric_tau0": 0.0,
+      "tau_min": 0,
+      "use_eta_screening": false,
+      "use_eta_top_k": 6,
+      "use_guidance_screening": true,
+      "use_structural_top_k": 12
+    },
+    "pathspace_variational": {
+      "alpha": 2.0,
+      "candidate_restarts_per_k": 1,
+      "coarse_subset_max": 384,
+      "coarse_top_k": 2,
+      "compute_device": "auto",
+      "confidence_gate": {
+        "gap_floor": 0.2,
+        "high_abs_gap": 0.25,
+        "high_rel_gap": 0.35,
+        "medium_abs_gap": 0.35,
+        "medium_rel_gap": 0.9
+      },
+      "doob_max_successor_slices_per_path": 8,
+      "doob_min_slice_dt": 1e-09,
+      "doob_successor_mode": "exact_event_csr_debug",
+      "doob_successor_record_prob": 0.03,
+      "doob_successor_stride": 1,
+      "due_pressure_weight": 0.65,
+      "enable": true,
+      "eta_debug_path_subset_max": 0,
+      "eta_diagnose_cpu_gpu": true,
+      "eta_diagnose_grad": true,
+      "eta_grad_check_dims": 12,
+      "eta_grad_check_eps": 1e-05,
+      "eta_max": 0.08,
+      "eta_progress_every_iter": 10,
+      "eta_return_best_seen": true,
+      "failure_geometry": {
+        "augment_regime_features": true,
+        "critical_prefixes": [
+          "critical",
+          "due_critical",
+          "propagation"
+        ],
+        "critical_quantile": 0.72,
+        "diagnostic_fields_as_model_inputs": false,
+        "due_critical_quantile": 0.84,
+        "due_gate_floor": 0.22,
+        "due_gate_scale": 0.08,
+        "enable": true,
+        "enrich_event_groups": true,
+        "failure_margin_clip": 0.16,
+        "failure_margin_epsilon": 0.05,
+        "failure_margin_quantile": 0.78,
+        "failure_proxy_gate_mix": 0.68,
+        "failure_soft_scale": 0.07,
+        "fallback_screen_weight": 1.15,
+        "gnn_input_policy": "physical_continuous_only",
+        "hit_entry_proxy_threshold": 0.7,
+        "hit_exit_proxy_threshold": 0.44,
+        "hit_persistence_slices": 2,
+        "include_hit_phase_groups": true,
+        "include_special_groups": true,
+        "pressure_gate_quantile": 0.8,
+        "pressure_gate_scale": 0.09,
+        "propagation_quantile": 0.76,
+        "summary_quantile": 0.9
+      },
+      "failure_weight": 3.2,
+      "gap_complexity_penalty": 0.002,
+      "kmedoids_max_iter": 14,
+      "l2_reg": 0.03,
+      "max_iter": 3200,
+      "max_snapshot_total": 4000,
+      "max_snapshots_per_rep": 300,
+      "mode": "auto_regime_event_kernel",
+      "n_rep_bank": 480,
+      "near_due_window_min": 36.0,
+      "optimizer": "L-BFGS-B",
+      "print_every_iter": 10,
+      "record_doob_compact_action_state": true,
+      "record_doob_state_payload": false,
+      "record_doob_successors": true,
+      "record_doob_transition_tape": true,
+      "regime_count_max": 8,
+      "regime_count_min": 5,
+      "regime_seed": 20260422,
+      "reuse_primary_path_bank": true,
+      "seed": 2026072021,
+      "show_progress": true,
+      "skip_eta_fit": true,
+      "snapshot_stride": 2,
+      "split_seed": 2026072022,
+      "stage_load_weight": 0.38,
+      "tau_min": 0,
+      "train_frac": 0.6,
+      "transport_load_weight": 0.32,
+      "val_frac": 0.2
+    },
+    "ph_ctmc": {
+      "max_proc_phases": 130,
+      "max_tr_phases": 30
+    },
+    "products": {
+      "proc_time_normal_min": {
+        "A": {
+          "G": [
+            12.100000000000001,
+            1.6
+          ],
+          "M": [
+            13.0,
+            2.6
+          ],
+          "T": [
+            14.0,
+            2.7
+          ]
+        },
+        "B": {
+          "D": [
+            13.0,
+            2.6
+          ],
+          "G": [
+            12.100000000000001,
+            1.6
+          ],
+          "M": [
+            12.0,
+            2.4
+          ],
+          "T": [
+            13.0,
+            2.6
+          ]
+        },
+        "C": {
+          "D": [
+            13.0,
+            2.7
+          ],
+          "G": [
+            12.100000000000001,
+            1.7
+          ],
+          "M": [
+            12.0,
+            2.5
+          ]
+        },
+        "D": {
+          "D": [
+            12.0,
+            2.3
+          ],
+          "G": [
+            12.100000000000001,
+            1.6
+          ],
+          "M": [
+            12.0,
+            2.4
+          ],
+          "T": [
+            13.0,
+            2.4
+          ]
+        },
+        "E": {
+          "D": [
+            13.0,
+            2.5
+          ],
+          "G": [
+            12.100000000000001,
+            1.6
+          ],
+          "T": [
+            13.0,
+            2.5
+          ]
+        }
+      },
+      "routes": {
+        "A": [
+          "T",
+          "M",
+          "G"
+        ],
+        "B": [
+          "T",
+          "M",
+          "D",
+          "G"
+        ],
+        "C": [
+          "M",
+          "D",
+          "G"
+        ],
+        "D": [
+          "T",
+          "M",
+          "D",
+          "G"
+        ],
+        "E": [
+          "T",
+          "D",
+          "G"
+        ]
+      }
+    },
+    "random_seed": 2026072011,
+    "resources": {
+      "agv_count": 2,
+      "buffer_in_capacity": {
+        "D": 5,
+        "G": 4,
+        "M": 5,
+        "T": 5
+      },
+      "buffer_out_capacity": {
+        "D": 2,
+        "G": 999999,
+        "M": 2,
+        "T": 2
+      },
+      "machines_per_stage": {
+        "D": 2,
+        "G": 2,
+        "M": 2,
+        "T": 2
+      }
+    },
+    "runtime_report": {
+      "comparison_baseline_output": "artifacts/results/evidence/lgbm_economic_design_20260605",
+      "experiment_family": "doob_h_martingale_economic_design",
+      "report_filename": "report.json",
+      "separate_progress_file": false,
+      "stream_report_json": true,
+      "write_after_each_module": true
+    },
+    "simulation": {
+      "backend": "ph_ctmc"
+    },
+    "simulation_policy": {
+      "dispatch_rule": "fcfs",
+      "transport_dispatch_rule": "oldest_ready_first"
+    },
+    "time": {
+      "delta_min": 0.2,
+      "horizon_min": 340.0
+    }
+  },
+  "config_sha256": "857db14cf28b91e618408799051a55b28b40ddd6d896ee61ce9e0d84e91d2e3f",
+  "demand": 32,
+  "proposal": {
+    "actions": [
+      {
+        "action_id": "no_action",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.0,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.3235250633020543,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 0.0,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.0,
+          "RA_G2_025": 0.0,
+          "projected_ridge": 0.0
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "g_machine_plus_1",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.13033480971195577,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.3440358557377543,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 1.0,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.060662095518233,
+          "RA_G2_025": -0.0006586785910513798,
+          "projected_ridge": -0.021098936627479508
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "m_machine_plus_1",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.08805732504904694,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.33430767509236275,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 1.0,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.0511861254154711,
+          "RA_G2_025": 0.014427232997001186,
+          "projected_ridge": 0.002174268857511215
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "g_machine_plus_2",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.24377888790716754,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.4038083642919247,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 2.0,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.11460440044579122,
+          "RA_G2_025": -0.003123832149294981,
+          "projected_ridge": -0.042366576347657045
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "agv_plus_1",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.09884838241863127,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.33413502929558686,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 0.9,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.001282523745329753,
+          "RA_G2_025": 0.0013285851766307942,
+          "projected_ridge": 0.0013439389870644745
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "agv_plus_2",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.1827993048246766,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.3653200825966567,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 1.8,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": -0.0012298084596598828,
+          "RA_G2_025": 0.0008732533345747183,
+          "projected_ridge": 0.0015742739326529186
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "g_input_buffer_plus_2",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.07646726258975789,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.3241633559156918,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 0.16,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.0033814141631107013,
+          "RA_G2_025": 0.0015977350949145785,
+          "projected_ridge": 0.0010031754055158707
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "d_output_buffer_plus_2",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.03758230140014144,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.3257006232157521,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 0.22,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 2.3292824658307302e-05,
+          "RA_G2_025": 5.8232061645768255e-06,
+          "projected_ridge": 0.0
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      },
+      {
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_state_support": {
+          "action_displacement_rms_z": 0.1664417074573103,
+          "action_max_abs_z": 6.3077494230464595,
+          "action_rms_z": 0.35564133964662886,
+          "baseline_max_abs_z": 6.3077494230464595,
+          "feature_count": 177,
+          "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+          "metric": "ridge_training_standardized_feature_distance",
+          "out_of_distribution": true,
+          "threshold": 6.0
+        },
+        "convex_component_max_abs_error": 0.0,
+        "convex_graph_weight": 0.25,
+        "cost": 1.9,
+        "exact_successor_valid": true,
+        "invalid_successor_state_ids": [],
+        "path_count": 64,
+        "proposal_scores": {
+          "G2_KBE_1": 0.06254197761801253,
+          "RA_G2_025": 0.0008577368459018195,
+          "projected_ridge": -0.01970367674480175
+        },
+        "score_orientation": "higher_is_better",
+        "score_semantics": "proposal_only",
+        "state_count": 768,
+        "statistical_unit": "path"
+      }
+    ],
+    "decision_authorized": false,
+    "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+    "exact_successor_gate_passed": true,
+    "fit_reexecution_count": 0,
+    "g5_reopened": false,
+    "g5b_contrast_read": false,
+    "historical_qualify_d1_started": false,
+    "no_action_identity_valid": true,
+    "oa10_opened": false,
+    "path_count": 64,
+    "predictor_identities": {
+      "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+      "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+      "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+    },
+    "schema_version": "v15-production-design-risk-action-bridge-v1",
+    "score_semantics": "proposal_only",
+    "selected_proposals": {
+      "G2_KBE_1": "g_machine_plus_2",
+      "RA_G2_025": "m_machine_plus_1",
+      "projected_ridge": "m_machine_plus_1"
+    },
+    "state_bank_identity_sha256": "2a481595ece67576af87334bfaebcd835d9e042f14e2d682cdc9446abc6d2368",
+    "state_count": 768,
+    "statistical_unit": "path",
+    "status": "action_proposals_scored"
+  },
+  "proposal_base_seed": 2026204097,
+  "rankings": {
+    "G2_KBE_1": [
+      "g_machine_plus_2",
+      "g_machine_plus_1_and_agv_plus_1",
+      "g_machine_plus_1",
+      "m_machine_plus_1",
+      "g_input_buffer_plus_2",
+      "agv_plus_1",
+      "d_output_buffer_plus_2",
+      "no_action",
+      "agv_plus_2"
+    ],
+    "RA_G2_025": [
+      "m_machine_plus_1",
+      "g_input_buffer_plus_2",
+      "agv_plus_1",
+      "agv_plus_2",
+      "g_machine_plus_1_and_agv_plus_1",
+      "d_output_buffer_plus_2",
+      "no_action",
+      "g_machine_plus_1",
+      "g_machine_plus_2"
+    ],
+    "projected_ridge": [
+      "m_machine_plus_1",
+      "agv_plus_2",
+      "agv_plus_1",
+      "g_input_buffer_plus_2",
+      "no_action",
+      "d_output_buffer_plus_2",
+      "g_machine_plus_1_and_agv_plus_1",
+      "g_machine_plus_1",
+      "g_machine_plus_2"
+    ],
+    "structural": [
+      "g_machine_plus_1_and_agv_plus_1",
+      "g_machine_plus_2",
+      "g_machine_plus_1",
+      "agv_plus_2",
+      "m_machine_plus_1",
+      "agv_plus_1",
+      "no_action",
+      "g_input_buffer_plus_2",
+      "d_output_buffer_plus_2"
+    ]
+  },
+  "reference_config_sha256": "63eda36001c62638704b63073303a526eefe6c575610ff39d6783a81a9ca9827",
+  "scorable_fraction": 1.0,
+  "structural_scores": {
+    "agv_plus_1": [
+      0.0,
+      50.08752436647171
+    ],
+    "agv_plus_2": [
+      0.0,
+      75.13128654970762
+    ],
+    "d_output_buffer_plus_2": [
+      0.0,
+      0.0
+    ],
+    "g_input_buffer_plus_2": [
+      0.0,
+      0.0
+    ],
+    "g_machine_plus_1": [
+      21.600000000000023,
+      64.5333333333333
+    ],
+    "g_machine_plus_1_and_agv_plus_1": [
+      21.600000000000023,
+      114.62085769980501
+    ],
+    "g_machine_plus_2": [
+      21.600000000000023,
+      96.80000000000007
+    ],
+    "m_machine_plus_1": [
+      0.0,
+      55.0
+    ],
+    "no_action": [
+      0.0,
+      0.0
+    ]
+  },
+  "transport_edges": [
+    [
+      "D",
+      "G"
+    ],
+    [
+      "M",
+      "D"
+    ],
+    [
+      "M",
+      "G"
+    ],
+    [
+      "T",
+      "D"
+    ],
+    [
+      "T",
+      "M"
+    ]
+  ]
+}

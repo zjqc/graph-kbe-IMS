@@ -1,0 +1,179 @@
+{
+  "log_directory": "logs",
+  "output_directories": [
+    "validation",
+    "case1_sensitivity",
+    "audit"
+  ],
+  "steps": [
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests/test_iise_revision_designs.py"
+      ],
+      "id": "tests"
+    },
+    {
+      "id": "validation",
+      "requires": [
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit400-41294c/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit400-41294c/fits.output_sha256.json"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit800-4a8a61/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit800-4a8a61/fits.output_sha256.json"
+        },
+        {
+          "exit_code": 0,
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l1-ac47d2/logs/exit_code.txt"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l1-ac47d2/fits.output_sha256.json"
+        },
+        {
+          "exit_code": 0,
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l2-ac47d2/logs/exit_code.txt"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l2-ac47d2/fits.output_sha256.json"
+        },
+        {
+          "exit_code": 0,
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l3-ac47d2/logs/exit_code.txt"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l3-ac47d2/fits.output_sha256.json"
+        },
+        {
+          "exit_code": 0,
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l4-ac47d2/logs/exit_code.txt"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l4-ac47d2/fits.output_sha256.json"
+        }
+      ],
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_sensitivity",
+        "validate",
+        "--design",
+        "configs/iise_revision_sensitivity_dense.json",
+        "--protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit400-41294c/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit800-4a8a61/fits",
+        "--published-full-control",
+        "--validation",
+        "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\validation\\one_look_v1\\materialized_dataset",
+        "--published",
+        "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\development\\model_selection_v3\\selected_ensemble",
+        "--published-predictions",
+        "E:\\worktree\\iise\\iise_reproduction\\artifacts\\runs\\main\\full_state_graph_kbe\\validation\\one_look\\validation_predictions.npz",
+        "--output",
+        "{task}/validation",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l1-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l2-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l3-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l4-ac47d2/fits"
+      ],
+      "dependency_timeout_hours": 48
+    },
+    {
+      "id": "screen",
+      "requires": [
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-case1g-6c8de5/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-case1g-6c8de5/case1_anchor.output_sha256.json"
+        }
+      ],
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_sensitivity_screen",
+        "--design",
+        "configs/iise_revision_sensitivity_dense.json",
+        "--fit-protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--case-protocol",
+        "configs/v15_oracle_diversity_hardening_v5.json",
+        "--published",
+        "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\development\\model_selection_v3\\selected_ensemble",
+        "--published-proposals",
+        "artifacts/results/current/v15_oracle_diversity_hardening_v5/ODH4_v5_confirmation/proposal/proposal_artifact.json",
+        "--frozen-truth",
+        "artifacts/results/current/v15_oracle_diversity_hardening_v5/ODH4_v5_confirmation/analysis/assessments.json",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit400-41294c/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit800-4a8a61/fits",
+        "--published-full-control",
+        "--reuse-banks",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-case1g-6c8de5/case1_anchor",
+        "--workers",
+        "54",
+        "--output",
+        "{task}/case1_sensitivity",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l1-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l2-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l3-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l4-ac47d2/fits"
+      ]
+    },
+    {
+      "id": "audit",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_audit_sensitivity",
+        "--design",
+        "configs/iise_revision_sensitivity_dense.json",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit400-41294c/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-fit800-4a8a61/fits",
+        "--validation",
+        "{task}/validation",
+        "--screen",
+        "{task}/case1_sensitivity",
+        "--truth",
+        "artifacts/results/current/v15_oracle_diversity_hardening_v5/ODH4_v5_confirmation/analysis/assessments.json",
+        "--output",
+        "{task}/audit",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l1-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l2-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l3-ac47d2/fits",
+        "--fits",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-l4-ac47d2/fits",
+        "--reference-design",
+        "configs/iise_revision_sensitivity.json",
+        "--reference-summary",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-sensgate-b27a44/audit/sensitivity_summary.csv"
+      ]
+    }
+  ]
+}

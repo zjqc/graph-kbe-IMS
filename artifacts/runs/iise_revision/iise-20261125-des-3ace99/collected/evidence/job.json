@@ -1,0 +1,95 @@
+{
+  "log_directory": "logs",
+  "output_directories": [
+    "smoke_truth",
+    "smoke_audit",
+    "truth",
+    "audit"
+  ],
+  "steps": [
+    {
+      "id": "tests",
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests/test_iise_revision_designs.py",
+        "tests/test_small_case_configs.py",
+        "tests/test_v15_full_state_graph_contract.py",
+        "tests/test_v15_full_state_successor_replay.py"
+      ]
+    },
+    {
+      "id": "smoke_truth",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "truth",
+        "--design",
+        "configs/iise_revision_transfer.json",
+        "--freeze",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177/smoke_proposals/proposal_freeze.json",
+        "--output",
+        "{task}/smoke_truth",
+        "--workers",
+        "6",
+        "--smoke"
+      ]
+    },
+    {
+      "id": "smoke_audit",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_audit_transfer",
+        "--design",
+        "configs/iise_revision_transfer.json",
+        "--run",
+        "{task}",
+        "--proposal-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+        "--output",
+        "{task}/smoke_audit",
+        "--smoke"
+      ]
+    },
+    {
+      "id": "truth",
+      "requires": [
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177/logs/proposals.exit_code.txt",
+          "exit_code": 0
+        }
+      ],
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "truth",
+        "--design",
+        "configs/iise_revision_transfer.json",
+        "--freeze",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177/proposals/proposal_freeze.json",
+        "--output",
+        "{task}/truth",
+        "--workers",
+        "54"
+      ]
+    },
+    {
+      "id": "audit",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_audit_transfer",
+        "--design",
+        "configs/iise_revision_transfer.json",
+        "--run",
+        "{task}",
+        "--proposal-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+        "--output",
+        "{task}/audit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "proposal_paths": 64,
+  "pairs_per_replication": 1024,
+  "replications": 2,
+  "proposal_seed_root": 2026120001,
+  "truth_seed_root": 2026150001,
+  "seed_stride": 2048,
+  "random_seed": 2026140001,
+  "random_rankings": 1000,
+  "near_optimal_tolerance": 0.02,
+  "shortlist_size": 5,
+  "throughput_window_min": 240,
+  "additional_release_jobs_per_product": 2,
+  "capacity_shift": {
+    "agv_count": 4,
+    "machines_per_stage": {"T": 3, "M": 1, "D": 3, "G": 3},
+    "g_input_capacity": 8
+  },
+  "split_grinding_products": [["B", "E"], ["A", "C", "D"]],
+  "actions": [
+    {"action_id": "no_action", "cost": 0.0, "apply": {}},
+    {"action_id": "g_machine_plus_1", "cost": 1.0, "apply": {"machines_per_stage": {"G": 1}}},
+    {"action_id": "m_machine_plus_1", "cost": 1.0, "apply": {"machines_per_stage": {"M": 1}}},
+    {"action_id": "g_machine_plus_2", "cost": 2.0, "apply": {"machines_per_stage": {"G": 2}}},
+    {"action_id": "agv_plus_1", "cost": 0.9, "apply": {"agv_count": 1}},
+    {"action_id": "agv_plus_2", "cost": 1.8, "apply": {"agv_count": 2}},
+    {"action_id": "g_input_buffer_plus_2", "cost": 0.16, "apply": {"buffer_in_capacity": {"G": 2}}},
+    {"action_id": "d_output_buffer_plus_2", "cost": 0.22, "apply": {"buffer_out_capacity": {"D": 2}}},
+    {"action_id": "g_machine_plus_1_and_agv_plus_1", "cost": 1.9, "apply": {"machines_per_stage": {"G": 1}, "agv_count": 1}}
+  ]
+}

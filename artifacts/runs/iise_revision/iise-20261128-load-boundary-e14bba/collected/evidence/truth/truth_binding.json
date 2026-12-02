@@ -1,0 +1,8 @@
+{
+  "design_sha256": "a0ac33338b13c800fc4ff1e79bc099d93ddd448c21e3ed3c42af610b15159ae0",
+  "pairs_per_replication": 2048,
+  "proposal_freeze_sha256": "926658e9efec4102837f56b170465c63f19b6c73010c6461a491e4d1596d0ef9",
+  "replications": 2,
+  "throughput_window_min": 240,
+  "workers": 54
+}

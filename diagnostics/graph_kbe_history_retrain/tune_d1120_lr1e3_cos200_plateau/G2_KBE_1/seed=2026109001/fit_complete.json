@@ -1,0 +1,19 @@
+{
+  "batch_paths": 32,
+  "candidate_id": "G2_KBE_1",
+  "confirmation_outcomes_used": false,
+  "cosine": true,
+  "epochs_requested": 200,
+  "epochs_run": 200,
+  "global_steps": 7000,
+  "learning_rate": 0.001,
+  "min_epochs": 100,
+  "n_paths": 1120,
+  "plateau_delta": 0.001,
+  "plateau_window": 10,
+  "role": "plotting_only_not_paper_authority",
+  "schema": "graph_kbe_tune_v1",
+  "seed": 2026109001,
+  "stopped_reason": "max_epochs",
+  "training_wall_seconds": 11797.57781830011
+}

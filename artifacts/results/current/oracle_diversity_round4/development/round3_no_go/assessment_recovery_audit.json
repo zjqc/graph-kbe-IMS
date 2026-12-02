@@ -1,0 +1,53 @@
+{
+  "actions_changed": false,
+  "additional_truth_simulation_count": 0,
+  "assessment_recovery_audit_sha256": "202f3ab04bac5dd16cbb1274916561f7d21c550be7f7d856b6aa7780b31839b4",
+  "assessment_semantics_changed": false,
+  "context_fields_excluded_from_assessment_input": [
+    "additional_truth_simulation_count",
+    "analysis_context_index",
+    "cell_role",
+    "physical_cell_index",
+    "proposal_config",
+    "proposal_config_sha256",
+    "schema_version",
+    "truth_source"
+  ],
+  "context_fields_read_by_truth": [
+    "analysis_context_id",
+    "physical_cell_id",
+    "due_shift_min"
+  ],
+  "deadlines_changed": false,
+  "gates_changed": false,
+  "manuscript_replacement_authorized": false,
+  "matrix_summary_file_sha256_after": "d828a571dff16f232d74dde9652cfbbece8c36f0429e0c56229070e419562624",
+  "matrix_summary_file_sha256_before": "d828a571dff16f232d74dde9652cfbbece8c36f0429e0c56229070e419562624",
+  "original_failure": "ValueError: oracle round3 truth contains method field context.proposal_config.pathspace_variational.failure_geometry.diagnostic_fields_as_model_inputs",
+  "permanent_source_repair_committed": false,
+  "protocol_freeze_sha256": "b3bcd10d2c73b91eacb56a482aa5f3c4658e03afb263916ca0dd33091e0135c1",
+  "protocol_sha256": "b862de8b2c1e56400710a23c06d98c5438fa7ddbe6d5136226cc009a8bcc775d",
+  "raw_truth_tree_after": {
+    "file_count": 144,
+    "total_bytes": 1027150,
+    "tree_sha256": "90b30f2050287ee5d50d48cd4ef6bfda29fa6e15069de7b5ffd54703cf3eb2c8"
+  },
+  "raw_truth_tree_before": {
+    "file_count": 144,
+    "total_bytes": 1027150,
+    "tree_sha256": "90b30f2050287ee5d50d48cd4ef6bfda29fa6e15069de7b5ffd54703cf3eb2c8"
+  },
+  "root_cause": "method-leak guard recursively traversed an authenticated opaque simulation config that truth assessment never reads",
+  "runtime_compatibility_script": "artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/recovery_scripts/oracle_round3_stage_a_assessment_recovery.py",
+  "runtime_compatibility_script_sha256": "b8a637f5ee45dd0113d27586a72a1bbe614bc4188d97faf3aa8d4f8208250aff",
+  "schema_version": "oracle-round3-stage-a-assessment-recovery-v1",
+  "seeds_changed": false,
+  "stage_a_assessments_sha256": "dc4c17a2802d056997a6910944ae4496a810c78125d7eea37688f92d1b7f59db",
+  "stage_a_status": "no_go_stage_a",
+  "stage_a_verdict_sha256": "ff2fa64435f07b7ef6a4ed60829089931539db280b07a3987ae633702f9e2a70",
+  "status": "recovered_without_truth_regeneration",
+  "truth_generator_source_commit": "ea5cca87f6ef7d87eadf3b528d1153a08ff20abd",
+  "truth_matrix_scientific_result_sha256": "ffc9274932e663209b67c8754231a24689de2eda1e285e6bd28693cabe262c9f",
+  "truth_matrix_summary_sha256": "a0bce0eea1c2602c4ef867e6eb30f94c26419b4f4fddac53161a489b3bc84af5",
+  "truth_simulation_entrypoint_disabled": true
+}

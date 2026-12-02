@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "bytes": 1399,
+      "path": "case_gate.json",
+      "sha256": "e11ab2fc5f246117cb4d1e1ec78a1d687a6fd7833daf95818b1b6b8db3588e31"
+    },
+    {
+      "bytes": 232,
+      "path": "case_summary.md",
+      "sha256": "46ecc1453e7c0f88cff3175a95f16af0ca077959401779aec357266eedd52cd8"
+    },
+    {
+      "bytes": 9390,
+      "path": "protocol_freeze.json",
+      "sha256": "ef7eec65ff5f70c40e0056371812ad9c14171411e5e419968ef2720a1bb9b662"
+    },
+    {
+      "bytes": 59912,
+      "path": "validation_results.json",
+      "sha256": "7da9c269e8d3fb3cb66ce3d8348db8c8bc42750a9b69a099b91265aecc8b35fa"
+    }
+  ],
+  "runtime_manifest_sha256": "cc10f9e179b3d8961d10195851cdb6e902b1669bf5a314b2f0fdb5f2b7c43e98",
+  "runtime_output": "<DRIVE>\\<REPO>\\artifacts\\runs\\bidirectional_rightsizing\\round4",
+  "schema_version": "bidirectional-rightsizing-evidence-manifest-round4",
+  "verified": true
+}

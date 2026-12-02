@@ -1,0 +1,152 @@
+{
+  "all_ranges_disjoint": true,
+  "ordered_ranges": [
+    {
+      "range_id": "historical:prospective_design_proposal",
+      "start": 202620000000,
+      "stop": 202621000000
+    },
+    {
+      "range_id": "historical:prospective_design_truth",
+      "start": 202621000000,
+      "stop": 202622000000
+    },
+    {
+      "range_id": "historical:budgeted_runtime_through_random",
+      "start": 202629000000,
+      "stop": 202635000000
+    },
+    {
+      "range_id": "oracle:context_scout",
+      "start": 202641000000,
+      "stop": 202641480000
+    },
+    {
+      "range_id": "oracle:context_qualification",
+      "start": 202651000000,
+      "stop": 202651240000
+    },
+    {
+      "range_id": "oracle:method_proposal",
+      "start": 202660000000,
+      "stop": 202660080000
+    },
+    {
+      "range_id": "oracle:method_truth",
+      "start": 202670000000,
+      "stop": 202670040000
+    },
+    {
+      "range_id": "oracle:confirmation_proposal",
+      "start": 202680000000,
+      "stop": 202680080000
+    },
+    {
+      "range_id": "oracle:confirmation_truth",
+      "start": 202690000000,
+      "stop": 202690040000
+    },
+    {
+      "range_id": "oracle:bootstrap",
+      "start": 202700000000,
+      "stop": 202700000001
+    },
+    {
+      "range_id": "oracle:seeded_random",
+      "start": 202710000000,
+      "stop": 202710001000
+    }
+  ],
+  "range_count": 11,
+  "schema_version": "oracle-seed-audit-v1",
+  "seed_collision_audit_sha256": "f760ad358625f4f82e44a11b87b416f7ad14e97f10a8c1b6bfe3131a421a1251",
+  "seed_registry": {
+    "grid_version": 2,
+    "historical_ranges": [
+      {
+        "range_id": "prospective_design_proposal",
+        "start": 202620000000,
+        "stop": 202621000000
+      },
+      {
+        "range_id": "prospective_design_truth",
+        "start": 202621000000,
+        "stop": 202622000000
+      },
+      {
+        "range_id": "budgeted_runtime_through_random",
+        "start": 202629000000,
+        "stop": 202635000000
+      }
+    ],
+    "ranges": {
+      "bootstrap": {
+        "n_pairs_max": 20000,
+        "start": 202700000000,
+        "stop": 202700000001,
+        "stride": 1,
+        "unit_count": 1,
+        "uses_consecutive_simulation_seeds": false
+      },
+      "confirmation_proposal": {
+        "n_pairs_max": 64,
+        "start": 202680000000,
+        "stop": 202680080000,
+        "stride": 10000,
+        "unit_count": 8,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "confirmation_truth": {
+        "n_pairs_max": 1024,
+        "start": 202690000000,
+        "stop": 202690040000,
+        "stride": 10000,
+        "unit_count": 4,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "context_qualification": {
+        "n_pairs_max": 256,
+        "start": 202651000000,
+        "stop": 202651240000,
+        "stride": 10000,
+        "unit_count": 24,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "context_scout": {
+        "n_pairs_max": 64,
+        "start": 202641000000,
+        "stop": 202641480000,
+        "stride": 10000,
+        "unit_count": 48,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "method_proposal": {
+        "n_pairs_max": 64,
+        "start": 202660000000,
+        "stop": 202660080000,
+        "stride": 10000,
+        "unit_count": 8,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "method_truth": {
+        "n_pairs_max": 512,
+        "start": 202670000000,
+        "stop": 202670040000,
+        "stride": 10000,
+        "unit_count": 4,
+        "uses_consecutive_simulation_seeds": true
+      },
+      "seeded_random": {
+        "n_pairs_max": 1,
+        "start": 202710000000,
+        "stop": 202710001000,
+        "stride": 1,
+        "unit_count": 1000,
+        "uses_consecutive_simulation_seeds": false
+      }
+    },
+    "schema_version": "oracle-seed-registry-v1",
+    "seed_registry_sha256": "27a3511caba561ffdb2a8ef40cfec91f6db61a24f0f39e5afd3ccf53a3d09c6d",
+    "seed_stride": 10000
+  }
+}

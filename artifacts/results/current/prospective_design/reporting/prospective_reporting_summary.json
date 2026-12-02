@@ -1,0 +1,1885 @@
+{
+  "chronology_verified": true,
+  "claim_boundary": "Prospective evidence is confined to the frozen model, declared synthetic engineering grammar, and eight analysis contexts. Graph-KBE is a gray-box proposal mechanism; paired DES remains the independent action-truth and decision-certificate source.",
+  "context_rows": [
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.0498046875,
+          "delta_p_lcb": -0.009468456377826048,
+          "delta_p_ucb": 0.10818767938640517,
+          "sign": "unresolved"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.0009765625,
+          "delta_p_lcb": -0.008176499679680831,
+          "delta_p_ucb": 0.010576254300699148,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": -0.0029296875,
+          "delta_p_lcb": -0.049741084248985414,
+          "delta_p_ucb": 0.04393718139671404,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": -0.0029296875,
+          "delta_p_lcb": -0.050200022067835026,
+          "delta_p_ucb": 0.0443959425440117,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.1875,
+          "delta_p_lcb": 0.13420156123659285,
+          "delta_p_ucb": 0.23728298428855782,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.1923828125,
+          "delta_p_lcb": 0.14317224804921155,
+          "delta_p_ucb": 0.2386145164250735,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.1875,
+          "delta_p_lcb": 0.13420156123659285,
+          "delta_p_ucb": 0.23728298428855782,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.0498046875,
+          "success_hat": 0.8525390625
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.0009765625,
+          "success_hat": 0.8037109375
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": -0.0029296875,
+          "success_hat": 0.7998046875
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": -0.0029296875,
+          "success_hat": 0.7998046875
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.1875,
+          "success_hat": 0.990234375
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.1923828125,
+          "success_hat": 0.9951171875
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.1875,
+          "success_hat": 0.990234375
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.802734375
+        }
+      },
+      "analysis_context_id": "gproc_100__transport_100__due_0",
+      "baseline_success_hat": 0.802734375,
+      "best_probability_equivalent_regret_ucb": 0.01994514010619871,
+      "certified_region_count": 5,
+      "due_shift_min": 0.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.1923828125,
+        "delta_p_lcb": 0.14317224804921155,
+        "delta_p_ucb": 0.2386145164250735,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": true,
+      "g2_selected_uplift_regret": 0.0,
+      "label": "P1.00/T1.00/D0",
+      "physical_cell_id": "gproc_100__transport_100",
+      "positive_utility_region_count": 17,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.0888671875,
+          "delta_p_lcb": 0.017618111405711567,
+          "delta_p_ucb": 0.15857186731507125,
+          "sign": "positive"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": -0.0009765625,
+          "delta_p_lcb": -0.012624233150923606,
+          "delta_p_ucb": 0.01055546396910324,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": 0.0146484375,
+          "delta_p_lcb": -0.03487207738350894,
+          "delta_p_ucb": 0.0638960668376567,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": 0.015625,
+          "delta_p_lcb": -0.03410245673188446,
+          "delta_p_ucb": 0.06506171116722467,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.4794921875,
+          "delta_p_lcb": 0.41384914036080583,
+          "delta_p_ucb": 0.5367088225873731,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.490234375,
+          "delta_p_lcb": 0.4244699517567638,
+          "delta_p_ucb": 0.5473914182954369,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.4794921875,
+          "delta_p_lcb": 0.41384914036080583,
+          "delta_p_ucb": 0.5367088225873731,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.0888671875,
+          "success_hat": 0.5634765625
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": -0.0009765625,
+          "success_hat": 0.4736328125
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": 0.0146484375,
+          "success_hat": 0.4892578125
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": 0.015625,
+          "success_hat": 0.490234375
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.4794921875,
+          "success_hat": 0.9541015625
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.490234375,
+          "success_hat": 0.96484375
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.4794921875,
+          "success_hat": 0.9541015625
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.474609375
+        }
+      },
+      "analysis_context_id": "gproc_100__transport_100__due_m8",
+      "baseline_success_hat": 0.474609375,
+      "best_probability_equivalent_regret_ucb": 0.016176717686689993,
+      "certified_region_count": 15,
+      "due_shift_min": -8.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.4794921875,
+        "delta_p_lcb": 0.41384914036080583,
+        "delta_p_ucb": 0.5367088225873731,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": false,
+      "g2_selected_uplift_regret": 0.0107421875,
+      "label": "P1.00/T1.00/D-8",
+      "physical_cell_id": "gproc_100__transport_100",
+      "positive_utility_region_count": 30,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.138671875,
+          "delta_p_lcb": 0.07258018491773122,
+          "delta_p_ucb": 0.20232328972805708,
+          "sign": "positive"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.0078125,
+          "delta_p_lcb": -0.014111111224590626,
+          "delta_p_ucb": 0.029501356817243557,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": -0.0029296875,
+          "delta_p_lcb": -0.04735804933420633,
+          "delta_p_ucb": 0.04155517212973823,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": -0.001953125,
+          "delta_p_lcb": -0.046640272403893984,
+          "delta_p_ucb": 0.04277160950431833,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.2939453125,
+          "delta_p_lcb": 0.23131012908965604,
+          "delta_p_ucb": 0.3512871994233906,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.3203125,
+          "delta_p_lcb": 0.26065421731923094,
+          "delta_p_ucb": 0.3743604691704896,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.2939453125,
+          "delta_p_lcb": 0.23131012908965604,
+          "delta_p_ucb": 0.3512871994233906,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.138671875,
+          "success_hat": 0.8134765625
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.0078125,
+          "success_hat": 0.6826171875
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": -0.0029296875,
+          "success_hat": 0.671875
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": -0.001953125,
+          "success_hat": 0.6728515625
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.2939453125,
+          "success_hat": 0.96875
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.3203125,
+          "success_hat": 0.9951171875
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.2939453125,
+          "success_hat": 0.96875
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.6748046875
+        }
+      },
+      "analysis_context_id": "gproc_100__transport_115__due_0",
+      "baseline_success_hat": 0.6748046875,
+      "best_probability_equivalent_regret_ucb": 0.007022108412493667,
+      "certified_region_count": 8,
+      "due_shift_min": 0.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.3203125,
+        "delta_p_lcb": 0.26065421731923094,
+        "delta_p_ucb": 0.3743604691704896,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": true,
+      "g2_selected_uplift_regret": 0.0,
+      "label": "P1.00/T1.15/D0",
+      "physical_cell_id": "gproc_100__transport_115",
+      "positive_utility_region_count": 21,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.1513671875,
+          "delta_p_lcb": 0.08095453859139555,
+          "delta_p_ucb": 0.21914142360092262,
+          "sign": "positive"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.0029296875,
+          "delta_p_lcb": -0.01641821389005769,
+          "delta_p_ucb": 0.022183406393532244,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": -0.0048828125,
+          "delta_p_lcb": -0.04619328872948944,
+          "delta_p_ucb": 0.03652460435597492,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": -0.00390625,
+          "delta_p_lcb": -0.04442067536017412,
+          "delta_p_ucb": 0.03668640229510172,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.51953125,
+          "delta_p_lcb": 0.4518720587013998,
+          "delta_p_ucb": 0.5780656475940836,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.5849609375,
+          "delta_p_lcb": 0.5183350325489048,
+          "delta_p_ucb": 0.6413561423638946,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.51953125,
+          "delta_p_lcb": 0.4518720587013998,
+          "delta_p_ucb": 0.5780656475940836,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.1513671875,
+          "success_hat": 0.5029296875
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.0029296875,
+          "success_hat": 0.3544921875
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": -0.0048828125,
+          "success_hat": 0.3466796875
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": -0.00390625,
+          "success_hat": 0.34765625
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.51953125,
+          "success_hat": 0.87109375
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.5849609375,
+          "success_hat": 0.9365234375
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.51953125,
+          "success_hat": 0.87109375
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.3515625
+        }
+      },
+      "analysis_context_id": "gproc_100__transport_115__due_m8",
+      "baseline_success_hat": 0.3515625,
+      "best_probability_equivalent_regret_ucb": 0.028176717686689997,
+      "certified_region_count": 2,
+      "due_shift_min": -8.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.51953125,
+        "delta_p_lcb": 0.4518720587013998,
+        "delta_p_ucb": 0.5780656475940836,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": false,
+      "g2_selected_uplift_regret": 0.0654296875,
+      "label": "P1.00/T1.15/D-8",
+      "physical_cell_id": "gproc_100__transport_115",
+      "positive_utility_region_count": 32,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.029296875,
+          "delta_p_lcb": -0.03380624359036327,
+          "delta_p_ucb": 0.09188268926061052,
+          "sign": "unresolved"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.0,
+          "delta_p_lcb": -0.018764980716068618,
+          "delta_p_ucb": 0.018764980716068618,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": -0.005859375,
+          "delta_p_lcb": -0.05508576222592735,
+          "delta_p_ucb": 0.04347621242459355,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": -0.0107421875,
+          "delta_p_lcb": -0.058768273847889206,
+          "delta_p_ucb": 0.03748556220309091,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.7685546875,
+          "delta_p_lcb": 0.7114734483346676,
+          "delta_p_ucb": 0.8129255764848038,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.7763671875,
+          "delta_p_lcb": 0.7197728313439486,
+          "delta_p_ucb": 0.8201185540511393,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.7685546875,
+          "delta_p_lcb": 0.7114734483346676,
+          "delta_p_ucb": 0.8129255764848038,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.029296875,
+          "success_hat": 0.248046875
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.21875
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": -0.005859375,
+          "success_hat": 0.212890625
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": -0.0107421875,
+          "success_hat": 0.2080078125
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.7685546875,
+          "success_hat": 0.9873046875
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.7763671875,
+          "success_hat": 0.9951171875
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.7685546875,
+          "success_hat": 0.9873046875
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.21875
+        }
+      },
+      "analysis_context_id": "gproc_110__transport_100__due_0",
+      "baseline_success_hat": 0.21875,
+      "best_probability_equivalent_regret_ucb": 0.01855489685546198,
+      "certified_region_count": 6,
+      "due_shift_min": 0.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.7763671875,
+        "delta_p_lcb": 0.7197728313439486,
+        "delta_p_ucb": 0.8201185540511393,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": true,
+      "g2_selected_uplift_regret": 0.0,
+      "label": "P1.10/T1.00/D0",
+      "physical_cell_id": "gproc_110__transport_100",
+      "positive_utility_region_count": 32,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.01171875,
+          "delta_p_lcb": -0.027682443350680902,
+          "delta_p_ucb": 0.05088161929509766,
+          "sign": "unresolved"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": -0.001953125,
+          "delta_p_lcb": -0.014498129327857047,
+          "delta_p_ucb": 0.010465421746563383,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": 0.0107421875,
+          "delta_p_lcb": -0.018972100603536005,
+          "delta_p_ucb": 0.04019626370844335,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": 0.0107421875,
+          "delta_p_lcb": -0.01815648969301889,
+          "delta_p_ucb": 0.03937515218981258,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.8720703125,
+          "delta_p_lcb": 0.8236591803766258,
+          "delta_p_ucb": 0.9060021423859305,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.892578125,
+          "delta_p_lcb": 0.8466393270883034,
+          "delta_p_ucb": 0.9236818997428496,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.8720703125,
+          "delta_p_lcb": 0.8236591803766258,
+          "delta_p_ucb": 0.9060021423859305,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.01171875,
+          "success_hat": 0.064453125
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": -0.001953125,
+          "success_hat": 0.05078125
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": 0.0107421875,
+          "success_hat": 0.0634765625
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": 0.0107421875,
+          "success_hat": 0.0634765625
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.8720703125,
+          "success_hat": 0.9248046875
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.892578125,
+          "success_hat": 0.9453125
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.8720703125,
+          "success_hat": 0.9248046875
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.052734375
+        }
+      },
+      "analysis_context_id": "gproc_110__transport_100__due_m8",
+      "baseline_success_hat": 0.052734375,
+      "best_probability_equivalent_regret_ucb": 0.018176717686690002,
+      "certified_region_count": 10,
+      "due_shift_min": -8.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.8720703125,
+        "delta_p_lcb": 0.8236591803766258,
+        "delta_p_ucb": 0.9060021423859305,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": false,
+      "g2_selected_uplift_regret": 0.0205078125,
+      "label": "P1.10/T1.00/D-8",
+      "physical_cell_id": "gproc_110__transport_100",
+      "positive_utility_region_count": 35,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.0732421875,
+          "delta_p_lcb": 0.0134173556568081,
+          "delta_p_ucb": 0.13175855919566892,
+          "sign": "positive"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.0029296875,
+          "delta_p_lcb": -0.010296184624834386,
+          "delta_p_ucb": 0.016262166981872796,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": 0.0009765625,
+          "delta_p_lcb": -0.0434960726891033,
+          "delta_p_ucb": 0.0454303664509213,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": 0.001953125,
+          "delta_p_lcb": -0.042279635314523195,
+          "delta_p_ucb": 0.046148143381233644,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.833984375,
+          "delta_p_lcb": 0.7804195090102566,
+          "delta_p_ucb": 0.8732611227664124,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.8505859375,
+          "delta_p_lcb": 0.7999126709973057,
+          "delta_p_ucb": 0.8871498758998028,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.833984375,
+          "delta_p_lcb": 0.7804195090102566,
+          "delta_p_ucb": 0.8732611227664124,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.0732421875,
+          "success_hat": 0.208984375
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.0029296875,
+          "success_hat": 0.138671875
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": 0.0009765625,
+          "success_hat": 0.13671875
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": 0.001953125,
+          "success_hat": 0.1376953125
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.833984375,
+          "success_hat": 0.9697265625
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.8505859375,
+          "success_hat": 0.986328125
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.833984375,
+          "success_hat": 0.9697265625
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.1357421875
+        }
+      },
+      "analysis_context_id": "gproc_110__transport_115__due_0",
+      "baseline_success_hat": 0.1357421875,
+      "best_probability_equivalent_regret_ucb": 0.019126051017097308,
+      "certified_region_count": 5,
+      "due_shift_min": 0.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.8505859375,
+        "delta_p_lcb": 0.7999126709973057,
+        "delta_p_ucb": 0.8871498758998028,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": true,
+      "g2_selected_uplift_regret": 0.0,
+      "label": "P1.10/T1.15/D0",
+      "physical_cell_id": "gproc_110__transport_115",
+      "positive_utility_region_count": 32,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    },
+    {
+      "action_intervals": {
+        "agv_plus_1": {
+          "delta_p_hat": 0.0283203125,
+          "delta_p_lcb": -0.0028429660374011748,
+          "delta_p_ucb": 0.05881486283369038,
+          "sign": "unresolved"
+        },
+        "d_output_buffer_plus_2": {
+          "delta_p_hat": 0.001953125,
+          "delta_p_lcb": -0.008155927355094099,
+          "delta_p_ucb": 0.012624451157932782,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_2": {
+          "delta_p_hat": -0.0009765625,
+          "delta_p_lcb": -0.025751010813928034,
+          "delta_p_ucb": 0.023825044935654058,
+          "sign": "unresolved"
+        },
+        "g_input_buffer_plus_4": {
+          "delta_p_hat": -0.0048828125,
+          "delta_p_lcb": -0.02848846016000566,
+          "delta_p_ucb": 0.018863407070827284,
+          "sign": "unresolved"
+        },
+        "g_machine_plus_1": {
+          "delta_p_hat": 0.818359375,
+          "delta_p_lcb": 0.7647986254616862,
+          "delta_p_ucb": 0.858362353873138,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "delta_p_hat": 0.8837890625,
+          "delta_p_lcb": 0.8367488931296057,
+          "delta_p_ucb": 0.9161470348328372,
+          "sign": "positive"
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "delta_p_hat": 0.818359375,
+          "delta_p_lcb": 0.7647986254616862,
+          "delta_p_ucb": 0.858362353873138,
+          "sign": "positive"
+        }
+      },
+      "action_truth": {
+        "agv_plus_1": {
+          "cost": 0.9,
+          "delta_p_hat": 0.0283203125,
+          "success_hat": 0.0537109375
+        },
+        "d_output_buffer_plus_2": {
+          "cost": 0.22,
+          "delta_p_hat": 0.001953125,
+          "success_hat": 0.02734375
+        },
+        "g_input_buffer_plus_2": {
+          "cost": 0.16,
+          "delta_p_hat": -0.0009765625,
+          "success_hat": 0.0244140625
+        },
+        "g_input_buffer_plus_4": {
+          "cost": 0.32,
+          "delta_p_hat": -0.0048828125,
+          "success_hat": 0.0205078125
+        },
+        "g_machine_plus_1": {
+          "cost": 1.0,
+          "delta_p_hat": 0.818359375,
+          "success_hat": 0.84375
+        },
+        "g_machine_plus_1_and_agv_plus_1": {
+          "cost": 1.9,
+          "delta_p_hat": 0.8837890625,
+          "success_hat": 0.9091796875
+        },
+        "g_machine_plus_1_and_g_input_buffer_plus_2": {
+          "cost": 1.16,
+          "delta_p_hat": 0.818359375,
+          "success_hat": 0.84375
+        },
+        "no_action": {
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "success_hat": 0.025390625
+        }
+      },
+      "analysis_context_id": "gproc_110__transport_115__due_m8",
+      "baseline_success_hat": 0.025390625,
+      "best_probability_equivalent_regret_ucb": 0.0,
+      "certified_region_count": 10,
+      "due_shift_min": -8.0,
+      "g2_selected_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "g2_selected_certified": true,
+      "g2_selected_interval": {
+        "delta_p_hat": 0.8837890625,
+        "delta_p_lcb": 0.8367488931296057,
+        "delta_p_ucb": 0.9161470348328372,
+        "sign": "positive"
+      },
+      "g2_selected_matches_truth_oracle": true,
+      "g2_selected_uplift_regret": 0.0,
+      "label": "P1.10/T1.15/D-8",
+      "physical_cell_id": "gproc_110__transport_115",
+      "positive_utility_region_count": 32,
+      "truth_oracle_action_id": "g_machine_plus_1_and_agv_plus_1"
+    }
+  ],
+  "decision_certificate": {
+    "benefit_cost_region_count": 360,
+    "joint_95_percent_claim_authorized": false,
+    "joint_coverage_lower_bound": 0.9,
+    "selected_action_certified_context_count": 8,
+    "selected_action_certified_region_count": 61,
+    "selected_action_positive_utility_region_count": 231
+  },
+  "design": {
+    "action_count": 8,
+    "analysis_context_count": 8,
+    "physical_cell_count": 4,
+    "truth_action_path_count": 32768,
+    "truth_pairs_per_action_cell": 1024
+  },
+  "effect_signs": {
+    "agv_positive": 4,
+    "agv_total": 8,
+    "machine_containing_positive": 24,
+    "machine_containing_total": 24,
+    "negative": 0,
+    "positive": 28,
+    "standalone_buffer_positive": 0,
+    "standalone_buffer_total": 24,
+    "unresolved": 28
+  },
+  "governance": {
+    "adaptive_sample_size_count": 0,
+    "all_negative_and_unresolved_results_retained": true,
+    "cell_replacement_count": 0,
+    "fit_reexecution_count": 0,
+    "weight_retune_count": 0
+  },
+  "mechanism_alignment": {
+    "applicable_context_count": 6,
+    "causal_mechanism_identification_claimed": false,
+    "not_applicable_context_count": 2,
+    "supported_context_count": 6
+  },
+  "new_seed_count": 0,
+  "new_simulation_count": 0,
+  "new_training_fit_count": 0,
+  "precision": {
+    "all_tie_simultaneous_interval_width": 0.016353435373380014,
+    "all_tie_width_target": 0.017,
+    "all_tie_width_target_met": true,
+    "analysis_context_count": 8,
+    "balanced_discordance_reference_width": 0.22066222986467132,
+    "cell_family_alpha": 0.00625,
+    "component_interval_alpha": 0.00044642857142857147,
+    "global_family_alpha": 0.05,
+    "maximum_realized_selected_action_interval_width": 0.12619358889268384,
+    "n_pairs": 1024,
+    "non_no_action_count": 7,
+    "sample_size_role": "fixed_sparse-discordance_resolution_budget_not_universal_regret_guarantee",
+    "schema_version": "prospective-engineering-precision-budget-v1",
+    "unresolved_result_allowed": true,
+    "worst_case_width_guarantee_claimed": false
+  },
+  "runtime": {
+    "observed_wall_time_scope": "amortized frozen-model screening including new state banks versus one parallel full eight-action paired-DES wave",
+    "observed_wall_time_speedup": 2.5343623808328766,
+    "path_evaluation_ratio": 128.0,
+    "proposal_action_scoring_seconds_sum": 1224.1853761996608,
+    "proposal_path_count": 256,
+    "proposal_state_bank_seconds_sum": 84.94146649981849,
+    "proposal_total_wall_seconds": 1309.1375541999005,
+    "training_time_excluded_as_amortized": true,
+    "truth_action_path_count": 32768,
+    "truth_parallel_wall_seconds": 3317.8289686997887
+  },
+  "schema_version": "prospective-engineering-reporting-v1",
+  "screening": {
+    "G2_KBE_1": {
+      "maximum_top1_uplift_regret": 0.0654296875,
+      "mean_cellwise_action_kendall": 0.7617099151202975,
+      "mean_top1_uplift_regret": 0.0120849609375,
+      "mean_top3_recall": 1.0,
+      "mechanism_family_match_count": 8,
+      "top1_uplift_oracle_match_count": 5,
+      "top3_exact_set_match_count": 8
+    },
+    "RA_G2_025": {
+      "maximum_top1_uplift_regret": 0.474609375,
+      "mean_cellwise_action_kendall": 0.20801257239393794,
+      "mean_top1_uplift_regret": 0.1024169921875,
+      "mean_top3_recall": 0.49999999999999994,
+      "mechanism_family_match_count": 5,
+      "top1_uplift_oracle_match_count": 4,
+      "top3_exact_set_match_count": 2
+    },
+    "factor_aware_engineering_heuristic": {
+      "maximum_top1_uplift_regret": 0.490234375,
+      "mean_top1_uplift_regret": 0.165771484375,
+      "mechanism_family_match_count": 4,
+      "top1_uplift_oracle_match_count": 2
+    },
+    "projected_ridge": {
+      "maximum_top1_uplift_regret": 0.884765625,
+      "mean_cellwise_action_kendall": -0.5066949144280303,
+      "mean_top1_uplift_regret": 0.5697021484375,
+      "mean_top3_recall": 0.0,
+      "mechanism_family_match_count": 0,
+      "top1_uplift_oracle_match_count": 0,
+      "top3_exact_set_match_count": 0
+    }
+  },
+  "source_hashes": {
+    "analysis": "99902c13ad295d87b764b1570e5269258c8ed6911c6132be5f788745e0a5daff",
+    "proposal": "4dc3ddb9c054e525cbc68f7cfcda2e47c43859eec287fd52e8eccdf27bb933d3",
+    "protocol_freeze_identity": "6d55b8cff08c41bc3bff56daf5b13aeee64ec7517fc6d9c2f9704508d8910dca",
+    "truth": "1c64bdd18eaa527448a0c490d0279be66113196e190c95a891137e305a68916a"
+  },
+  "status": "frozen_protocol_freeze_prospective_analysis_reporting_complete",
+  "support_diagnostic": {
+    "action_context_count": 64,
+    "baseline_context_count": 8,
+    "causal_overlap_certificate": false,
+    "due_m8_all_flagged": true,
+    "flagged_action_context_count": 55,
+    "flagged_baseline_context_count": 7,
+    "interpretation": "This ridge-feature diagnostic is a warning flag, not a graph-model support guarantee, an uplift estimate, or a causal overlap certificate.",
+    "maximum_action_displacement_rms_z": 0.208252609376209,
+    "metric": "ridge_training_standardized_feature_distance",
+    "rows": [
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.32240270684167655,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.14538988460360122,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.3587062228173362,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.10688615548123574,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 4.293135860472014,
+        "action_rms_z": 0.3265779522752073,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.04533025277000683,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.3254459320244432,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.07932288416204956,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.331892064995311,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.03758230140014144,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.3245857895185356,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.18198212777708173,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 6.082089952688327,
+        "action_rms_z": 0.3632418057598721,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.150168731510856,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.36066963230415106,
+        "analysis_context_id": "gproc_100__transport_100__due_0",
+        "baseline_max_abs_z": 7.343245418635775,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.13321363875715467,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.09508903927149688,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.05221794376702154,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.08345059488613034,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.03758230140014144,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.16467912816757105,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1384135214834619,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.3375028226588577,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.13534255906921022,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.3667706346054746,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12079574054121837,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.3276221472502104,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.04381672807043961,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.3393890581747713,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.07846778825984628,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.34557520302294764,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.03758230140014144,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.33958884652065274,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.18335735139477233,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 7.343245418635775,
+        "action_rms_z": 0.3587046876763203,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1404636525010429,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 11.231037162979485,
+        "action_rms_z": 0.3686911007705958,
+        "analysis_context_id": "gproc_100__transport_115__due_0",
+        "baseline_max_abs_z": 11.231037162979485,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12344013668779381,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12115479416112959,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0632062465032721,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.09073212073254772,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.03758230140014144,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1784133957726967,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1335518496049784,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_100__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.3192444282801703,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.14669039984799798,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.3385531452067562,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1023161215750824,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.32377747491137904,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.09767124654973088,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.32163966287237744,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.11737529781930922,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.32816057177584546,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.03758230140014144,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.3214489607487694,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.18911154860096416,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 5.273777381116346,
+        "action_rms_z": 0.3444126063670989,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.15510146964465057,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 4.816180784812364,
+        "action_rms_z": 0.34109962874792893,
+        "analysis_context_id": "gproc_110__transport_100__due_0",
+        "baseline_max_abs_z": 4.816180784812364,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": false,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1549329761954203,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.10122600653629646,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.140708871964447,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1550363660084316,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.07069345352042276,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.19244802919478882,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.18127736582602552,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_100__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 10.617175308609424,
+        "action_rms_z": 0.3576259326393476,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.16323183566379582,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 10.617175308609424,
+        "action_rms_z": 0.361308552592393,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12179056858752588,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 10.064699639676371,
+        "action_rms_z": 0.34553730549118583,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.16439047443911833,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 10.617175308609424,
+        "action_rms_z": 0.3488874909777858,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.17680926509069494,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 10.617175308609424,
+        "action_rms_z": 0.35490811415966217,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.062326942175317694,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 14.263514723567578,
+        "action_rms_z": 0.3731392605861371,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.208252609376209,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 10.064699639676371,
+        "action_rms_z": 0.3504345690368802,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.20266535800554092,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 10.617175308609424,
+        "action_rms_z": 0.3668794956711939,
+        "analysis_context_id": "gproc_110__transport_115__due_0",
+        "baseline_max_abs_z": 10.617175308609424,
+        "due_shift_min": 0.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.0,
+        "action_id": "no_action",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1452008630526918,
+        "action_id": "g_machine_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12268581709227068,
+        "action_id": "agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.10372229944258608,
+        "action_id": "g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.12245653733978726,
+        "action_id": "g_input_buffer_plus_4",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.05256157526941504,
+        "action_id": "d_output_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.1945228242451924,
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      },
+      {
+        "action_displacement_rms_z": 0.15483641597880982,
+        "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+        "action_max_abs_z": 291986490362.75104,
+        "action_rms_z": 21947048571.164806,
+        "analysis_context_id": "gproc_110__transport_115__due_m8",
+        "baseline_max_abs_z": 291986490362.75104,
+        "due_shift_min": -8.0,
+        "feature_count": 177,
+        "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+        "metric": "ridge_training_standardized_feature_distance",
+        "out_of_distribution": true,
+        "threshold": 6.0
+      }
+    ]
+  }
+}

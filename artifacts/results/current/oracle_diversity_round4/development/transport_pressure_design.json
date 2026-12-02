@@ -1,0 +1,194 @@
+{
+  "analysis_context_rule": {
+    "description": "Evaluate every midpoint between adjacent distinct lateness values pooled over the frozen full-18 action catalog.",
+    "formal_grid_evidence": false,
+    "outcome_derived": true,
+    "proposal_blind": true
+  },
+  "base_case": "mini_transport_agv",
+  "cells": [
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "98924839d51062f113ee481443efaa5b88a9e6375e19ced11c468ad9d8dda906",
+      "demand_multiplier": 1.0,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 0,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "22c1b68041f4f1d8379479400158136668a8f44317e642444915d4695357ac5f",
+      "demand_multiplier": 1.0,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 1,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.15
+    },
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "6643bcc5e6619adde2c6ac036a316d6a51cb209bcb6a2f4479749df245afad31",
+      "demand_multiplier": 1.0,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_100__ttime_130__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 2,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.3
+    },
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "adfb1f31f1295fa951616045fd54b5b3dcde5f305d1a857d49e4529b7b9eb8e4",
+      "demand_multiplier": 1.15,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_115__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 3,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "897f9a1be7df762e9708911278b9f6d49e1c4b1b45b021968528e9549c2cf455",
+      "demand_multiplier": 1.15,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_115__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 4,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.15
+    },
+    {
+      "agv_count": 2,
+      "base_case": "mini_transport_agv",
+      "buffer_capacity": 6,
+      "cell_role": "transport_discriminating",
+      "config_sha256": "4adc8126e7dc5452788d7b22892a0d21c5a2715970efa07d8681651004143812",
+      "demand_multiplier": 1.15,
+      "machines_per_stage": {
+        "D": 3,
+        "G": 3,
+        "M": 3,
+        "T": 3
+      },
+      "physical_cell_id": "transport_pressure__demand_115__ttime_130__machines_3__agv_2__proc_085__buffers_6",
+      "physical_cell_index": 5,
+      "process_time_multiplier": 0.85,
+      "transport_time_multiplier": 1.3
+    }
+  ],
+  "confirmation_truth_used": false,
+  "development_basis": "oracle round3 Stage A produced stable buffer and machine families but transport only as a near-tied boundary. This pilot moves away from buffer tuning: it raises all processing capacity, keeps AGV count fixed, makes buffers nonbinding, and increases transport time.",
+  "diagnostic_design_sha256": "45fb36ecbba92d397d5fcc940b87dec0eac04fb81f18bbb881b0be97f34d75d9",
+  "diagnostic_script_path": "artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/transport_pressure_pilot_r001.py",
+  "diagnostic_script_sha256": "92e28632b1b0e5b3d1313a5cba1cd6b2dc63f5317dd21239c340511353b67137",
+  "factor_levels": {
+    "demand_multiplier": [
+      1.0,
+      1.15
+    ],
+    "transport_time_multiplier": [
+      1.0,
+      1.15,
+      1.3
+    ]
+  },
+  "fixed_context_changes": {
+    "agv_count": 2,
+    "buffer_capacity": 6,
+    "horizon_min": 700.0,
+    "machines_per_stage": {
+      "D": 3,
+      "G": 3,
+      "M": 3,
+      "T": 3
+    },
+    "process_time_multiplier": 0.85
+  },
+  "formal_grid_evidence": false,
+  "minimum_deadline_separation_min": 8.0,
+  "n_pairs_per_action_cell": 64,
+  "physical_cell_count": 6,
+  "pilot_id": "transport_pressure_pilot_r001",
+  "required_family": "transport",
+  "schema_version": "oracle-round3-transport-pressure-design-v1",
+  "scientific_question": "Does a physically explicit shared-AGV bottleneck yield broad, split-stable transport-family uplift under the unchanged full-18 action catalog and unchanged round3 gates?",
+  "seed_root": 202910000000,
+  "seed_stride": 10000,
+  "source_commit": "ea5cca87f6ef7d87eadf3b528d1153a08ff20abd",
+  "source_status_before_truth": [
+    " M artifacts/results/current/oracle_diversity/context_development/grid_verdict.json",
+    " M artifacts/results/current/oracle_diversity/context_freeze/attempt_ledger.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/environment_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/qualification_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/stage_summary.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r001/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/oracle_r008_mechanism_probe.py",
+    "?? artifacts/results/current/oracle_diversity_round2/",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/"
+  ],
+  "status": "frozen_before_diagnostic_truth",
+  "round1_execution_protocol_sha256": "67d8799c66f12117e34bd4d4413b9de2fde2d0e850f39b25ad9778c31d122b0e",
+  "round3_gate_protocol_sha256": "b862de8b2c1e56400710a23c06d98c5438fa7ddbe6d5136226cc009a8bcc775d",
+  "worker_plan": {
+    "inner_workers_per_unit": 4,
+    "outer_action_units": 12,
+    "worker_slots": 48
+  }
+}

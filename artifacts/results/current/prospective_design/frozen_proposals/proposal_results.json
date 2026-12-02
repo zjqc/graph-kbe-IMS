@@ -1,0 +1,2285 @@
+{
+  "analysis_context_count": 8,
+  "cell_replacement_count": 0,
+  "contexts": [
+    {
+      "analysis_context_id": "gproc_100__transport_100__due_0",
+      "analysis_context_index": 0,
+      "due_shift_min": 0.0,
+      "factor_aware_engineering_heuristic_action_id": "no_action",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "gproc_100__transport_100",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.32240270684167655,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.14538988460360122,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.3587062228173362,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.019331444727463856,
+              "RA_G2_025": -0.01685388347100883,
+              "projected_ridge": -0.02891565953716639
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.10688615548123574,
+              "action_max_abs_z": 4.293135860472014,
+              "action_rms_z": 0.3265779522752073,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.01711563820329805,
+              "RA_G2_025": 0.005483637776618054,
+              "projected_ridge": 0.001606304301058055
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.04533025277000683,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.3254459320244432,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0002020128174788446,
+              "RA_G2_025": 0.00012221652666454387,
+              "projected_ridge": 0.00023029297471234008
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.07932288416204956,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.331892064995311,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -8.910964243114098e-05,
+              "RA_G2_025": 0.0001504423204264698,
+              "projected_ridge": 0.00023029297471234008
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.03758230140014144,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.3245857895185356,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 1.4772405847906341e-05,
+              "RA_G2_025": 3.6931014619765853e-06,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.18198212777708173,
+              "action_max_abs_z": 6.082089952688327,
+              "action_rms_z": 0.3632418057598721,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.02375203466767238,
+              "RA_G2_025": -0.014549973060405574,
+              "projected_ridge": -0.027317308969764892
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.150168731510856,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.36066963230415106,
+              "baseline_max_abs_z": 7.343245418635775,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.01933976293851932,
+              "RA_G2_025": -0.01685180391824496,
+              "projected_ridge": -0.02891565953716639
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_agv_plus_1",
+          "RA_G2_025": "agv_plus_1",
+          "projected_ridge": "agv_plus_1"
+        },
+        "state_bank_identity_sha256": "6f8503e28020bbeaca5a669e516cc927bdfdd4e5d700324d4ee18977de365978",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "27b91d904da0efe24168d1899201de633df63cf3e9e469b2153272fe925a8193",
+      "proposal_state_bank_manifest_sha256": "1fa0f3c45e0ca944e8aca74a8f60bf06d024f7e3e6425aa299bc9ee03a135288",
+      "timing": {
+        "action_state_scoring_seconds": 145.60060819983482,
+        "state_bank_generation_seconds": 10.583014199975878,
+        "total_screening_seconds": 156.1836223998107
+      },
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "analysis_context_id": "gproc_100__transport_100__due_m8",
+      "analysis_context_index": 1,
+      "due_shift_min": -8.0,
+      "factor_aware_engineering_heuristic_action_id": "no_action",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "gproc_100__transport_100",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.13321363875715467,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.05667885297508392,
+              "RA_G2_025": -0.005125371252713776,
+              "projected_ridge": -0.025726779328646344
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.09508903927149688,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.007354382645442255,
+              "RA_G2_025": -0.0008886918772508032,
+              "projected_ridge": 0.0012665383788130142
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.05221794376702154,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.00013304163520741632,
+              "RA_G2_025": 0.00037934757796389087,
+              "projected_ridge": 0.0005501439823543267
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.08345059488613034,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.00010419191029440629,
+              "RA_G2_025": 0.00038656000919214345,
+              "projected_ridge": 0.0005501439823543267
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.03758230140014144,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 9.040305869550329e-05,
+              "RA_G2_025": 2.260076467387582e-05,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.16467912816757105,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.04751687732641585,
+              "RA_G2_025": -0.006448801452826035,
+              "projected_ridge": -0.024437361045906665
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1384135214834619,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.05675405362530405,
+              "RA_G2_025": -0.005106571090158747,
+              "projected_ridge": -0.025726779328646344
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_g_input_buffer_plus_2",
+          "RA_G2_025": "g_input_buffer_plus_4",
+          "projected_ridge": "agv_plus_1"
+        },
+        "state_bank_identity_sha256": "e53703b2757ec1aa62d1ba33cb4a7df004097b5e41045fa0dbb1bc8e84c193d1",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "9c475a9124adfd12c5a99a0588c04f4887c94ececd52aa64d572e0d4fda617e9",
+      "proposal_state_bank_manifest_sha256": "2b608358e9a3c17fa41355183870093896e428d0f56c7c25453af5672c65ab02",
+      "timing": {
+        "action_state_scoring_seconds": 159.36555439978838,
+        "state_bank_generation_seconds": 11.030371899949387,
+        "total_screening_seconds": 170.39592629973777
+      },
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "analysis_context_id": "gproc_100__transport_115__due_0",
+      "analysis_context_index": 2,
+      "due_shift_min": 0.0,
+      "factor_aware_engineering_heuristic_action_id": "agv_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "gproc_100__transport_115",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.3375028226588577,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.13534255906921022,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.3667706346054746,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.05769390687217108,
+              "RA_G2_025": -0.007188218180035098,
+              "projected_ridge": -0.028815593197437157
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12079574054121837,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.3276221472502104,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.016122282149606485,
+              "RA_G2_025": 0.0057698757989720385,
+              "projected_ridge": 0.002319073682093889
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.04381672807043961,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.3393890581747713,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0011846707558207637,
+              "RA_G2_025": -0.00014781425551132777,
+              "projected_ridge": 0.00019780457792515095
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.07846778825984628,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.34557520302294764,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0011527169877404565,
+              "RA_G2_025": -0.00013982581349125087,
+              "projected_ridge": 0.00019780457792515095
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.03758230140014144,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.33958884652065274,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -5.4951155713448926e-05,
+              "RA_G2_025": -1.3737788928362232e-05,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.18335735139477233,
+              "action_max_abs_z": 7.343245418635775,
+              "action_rms_z": 0.3587046876763203,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.06410559485407753,
+              "RA_G2_025": -0.00390736638869405,
+              "projected_ridge": -0.02657835346961791
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1404636525010429,
+              "action_max_abs_z": 11.231037162979485,
+              "action_rms_z": 0.3686911007705958,
+              "baseline_max_abs_z": 11.231037162979485,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.05753238755925041,
+              "RA_G2_025": -0.007228598008265266,
+              "projected_ridge": -0.028815593197437157
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_agv_plus_1",
+          "RA_G2_025": "agv_plus_1",
+          "projected_ridge": "agv_plus_1"
+        },
+        "state_bank_identity_sha256": "28ca62e9a61900061c93e5a80607ba08ac58e44e33fa98b9dea797a6d9f1e81b",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "dd2bcded354c776f1613668a5d610feb0926f0e08e9038ca8b85e77df2a83f07",
+      "proposal_state_bank_manifest_sha256": "0bc9d86ff3c559061329c41af12c0baa6bb954d903f68c79025fe9e000d25daf",
+      "timing": {
+        "action_state_scoring_seconds": 161.8777354999911,
+        "state_bank_generation_seconds": 10.556509300135076,
+        "total_screening_seconds": 172.43424480012618
+      },
+      "transport_time_multiplier": 1.15
+    },
+    {
+      "analysis_context_id": "gproc_100__transport_115__due_m8",
+      "analysis_context_index": 3,
+      "due_shift_min": -8.0,
+      "factor_aware_engineering_heuristic_action_id": "agv_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "gproc_100__transport_115",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12344013668779381,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.08094479040422206,
+              "RA_G2_025": 0.0033302061093015804,
+              "projected_ridge": -0.022541321989005245
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12115479416112959,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.009896991017335996,
+              "RA_G2_025": 0.003848322191822603,
+              "projected_ridge": 0.0018320992499848048
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0632062465032721,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.002120674571617402,
+              "RA_G2_025": 0.0008543568141254854,
+              "projected_ridge": 0.0004322508949615132
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.09073212073254772,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0023673578964210013,
+              "RA_G2_025": 0.0009160276453263852,
+              "projected_ridge": 0.0004322508949615132
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.03758230140014144,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 1.9494381073552125e-05,
+              "RA_G2_025": 4.873595268388031e-06,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1784133957726967,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07957049230551799,
+              "RA_G2_025": 0.004458671645220224,
+              "projected_ridge": -0.02057860190821237
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1335518496049784,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0838144508076463,
+              "RA_G2_025": 0.004123427469327754,
+              "projected_ridge": -0.022440246976778426
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_g_input_buffer_plus_2",
+          "RA_G2_025": "g_machine_plus_1_and_agv_plus_1",
+          "projected_ridge": "agv_plus_1"
+        },
+        "state_bank_identity_sha256": "026d5e1175877dcf86e99f3ade6a75adb18a287dac14d1ef79db643a6f2b164e",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "04d4688fb17bfcbd9e0c6cac9b8f6027f5b2653cf793c7d497a9c3a29fc5e55a",
+      "proposal_state_bank_manifest_sha256": "722297c30385f78eb22f70f09933e8ddfac27bdf43e20c5b7faeee52804f5228",
+      "timing": {
+        "action_state_scoring_seconds": 147.5618559999857,
+        "state_bank_generation_seconds": 10.589957599993795,
+        "total_screening_seconds": 158.1518135999795
+      },
+      "transport_time_multiplier": 1.15
+    },
+    {
+      "analysis_context_id": "gproc_110__transport_100__due_0",
+      "analysis_context_index": 4,
+      "due_shift_min": 0.0,
+      "factor_aware_engineering_heuristic_action_id": "g_machine_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.1,
+      "physical_cell_id": "gproc_110__transport_100",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.3192444282801703,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.14669039984799798,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.3385531452067562,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07119385746692489,
+              "RA_G2_025": 0.001895433350762075,
+              "projected_ridge": -0.02120404135462553
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1023161215750824,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.32377747491137904,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.007708298424000125,
+              "RA_G2_025": 0.0027027453951686212,
+              "projected_ridge": 0.0010342277188914537
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.09767124654973088,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.32163966287237744,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0005044434160986911,
+              "RA_G2_025": 0.0017730803924276345,
+              "projected_ridge": 0.0025322549952697428
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.11737529781930922,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.32816057177584546,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0003762517925578223,
+              "RA_G2_025": 0.0018051282983128517,
+              "projected_ridge": 0.0025322549952697428
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.03758230140014144,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.3214489607487694,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 5.339454219208325e-06,
+              "RA_G2_025": 1.3348635548020812e-06,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.18911154860096416,
+              "action_max_abs_z": 5.273777381116346,
+              "action_rms_z": 0.3444126063670989,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07612500637009766,
+              "RA_G2_025": 0.004113518219345062,
+              "projected_ridge": -0.019890311164239134
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.15510146964465057,
+              "action_max_abs_z": 4.816180784812364,
+              "action_rms_z": 0.34109962874792893,
+              "baseline_max_abs_z": 4.816180784812364,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": false,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07207181302187059,
+              "RA_G2_025": 0.002178883770673285,
+              "projected_ridge": -0.02111875931305915
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_agv_plus_1",
+          "RA_G2_025": "g_machine_plus_1_and_agv_plus_1",
+          "projected_ridge": "g_input_buffer_plus_2"
+        },
+        "state_bank_identity_sha256": "d2213794b2b004c054783f848ccff030ba1362e12640dc81a1e4e59428b0a4d7",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "1b8d0f14e2413192355a8d8a1f628f2d3d5a6ca5d953ef32e96b7a1af69832e6",
+      "proposal_state_bank_manifest_sha256": "be51bb6605de0a07d1b323f5d3a3f4f8331a259f3938d3050f8340fb9344d6b6",
+      "timing": {
+        "action_state_scoring_seconds": 147.21418219991028,
+        "state_bank_generation_seconds": 10.580179000040516,
+        "total_screening_seconds": 157.7943611999508
+      },
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "analysis_context_id": "gproc_110__transport_100__due_m8",
+      "analysis_context_index": 5,
+      "due_shift_min": -8.0,
+      "factor_aware_engineering_heuristic_action_id": "g_machine_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.1,
+      "physical_cell_id": "gproc_110__transport_100",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1549329761954203,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.08125183831442781,
+              "RA_G2_025": 0.00838485346733563,
+              "projected_ridge": -0.0159041414816951
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.10122600653629646,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.006389593982021328,
+              "RA_G2_025": 0.0023531974434096237,
+              "projected_ridge": 0.001007731930539056
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.140708871964447,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0053114454159286775,
+              "RA_G2_025": 0.004244023353873428,
+              "projected_ridge": 0.003888215999855012
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1550363660084316,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.005393887567050925,
+              "RA_G2_025": 0.0042646338916539905,
+              "projected_ridge": 0.003888215999855012
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.07069345352042276,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.004495621887650082,
+              "RA_G2_025": -0.0010684762073843936,
+              "projected_ridge": 7.390568603750254e-05
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.19244802919478882,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07875470091959061,
+              "RA_G2_025": 0.00858985435939161,
+              "projected_ridge": -0.01479842782734139
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.18127736582602552,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.09012545507680948,
+              "RA_G2_025": 0.011001240518574141,
+              "projected_ridge": -0.015373497667504307
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_g_input_buffer_plus_2",
+          "RA_G2_025": "g_machine_plus_1_and_g_input_buffer_plus_2",
+          "projected_ridge": "g_input_buffer_plus_2"
+        },
+        "state_bank_identity_sha256": "df061cfb54f7859866e792d8fdf4648d25053a1943553c6fe253ac5c4ad1c959",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "323d45019d863484e2cba94f0166e7443a2f21c1d1c33a5129ce0d06634e0fb4",
+      "proposal_state_bank_manifest_sha256": "9a7efaf0c9f1f141502696e8262f1adb91b16f4b82357b317551d0b0d13400e2",
+      "timing": {
+        "action_state_scoring_seconds": 157.46679310011677,
+        "state_bank_generation_seconds": 10.504276299849153,
+        "total_screening_seconds": 167.97106939996593
+      },
+      "transport_time_multiplier": 1.0
+    },
+    {
+      "analysis_context_id": "gproc_110__transport_115__due_0",
+      "analysis_context_index": 6,
+      "due_shift_min": 0.0,
+      "factor_aware_engineering_heuristic_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.1,
+      "physical_cell_id": "gproc_110__transport_115",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 10.617175308609424,
+              "action_rms_z": 0.3576259326393476,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.16323183566379582,
+              "action_max_abs_z": 10.617175308609424,
+              "action_rms_z": 0.361308552592393,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.06548309286396639,
+              "RA_G2_025": 0.002684965132047279,
+              "projected_ridge": -0.018247744111925764
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12179056858752588,
+              "action_max_abs_z": 10.064699639676371,
+              "action_rms_z": 0.34553730549118583,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.01635872978012129,
+              "RA_G2_025": 0.005281415869600068,
+              "projected_ridge": 0.0015889778994263278
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.16439047443911833,
+              "action_max_abs_z": 10.617175308609424,
+              "action_rms_z": 0.3488874909777858,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0014208927437317099,
+              "RA_G2_025": 0.002914797782411862,
+              "projected_ridge": 0.004360027957793052
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.17680926509069494,
+              "action_max_abs_z": 10.617175308609424,
+              "action_rms_z": 0.35490811415966217,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0012543115359828065,
+              "RA_G2_025": 0.002956443084349088,
+              "projected_ridge": 0.004360027957793052
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.062326942175317694,
+              "action_max_abs_z": 14.263514723567578,
+              "action_rms_z": 0.3731392605861371,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0004727692307319012,
+              "RA_G2_025": 0.00017542298665075424,
+              "projected_ridge": 7.630757195703859e-05
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.208252609376209,
+              "action_max_abs_z": 10.064699639676371,
+              "action_rms_z": 0.3504345690368802,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07766032038812733,
+              "RA_G2_025": 0.0068440591024157855,
+              "projected_ridge": -0.016761361326154724
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.20266535800554092,
+              "action_max_abs_z": 10.617175308609424,
+              "action_rms_z": 0.3668794956711939,
+              "baseline_max_abs_z": 10.617175308609424,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.07587388117099181,
+              "RA_G2_025": 0.006080993409602676,
+              "projected_ridge": -0.017183302510860365
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_agv_plus_1",
+          "RA_G2_025": "g_machine_plus_1_and_agv_plus_1",
+          "projected_ridge": "g_input_buffer_plus_2"
+        },
+        "state_bank_identity_sha256": "e446e11967e7b0d716df4578607bad625ab1ced5d14a9b033e0e704cc12d7e5d",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "648ad8a2e0a554951a68a5407f3aa5dd0df00196e7cff26e8006868dde0e7570",
+      "proposal_state_bank_manifest_sha256": "43f896a5231fd2182427f4f608be69f478ac78ee811046589b95b63785a698bb",
+      "timing": {
+        "action_state_scoring_seconds": 149.38386900001206,
+        "state_bank_generation_seconds": 10.567123800050467,
+        "total_screening_seconds": 159.95099280006252
+      },
+      "transport_time_multiplier": 1.15
+    },
+    {
+      "analysis_context_id": "gproc_110__transport_115__due_m8",
+      "analysis_context_index": 7,
+      "due_shift_min": -8.0,
+      "factor_aware_engineering_heuristic_action_id": "g_machine_plus_1_and_agv_plus_1",
+      "formal_truth_outcomes_opened": false,
+      "g_process_time_multiplier": 1.1,
+      "physical_cell_id": "gproc_110__transport_115",
+      "proposal": {
+        "actions": [
+          {
+            "action_id": "no_action",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.0,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.0,
+              "RA_G2_025": 0.0,
+              "projected_ridge": 0.0
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1452008630526918,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.0,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.08957894495122472,
+              "RA_G2_025": 0.00835556384842957,
+              "projected_ridge": -0.018718896519168807
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12268581709227068,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.019196921902120165,
+              "RA_G2_025": 0.00607877551116292,
+              "projected_ridge": 0.0017060600475105048
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.10372229944258608,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.005366406258771247,
+              "RA_G2_025": 0.003042007103074087,
+              "projected_ridge": 0.002267207384508366
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_input_buffer_plus_4",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.12245653733978726,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.32,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.005573190705844252,
+              "RA_G2_025": 0.003093703214842338,
+              "projected_ridge": 0.002267207384508366
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "d_output_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.05256157526941504,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 0.22,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": -0.0011369039073340706,
+              "RA_G2_025": -0.0002287967123053942,
+              "projected_ridge": 7.39056860374979e-05
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_agv_plus_1",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.1945228242451924,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.9,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.09656033907231176,
+              "RA_G2_025": 0.011285539621600057,
+              "projected_ridge": -0.017139393528637182
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          },
+          {
+            "action_id": "g_machine_plus_1_and_g_input_buffer_plus_2",
+            "action_state_support": {
+              "action_displacement_rms_z": 0.15483641597880982,
+              "action_max_abs_z": 291986490362.75104,
+              "action_rms_z": 21947048571.164806,
+              "baseline_max_abs_z": 291986490362.75104,
+              "feature_count": 177,
+              "interpretation": "support diagnostic only; it is not an uplift estimate or a causal overlap certificate",
+              "metric": "ridge_training_standardized_feature_distance",
+              "out_of_distribution": true,
+              "threshold": 6.0
+            },
+            "convex_component_max_abs_error": 0.0,
+            "convex_graph_weight": 0.25,
+            "cost": 1.16,
+            "exact_successor_valid": true,
+            "invalid_successor_state_ids": [],
+            "path_count": 32,
+            "proposal_scores": {
+              "G2_KBE_1": 0.08965133555223778,
+              "RA_G2_025": 0.008484998475752728,
+              "projected_ridge": -0.018570447216408954
+            },
+            "score_orientation": "higher_is_better",
+            "score_semantics": "proposal_only",
+            "state_count": 384,
+            "statistical_unit": "path"
+          }
+        ],
+        "decision_authorized": false,
+        "decision_block_reason": "final action requires paired CRN simultaneous bounds, cost, utility, Pareto, and regret certificates",
+        "exact_successor_gate_passed": true,
+        "fit_reexecution_count": 0,
+        "gate5_reopened": false,
+        "gate5b_contrast_read": false,
+        "historical_qualify_d1_started": false,
+        "no_action_identity_valid": true,
+        "opened": false,
+        "path_count": 32,
+        "predictor_identities": {
+          "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "RA_G2_025": "0.75*projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2+0.25*selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+          "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+        },
+        "schema_version": "production-design-risk-action-bridge-v1",
+        "score_semantics": "proposal_only",
+        "selected_proposals": {
+          "G2_KBE_1": "g_machine_plus_1_and_agv_plus_1",
+          "RA_G2_025": "g_machine_plus_1_and_agv_plus_1",
+          "projected_ridge": "g_input_buffer_plus_2"
+        },
+        "state_bank_identity_sha256": "ce576fc2620106f19cdf9f1903622c983d291e5c87dd45dd7aee373af39bc6db",
+        "state_count": 384,
+        "statistical_unit": "path",
+        "status": "action_proposals_scored"
+      },
+      "proposal_config_sha256": "9c11829bd5026c6e79098d48f1e04adad0c0013b96bccac54b07e28ba4d27471",
+      "proposal_state_bank_manifest_sha256": "1403527e46d4f42ec15e534c4e2a26250c332ac9eda9f5da4abf94f7d481c483",
+      "timing": {
+        "action_state_scoring_seconds": 155.7147778000217,
+        "state_bank_generation_seconds": 10.530034399824217,
+        "total_screening_seconds": 166.2448121998459
+      },
+      "transport_time_multiplier": 1.15
+    }
+  ],
+  "fit_reexecution_count": 0,
+  "formal_truth_outcomes_opened": false,
+  "model_preflight": {
+    "development_model_dir": "<DRIVE>\\<REPO>\\artifacts\\runs\\main\\full_state_graph_kbe\\development\\model_selection",
+    "fit_reexecution_count": 0,
+    "gate5b_contrast_read": false,
+    "manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "model_identity_sha256": "0c33fefc9a469935ebe448cc668490795c123cb9c234fc518528c30d67e46fb5",
+    "opened": false,
+    "predictor_identities": {
+      "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+      "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+    },
+    "schema": "graph_kbe_development_model_preflight_v1",
+    "selected_candidate": "G2_KBE_1",
+    "status": "development_model_preflight_passed",
+    "training_data_provenance_sha256": "2c0da0bd98afaf3feee2e651d3b14615316d90f7fe4066028e5be7d6469cbf51",
+    "validation_outcomes_parsed": false,
+    "verified_file_count": 56
+  },
+  "protocol_freeze_identity_sha256": "a005c7746a4335714e54d2e9b7d7b83f040a52b04503affc595a006ac2477810",
+  "runtime_contract": {
+    "adaptive_waves_sequential": true,
+    "contract_passed": true,
+    "inner_workers_per_unit": 16,
+    "logical_cpu_count": 56,
+    "minimum_reserved_logical_cpus": 4,
+    "native_threads_per_worker": 1,
+    "outer_units": 1,
+    "parallel_scope": "same_preregistered_small_wave_only",
+    "reserved_logical_cpus": 40,
+    "total_worker_slots": 16
+  },
+  "schema_version": "prospective-frozen-proposals-v1",
+  "source_identity": {
+    "source_commit": "cde38b2d9eff658971568b3d2fcc42c3d120b4a0",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "all_proposals_frozen_before_truth",
+  "timing": {
+    "context_screening_seconds_sum": 1309.1268426994793,
+    "total_wall_seconds": 1309.1375541999005,
+    "training_time_included": false
+  },
+  "weight_retune_count": 0
+}

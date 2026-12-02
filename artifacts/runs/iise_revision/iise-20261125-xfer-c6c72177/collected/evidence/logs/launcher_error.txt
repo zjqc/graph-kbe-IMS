@@ -1,0 +1,8 @@
+truth failed with exit -1
+所在位置 C:\Users\dell\makespan-doob-h-remote\iise-20261125-xfer-c6c72177\workspace\scripts\iise_revision_remote_job.ps1:45
+ 字符: 71
++ ... = $process.ExitCode; throw "$($step.id) failed with exit $exitCode" }
++                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (truth failed with exit -1:String) [], RuntimeException
+    + FullyQualifiedErrorId : truth failed with exit -1
+ 

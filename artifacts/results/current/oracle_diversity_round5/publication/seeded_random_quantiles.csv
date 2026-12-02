@@ -1,0 +1,6 @@
+median,metric_id,q05,q95
+0.212032445111397,mean_ndcg_at_5,0.09414614631800818,0.37806275002311573
+0.5030517578125,mean_uplift_regret,0.35826416015625,0.520758056640625
+0.0,mechanism_family_match_count,0.0,2.0
+0.0,practical_top1_match_count,0.0,2.0
+2.0,top3_practical_coverage_count,0.0,4.0

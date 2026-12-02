@@ -1,0 +1,28 @@
+machine_reference: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer machine_reference workers=54] completed 1/64 (  1.6%) | elapsed 00:09 | throughput     0.11 rep/s | ETA 09:39
+[Graph-KBE iise_revision_transfer machine_reference workers=54] completed 64/64 (100.0%) | elapsed 00:14 | throughput     4.43 rep/s | ETA 00:00
+[Graph-KBE iise_revision_transfer machine_reference workers=54] completed 64/64 (100.0%) | elapsed 00:14 | throughput     4.39 rep/s | ETA 00:00
+machine_reference: scored 9/9 actions
+transport_reference: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer transport_reference workers=54] completed 1/64 (  1.6%) | elapsed 00:08 | throughput     0.11 rep/s | ETA 09:11
+[Graph-KBE iise_revision_transfer transport_reference workers=54] completed 64/64 (100.0%) | elapsed 00:12 | throughput     4.95 rep/s | ETA 00:00
+transport_reference: scored 9/9 actions
+far_capacity: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer far_capacity workers=54] completed 1/64 (  1.6%) | elapsed 00:09 | throughput     0.11 rep/s | ETA 09:43
+[Graph-KBE iise_revision_transfer far_capacity workers=54] completed 42/64 ( 65.6%) | elapsed 00:14 | throughput     2.93 rep/s | ETA 00:07
+[Graph-KBE iise_revision_transfer far_capacity workers=54] completed 64/64 (100.0%) | elapsed 00:16 | throughput     3.98 rep/s | ETA 00:00
+far_capacity: scored 9/9 actions
+high_release: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer high_release workers=54] completed 1/64 (  1.6%) | elapsed 00:11 | throughput     0.09 rep/s | ETA 12:09
+[Graph-KBE iise_revision_transfer high_release workers=54] completed 55/64 ( 85.9%) | elapsed 00:16 | throughput     3.24 rep/s | ETA 00:02
+[Graph-KBE iise_revision_transfer high_release workers=54] completed 64/64 (100.0%) | elapsed 00:17 | throughput     3.58 rep/s | ETA 00:00
+high_release: scored 9/9 actions
+split_grinding_adjacent: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer split_grinding_adjacent workers=54] completed 1/64 (  1.6%) | elapsed 00:09 | throughput     0.10 rep/s | ETA 10:16
+[Graph-KBE iise_revision_transfer split_grinding_adjacent workers=54] completed 64/64 (100.0%) | elapsed 00:14 | throughput     4.36 rep/s | ETA 00:00
+split_grinding_adjacent: scored 9/9 actions
+split_grinding_separate: sampling 64 proposal paths
+[Graph-KBE iise_revision_transfer split_grinding_separate workers=54] completed 1/64 (  1.6%) | elapsed 00:10 | throughput     0.10 rep/s | ETA 10:49
+[Graph-KBE iise_revision_transfer split_grinding_separate workers=54] completed 55/64 ( 85.9%) | elapsed 00:15 | throughput     3.57 rep/s | ETA 00:02
+[Graph-KBE iise_revision_transfer split_grinding_separate workers=54] completed 64/64 (100.0%) | elapsed 00:15 | throughput     4.00 rep/s | ETA 00:00
+split_grinding_separate: scored 9/9 actions

@@ -1,0 +1,153 @@
+{
+  "adaptive_sample_size_allowed": false,
+  "confirmation_fixed_look_count": 1,
+  "confirmation_pairs_per_action_cell": 1024,
+  "confirmation_proposal_seed_manifest": {
+    "n_values_per_unit": 64,
+    "rows": [
+      {
+        "base_seed": 202934000000,
+        "n_values": 64,
+        "seed_vector_sha256": "28fb0dd1e9ea250c8f67711d0b42becfa2984fb012752808e10d23d4296a919e",
+        "unit_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+        "unit_index": 0
+      },
+      {
+        "base_seed": 202934010000,
+        "n_values": 64,
+        "seed_vector_sha256": "483d9eaeb2ab61fe540de3964f6e05fa1e01985aef2107c8b0b823b71295a5f7",
+        "unit_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+        "unit_index": 1
+      },
+      {
+        "base_seed": 202934020000,
+        "n_values": 64,
+        "seed_vector_sha256": "4b11cd5eb165b5c4e88122610398fb4b76dace944ed51abd1087f0b9a68b42b6",
+        "unit_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+        "unit_index": 2
+      },
+      {
+        "base_seed": 202934030000,
+        "n_values": 64,
+        "seed_vector_sha256": "665d66e4ee449b094adb1f68e15f7f5bf7b4da15b21ae344245a50f86b935e0e",
+        "unit_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+        "unit_index": 3
+      },
+      {
+        "base_seed": 202934040000,
+        "n_values": 64,
+        "seed_vector_sha256": "d6e5bb6d65cda5a547c8c9c634d9a1a348c4f76bc0c3d7541713ae35f1c791aa",
+        "unit_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+        "unit_index": 4
+      },
+      {
+        "base_seed": 202934050000,
+        "n_values": 64,
+        "seed_vector_sha256": "398faf982f2cbb3d1f286d4e44ad60fffebf0b4ef3714c32dfc2e9876e55533c",
+        "unit_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+        "unit_index": 5
+      },
+      {
+        "base_seed": 202934060000,
+        "n_values": 64,
+        "seed_vector_sha256": "eb97f98e507deb1659268e2756a160c5aecf13ea474df67bad33bf6fefd2aa90",
+        "unit_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+        "unit_index": 6
+      },
+      {
+        "base_seed": 202934070000,
+        "n_values": 64,
+        "seed_vector_sha256": "cd1f8bea1af6571931bcd556467e7ef05ea02ce560c6d25db1f8223361c042b1",
+        "unit_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+        "unit_index": 7
+      }
+    ],
+    "schema_version": "oracle-seed-vector-manifest-v1",
+    "seed_manifest_sha256": "14ae2ffb3478fe8ee1638d1eac32a61d25a9c498ba6b94955bb2e1677aeab9a4",
+    "seed_root": 202934000000,
+    "seed_stride": 10000,
+    "stage_id": "round5_confirmation_proposal",
+    "unit_count": 8
+  },
+  "confirmation_proposal_seed_manifest_sha256": "14ae2ffb3478fe8ee1638d1eac32a61d25a9c498ba6b94955bb2e1677aeab9a4",
+  "confirmation_truth_opened": false,
+  "confirmation_truth_seed_manifest": {
+    "n_values_per_unit": 1024,
+    "rows": [
+      {
+        "base_seed": 202935000000,
+        "n_values": 1024,
+        "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+        "unit_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+        "unit_index": 0
+      },
+      {
+        "base_seed": 202935010000,
+        "n_values": 1024,
+        "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+        "unit_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+        "unit_index": 1
+      },
+      {
+        "base_seed": 202935020000,
+        "n_values": 1024,
+        "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+        "unit_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+        "unit_index": 2
+      },
+      {
+        "base_seed": 202935030000,
+        "n_values": 1024,
+        "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+        "unit_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+        "unit_index": 3
+      }
+    ],
+    "schema_version": "oracle-seed-vector-manifest-v1",
+    "seed_manifest_sha256": "4ace95db86e63a937e50edd09406967dfe59462ea0879b18a4d2f9fc26e588fb",
+    "seed_root": 202935000000,
+    "seed_stride": 10000,
+    "stage_id": "round5_confirmation_truth",
+    "unit_count": 4
+  },
+  "confirmation_truth_seed_manifest_sha256": "4ace95db86e63a937e50edd09406967dfe59462ea0879b18a4d2f9fc26e588fb",
+  "context_freeze_file_sha256": "6168bd9b401dd6dd2a9533e1e216db846cd16919c358a3fe60b4b5a4591e26a3",
+  "context_freeze_sha256": "aba6ba88df34fbdcc70bdf66f0b55dfed0915927fd044951cd0598b999f4db78",
+  "context_reselection_allowed": false,
+  "development_evaluation_file_sha256": "a25976c1c7e4a019052afabe5f59718938761eb9a7103d8bf47db5e3331a8e86",
+  "development_evaluation_sha256": "fb1f5daee6d4e1f7645757f4fe56df039b3cf31c1077c06bbb7ee560a055c24c",
+  "development_proposal_file_sha256": "664b567d3d876a03f4572e10219414eeeb779bc7876de37869317ccbec5e0e05",
+  "development_proposal_sha256": "67743458d45d442ddb40cb48411ac81b09d26a2f10d67fa72a1e9c58d8194f29",
+  "development_truth_file_sha256": "2f1cb52369077811160e096e9de774efa2f475f7c11d61794053e121614b3b6c",
+  "development_truth_sha256": "ac170cbdcb067e7824f3500de8bda77df0d096b877e3ca08d7118603fffcd68e",
+  "gate_thresholds": {
+    "maximum_mean_uplift_regret": 0.03,
+    "minimum_macro_family_recall": 1.0,
+    "minimum_mean_ndcg_at_5": 0.85,
+    "minimum_mechanism_family_matches": 7,
+    "minimum_practical_top1_matches": 6,
+    "minimum_top3_practical_coverage": 7,
+    "primary_match_semantics": "mechanism_family_and_practical_set",
+    "proposal_unit_count": 8,
+    "raw_exact_match_role": "secondary",
+    "truth_unit_count": 4
+  },
+  "hyperparameters": {
+    "ranking_policy": "raw_G2_KBE_1"
+  },
+  "manuscript_replacement_authorized": false,
+  "method_freeze_sha256": "a01bd6e776301b6c84494ce0a0f946d16319046294e65c1abf3d365a349fb7fa",
+  "method_id": "G2_KBE_1",
+  "method_retuning_allowed": false,
+  "model_and_predictor_sha256": {
+    "G2_KBE_1": "fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+    "development_manifest": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "model_identity": "0c33fefc9a469935ebe448cc668490795c123cb9c234fc518528c30d67e46fb5",
+    "projected_ridge": "9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2",
+    "training_data_provenance": "2c0da0bd98afaf3feee2e651d3b14615316d90f7fe4066028e5be7d6469cbf51"
+  },
+  "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+  "schema_version": "oracle-round5-method-freeze-v1",
+  "source_commit": "6d23d61d054795e5a2f8960fdaa22e4b413a998e",
+  "status": "method_frozen_before_confirmation"
+}

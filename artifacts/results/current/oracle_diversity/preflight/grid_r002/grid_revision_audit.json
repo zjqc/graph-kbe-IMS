@@ -1,0 +1,15 @@
+{
+  "configuration_sha256": "6456e0be05c9eb8114272ce1fa87ea34f427f9f95a45810d25f69cecb2a9fff6",
+  "confirmation_truth_used": false,
+  "diagnostic_branch": "approved_missing_buffer_grid",
+  "grid_revision_audit_sha256": "5484713bf237df535ec8ba0f7713422753324fe750f32e589566732a125ca682",
+  "grid_version": 2,
+  "ledger_identity_sha256": "8aeb445adad793a0bd88c58d513ca23205662ee1b9ed2e798fc443a8e395f374",
+  "previous_attempt_identity_sha256": "2064c8dbfd2e691be6a4fb217bced290998666644bc39d970f5a5997fb7ebe50",
+  "previous_configuration_sha256": "de363632c0d0a884596528d5c073e7c90516cf5bbfbcc6b6b5f04c5028149c5d",
+  "previous_failure_category": "missing_buffer_package",
+  "previous_grid_version": 1,
+  "previous_source_commit": "7e83404ff2f19959a329257beeca0f0d80de3a86",
+  "schema_version": "oracle-grid-revision-audit-v1",
+  "valid": true
+}

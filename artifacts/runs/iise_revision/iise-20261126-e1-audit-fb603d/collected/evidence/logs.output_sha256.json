@@ -1,0 +1,13 @@
+{
+    "logs/analysis.command.json":  "3a094d04a0a56a62ac0aee7e250f6fdad66a5685d9a6681ddae1a05343643df6",
+    "logs/analysis.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/analysis.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/analysis.stdout.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/environment.json":  "18654185bba280bb5a920f99bd9b39d7056808c56de1a6986e600ee62978e991",
+    "logs/environment.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/tests.command.json":  "a94ebacab0e21622168f29d4f431864f0902de68964414e1284c7e9d32f9b3fb",
+    "logs/tests.exit_code.txt":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "logs/tests.stderr.log":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/tests.stdout.log":  "b81fddca36cfff88522fdb6e16f4865a9bd7cbdb607c2dee389da11059fa6e05"
+}

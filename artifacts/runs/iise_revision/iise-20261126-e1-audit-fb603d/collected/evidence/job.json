@@ -1,0 +1,71 @@
+{
+  "log_directory": "logs",
+  "output_directories": [
+    "analysis"
+  ],
+  "steps": [
+    {
+      "id": "tests",
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests/test_iise_revision_followup.py",
+        "tests/test_iise_revision_designs.py",
+        "tests/test_v15_full_state_graph_contract.py"
+      ]
+    },
+    {
+      "requires": [
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-far-fb603d/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-far-fb603d/refit.output_sha256.json"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-adj-fb603d/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-adj-fb603d/refit.output_sha256.json"
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-sep-fb603d/logs/exit_code.txt",
+          "exit_code": 0
+        },
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-sep-fb603d/refit.output_sha256.json"
+        }
+      ],
+      "id": "analysis",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_followup",
+        "e1",
+        "--design",
+        "configs/iise_revision_followup.json",
+        "--transfer-design",
+        "configs/iise_revision_transfer.json",
+        "--sensitivity-design",
+        "configs/iise_revision_sensitivity.json",
+        "--proposal-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+        "--des-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-des-3ace99",
+        "--output",
+        "{task}/analysis",
+        "--refit-root",
+        "far_capacity=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-far-fb603d/refit",
+        "--refit-root",
+        "split_grinding_adjacent=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-adj-fb603d/refit",
+        "--refit-root",
+        "split_grinding_separate=C:/Users/dell/makespan-doob-h-remote/iise-20261126-e1-sep-fb603d/refit"
+      ],
+      "dependency_timeout_hours": 72
+    }
+  ]
+}

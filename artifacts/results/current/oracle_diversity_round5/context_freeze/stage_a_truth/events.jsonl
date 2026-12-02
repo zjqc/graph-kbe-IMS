@@ -1,0 +1,2 @@
+{"command_manifest_sha256": "56ffd8bc128c8cd66c09c5242920068404bcf4e5eac4e270e456afdd3ad2849a", "event": "stage-a_truth_started", "event_index": 1, "recorded_at_utc": "2026-08-12T16:38:38.038265+00:00", "schema_version": "oracle-stage-event-v1"}
+{"command_manifest_sha256": "56ffd8bc128c8cd66c09c5242920068404bcf4e5eac4e270e456afdd3ad2849a", "event": "stage-a_truth_complete", "event_index": 2, "recorded_at_utc": "2026-08-12T17:01:51.888493+00:00", "schema_version": "oracle-stage-event-v1"}

@@ -1,0 +1,33 @@
+{
+  "host_formal_process_audit": {
+    "conflicting_processes": [],
+    "current_pid": 35576,
+    "exclusive": true,
+    "repo_root": "<DRIVE>\\<REPO>",
+    "schema_version": "oracle-diversity-round2-host-formal-process-audit-v1"
+  },
+  "host_truth_lease": {
+    "acquired_at_utc": "2026-08-12T17:07:38.627146Z",
+    "lease_path": "<DRIVE>\\Users\\user\\AppData\\Local\\Temp\\formal_truth_lease\\host_truth.lock.json",
+    "pid": 35576,
+    "process_create_time": 1786554343.968289,
+    "repo_root": "<DRIVE>\\<REPO>",
+    "schema_version": "oracle-round2-host-truth-lease-v1",
+    "stage_id": "oracle-round5-stage-b-truth",
+    "token": "c16efe90153e4474ac0f2a8f4b64e185"
+  },
+  "native_thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "schema_version": "oracle-round5-truth-launch-audit-v1",
+  "truth_launch_audit_sha256": "96d49dd7b5260156e19f5146d01a7927b922235faa8bdb90cdc42deba60e62f0",
+  "worker_plan": {
+    "inner_workers_per_unit": 4,
+    "native_threads_per_worker": 1,
+    "outer_action_units": 12,
+    "worker_slots": 48
+  }
+}

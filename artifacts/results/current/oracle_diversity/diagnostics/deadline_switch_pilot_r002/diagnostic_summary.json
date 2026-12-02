@@ -1,0 +1,148 @@
+{
+  "confirmation_truth_used": false,
+  "diagnostic_assessments_sha256": "1fd71a9791eafa74e0b2f206065b5a94deb94e55cd98eb41a2582e3fc7b3062d",
+  "diagnostic_design_sha256": "82935ac24014ebb25721a286e12dca04035ce1239015a8956eae55fca625c0e1",
+  "diagnostic_matrix_summary_sha256": "51a6800a81aec84b9d0e80b19610b07beeb19def78ddae7e1847d47267bc676a",
+  "diagnostic_summary_sha256": "1920468f579af401cad571926bb1bb6bf4ecb1fcf4dbb06dafc84f7bf233a68e",
+  "eligible_context_count": 755,
+  "eligible_oracle_counts": {
+    "agv_plus_1_and_g_input_buffer_plus_1": 20,
+    "g_machine_plus_1": 735
+  },
+  "formal_grid_evidence": false,
+  "per_cell": [
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 166,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 166
+      },
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_128__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 43,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 43
+      },
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_132__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 0,
+      "eligible_oracle_counts": {},
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_136__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 45,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 45
+      },
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_140__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 1,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 1
+      },
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_128__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 8,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 8
+      },
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_132__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 40,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 40
+      },
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_136__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 14,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 14
+      },
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_140__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": {
+        "contexts": [
+          {
+            "analysis_context_id": "switch_gproc_080__transport_076__tcv_128__gbuf_1__dbuf_2__breakpoint_00312",
+            "baseline_success": 0.359375,
+            "due_shift_min": -29.275447845458984,
+            "oracle_action_id": "g_machine_plus_1",
+            "pooled_oracle_margin": 0.0546875,
+            "pooled_oracle_uplift": 0.1328125,
+            "runner_up_action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+            "split_oracle_margins": [
+              0.078125,
+              0.03125
+            ]
+          },
+          {
+            "analysis_context_id": "switch_gproc_080__transport_076__tcv_128__gbuf_1__dbuf_2__breakpoint_00697",
+            "baseline_success": 0.8984375,
+            "due_shift_min": -13.671846866607666,
+            "oracle_action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+            "pooled_oracle_margin": 0.0546875,
+            "pooled_oracle_uplift": 0.0703125,
+            "runner_up_action_id": "g_input_buffer_plus_1",
+            "split_oracle_margins": [
+              0.03125,
+              0.03125
+            ]
+          }
+        ],
+        "deadline_separation_min": 15.603600978851318
+      },
+      "eligible_context_count": 19,
+      "eligible_oracle_counts": {
+        "agv_plus_1_and_g_input_buffer_plus_1": 2,
+        "g_machine_plus_1": 17
+      },
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_128__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 110,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 110
+      },
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_132__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 81,
+      "eligible_oracle_counts": {
+        "agv_plus_1_and_g_input_buffer_plus_1": 18,
+        "g_machine_plus_1": 63
+      },
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_136__gbuf_1__dbuf_2"
+    },
+    {
+      "best_qualifying_switch": null,
+      "eligible_context_count": 228,
+      "eligible_oracle_counts": {
+        "g_machine_plus_1": 228
+      },
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_140__gbuf_1__dbuf_2"
+    }
+  ],
+  "qualifying_switch_cell_count": 1,
+  "qualifying_switch_cell_ids": [
+    "switch_gproc_080__transport_076__tcv_128__gbuf_1__dbuf_2"
+  ],
+  "schema_version": "oracle-deadline-switch-diagnostic-summary-v2",
+  "scientific_result_sha256": "982d37fdf4d334e818bbbfc829327e9ae9a2b4028b00ffa28bb650c37efe1a9f",
+  "status": "complete"
+}

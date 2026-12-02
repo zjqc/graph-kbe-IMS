@@ -1,0 +1,14 @@
+{
+  "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+  "base_seed": 202920010000,
+  "config_sha256": "4a256b34ad3fcc6ecbbb38477eb6cb7fd55cac1d5c1c7fc3ca3e88af2c3f59a6",
+  "elapsed_seconds": 238.99769700001343,
+  "matrix_identity_sha256": "631edea84382967f9c68a2eb0a44c3e47cf3e43763e557ce5fdcatalog_auditc5874ac83",
+  "metrics_sha256": "298f2e4ffe1f618f07e82c92cfbacb452a1960abaac51a95da5a0e264540430e",
+  "n_pairs": 256,
+  "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+  "raw_npz_sha256": "4969cfa002e2e0bbdf1f99eb8d6a3b7ea217b20f3bf4ba15d1b69a0e56d58611",
+  "schema_version": "budgeted-action-result-v1",
+  "seed_vector_sha256": "892d1c937b808c9c058ff6b4ac9aec9322cf9896ecbfd21b7e42f7a03c87f41b",
+  "timer": "time.perf_counter"
+}

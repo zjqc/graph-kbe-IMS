@@ -1,0 +1,150 @@
+{
+  "log_directory": "logs",
+  "output_directories": [
+    "smoke_proposals",
+    "smoke_truth",
+    "proposals",
+    "truth",
+    "smoke_audit",
+    "transfer_audit",
+    "boundary"
+  ],
+  "steps": [
+    {
+      "id": "tests",
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests/test_iise_revision_load_boundary.py",
+        "tests/test_small_case_configs.py",
+        "tests/test_v15_full_state_graph_contract.py",
+        "tests/test_v15_full_state_successor_replay.py"
+      ]
+    },
+    {
+      "id": "smoke_proposals",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "proposals",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--published",
+        "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\development\\model_selection_v3",
+        "--output",
+        "{task}/smoke_proposals",
+        "--workers",
+        "2",
+        "--smoke"
+      ]
+    },
+    {
+      "id": "smoke_truth",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "truth",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--freeze",
+        "{task}/smoke_proposals/proposal_freeze.json",
+        "--output",
+        "{task}/smoke_truth",
+        "--workers",
+        "6",
+        "--smoke"
+      ]
+    },
+    {
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_audit_transfer",
+        "--run",
+        "{task}",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--output",
+        "{task}/smoke_audit",
+        "--smoke"
+      ],
+      "id": "smoke_audit"
+    },
+    {
+      "id": "proposals",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "proposals",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--published",
+        "E:\\worktree\\wzc-v15-storage\\wzc_v15_data\\v15-theory-case-validation\\runs\\v15_t0\\full_state_graph_kbe\\development\\model_selection_v3",
+        "--output",
+        "{task}/proposals",
+        "--workers",
+        "16"
+      ]
+    },
+    {
+      "id": "truth",
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_transfer",
+        "truth",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--protocol",
+        "configs/v15_full_state_graph_kbe_preregistration.json",
+        "--freeze",
+        "{task}/proposals/proposal_freeze.json",
+        "--output",
+        "{task}/truth",
+        "--workers",
+        "54"
+      ],
+      "requires": [
+        {
+          "path": "C:/Users/dell/makespan-doob-h-remote/iise-20261128-dense-gate-07b31e/logs/exit_code.txt"
+        }
+      ],
+      "dependency_timeout_hours": 24
+    },
+    {
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_audit_transfer",
+        "--run",
+        "{task}",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--output",
+        "{task}/transfer_audit"
+      ],
+      "id": "transfer_audit"
+    },
+    {
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_load_boundary",
+        "--run",
+        "{task}",
+        "--design",
+        "configs/iise_revision_load_boundary.json",
+        "--reference",
+        "configs/iise_revision_transfer.json",
+        "--output",
+        "{task}/boundary"
+      ],
+      "id": "boundary"
+    }
+  ]
+}

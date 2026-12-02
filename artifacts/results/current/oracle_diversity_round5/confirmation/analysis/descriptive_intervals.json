@@ -1,0 +1,171 @@
+{
+  "bootstrap_seed": 202936000000,
+  "contrasts": [
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.283203125,
+      "percentile_95_upper": 0.33984375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.3115234375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.283203125,
+      "percentile_95_upper": 0.33984375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.3115234375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.6201171875,
+      "percentile_95_upper": 0.6787109375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.6494140625,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.6201171875,
+      "percentile_95_upper": 0.6787109375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.6494140625,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.75390625,
+      "percentile_95_upper": 0.8056640625,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.7802734375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.75390625,
+      "percentile_95_upper": 0.8056640625,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.7802734375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.4345703125,
+      "percentile_95_upper": 0.4951171875,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.46484375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.4345703125,
+      "percentile_95_upper": 0.4951171875,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.46484375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.3935546875,
+      "percentile_95_upper": 0.4541015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.423828125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.3935546875,
+      "percentile_95_upper": 0.4541015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.423828125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.7119140625,
+      "percentile_95_upper": 0.7666015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.7392578125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.7119140625,
+      "percentile_95_upper": 0.7666015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.7392578125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.5205078125,
+      "percentile_95_upper": 0.5810546875,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.55078125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.5205078125,
+      "percentile_95_upper": 0.5810546875,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.55078125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.2265625,
+      "percentile_95_upper": 0.27932128906249787,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.2529296875,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.2265625,
+      "percentile_95_upper": 0.27932128906249787,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.2529296875,
+      "reference_action_id": "no_action"
+    }
+  ],
+  "descriptive_intervals_sha256": "e9bc09c629a8ced5a031798da28ac0df68482d0cc8e9074c1dcc4ef54d8bd31e",
+  "descriptive_only_not_a_publication_gate": true,
+  "paired_index_resampling": true,
+  "resamples": 20000,
+  "schema_version": "oracle-round5-descriptive-intervals-v1",
+  "shared_indices_within_physical_cell": true
+}

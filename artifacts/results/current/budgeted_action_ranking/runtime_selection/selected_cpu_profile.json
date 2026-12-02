@@ -1,0 +1,50 @@
+{
+  "best_median_throughput_replications_per_second": 10.441620195853504,
+  "best_median_throughput_worker_slots": 48,
+  "candidate_summaries": {
+    "28": {
+      "eligible": true,
+      "maximum_throughput": 6.173487882175708,
+      "median_throughput": 6.152483137268516,
+      "minimum_throughput": 6.125118938663975,
+      "peak_ram_gib": 2.230365753173828,
+      "worker_slots": 28
+    },
+    "42": {
+      "eligible": true,
+      "maximum_throughput": 7.806180633782898,
+      "median_throughput": 7.700609665284964,
+      "minimum_throughput": 7.620048014936136,
+      "peak_ram_gib": 3.3094863891601562,
+      "worker_slots": 42
+    },
+    "48": {
+      "eligible": true,
+      "maximum_throughput": 10.62878208530734,
+      "median_throughput": 10.441620195853504,
+      "minimum_throughput": 10.356853086809028,
+      "peak_ram_gib": 3.7590560913085938,
+      "worker_slots": 48
+    },
+    "52": {
+      "eligible": true,
+      "maximum_throughput": 7.801503747771173,
+      "median_throughput": 7.751844059739264,
+      "minimum_throughput": 7.716419989927799,
+      "peak_ram_gib": 4.074382781982422,
+      "worker_slots": 52
+    }
+  },
+  "near_optimal_fraction": 0.97,
+  "result_identity_verified": true,
+  "result_sha256": "b4172bc6e7961d15ee1a42dc10d3efeeadb089b4d45d724c457632466c536aa9",
+  "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+  "selected_plan": {
+    "inner_workers_per_unit": 16,
+    "outer_action_units": 3,
+    "worker_slots": 48
+  },
+  "selected_worker_slots": 48,
+  "selection_threshold_replications_per_second": 10.128371589977899,
+  "workload_sha256": "a0c3b7fbda0d98d5f7522d8968027d84ab785f76273036ba8ccbda998e85fa1b"
+}

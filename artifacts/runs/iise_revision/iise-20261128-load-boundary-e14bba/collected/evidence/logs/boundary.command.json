@@ -1,0 +1,18 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_load_boundary",
+                      "--run",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-load-boundary-e14bba",
+                      "--design",
+                      "configs/iise_revision_load_boundary.json",
+                      "--reference",
+                      "configs/iise_revision_transfer.json",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-load-boundary-e14bba/boundary"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261128-load-boundary-e14bba\\workspace",
+    "start_utc":  "2026-11-29T00:20:53.2595149Z",
+    "job_file_sha256":  "d064ec619746cf132d7ac16f97122340bf4897d26ee4eef0edd27d93c13960f2"
+}

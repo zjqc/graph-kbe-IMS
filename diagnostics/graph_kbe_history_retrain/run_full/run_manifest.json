@@ -1,0 +1,59 @@
+{
+  "batch_paths": 32,
+  "candidates": [
+    {
+      "epochs": 44,
+      "id": "G2_KBE_1",
+      "lambda_interface": 1.0,
+      "lambda_kbe": 1.0
+    },
+    {
+      "epochs": 35,
+      "id": "G0_ENDPOINT",
+      "lambda_interface": 0.0,
+      "lambda_kbe": 0.0
+    },
+    {
+      "epochs": 44,
+      "id": "G1_KBE_01",
+      "lambda_interface": 1.0,
+      "lambda_kbe": 0.1
+    }
+  ],
+  "confirmation_outcomes_used": false,
+  "finished_unix": 1787762133.4818704,
+  "post_lock": {
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "selection_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38"
+  },
+  "pre_lock": {
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "selection_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38"
+  },
+  "profile": {
+    "batch_paths": 32,
+    "confirmation_outcomes_used": false,
+    "estimated_epoch_seconds": 79.66294875077438,
+    "estimated_full_run_hours": 8.165,
+    "frozen_batch_paths": 8,
+    "prefetch_depth": 16,
+    "prefetch_workers": 16,
+    "role": "plotting_only_not_paper_authority",
+    "runtime": "throughput",
+    "schema": "graph_kbe_history_retrain_v2",
+    "selection_reason": "Largest measured paths/sec that fits one GPU without overcommit; batch 32 uses ~10 GiB vs 0.1-2.5 GiB at frozen batch 8.",
+    "single_worker_paths_per_sec": 20.084619325423187,
+    "worker_count": 1
+  },
+  "role": "plotting_only_not_paper_authority",
+  "runtime": "throughput",
+  "schema": "graph_kbe_history_retrain_v2",
+  "seeds": [
+    2026109001,
+    2026109002,
+    2026109003
+  ],
+  "started_unix": 1787737683.6088214,
+  "status": "completed",
+  "worker_count": 1
+}

@@ -1,0 +1,192 @@
+{
+  "analysis_context_rule": {
+    "description": "Within each physical cell, evaluate all midpoints between adjacent distinct lateness values pooled over frozen actions.",
+    "formal_grid_evidence": false,
+    "outcome_derived": true,
+    "proposal_blind": true
+  },
+  "base_case": "mini_terminal_g",
+  "cells": [
+    {
+      "config_sha256": "7605e6f4a0b81c4667ce9856bfe5890f99dfbe358da38b06afb473d4b266f216",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_128__gbuf_1__dbuf_2",
+      "physical_cell_index": 0,
+      "transport_cv_multiplier": 1.28,
+      "transport_time_multiplier": 0.74
+    },
+    {
+      "config_sha256": "356a8a928d6b3c6e0c2079ae22369e557bb21341e476cf57cf3a77fb1b4283ea",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_132__gbuf_1__dbuf_2",
+      "physical_cell_index": 1,
+      "transport_cv_multiplier": 1.32,
+      "transport_time_multiplier": 0.74
+    },
+    {
+      "config_sha256": "8cb36efb539e6412118bbe8bbd71c76042500a6a7fe0450092070f594c2e8567",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_136__gbuf_1__dbuf_2",
+      "physical_cell_index": 2,
+      "transport_cv_multiplier": 1.36,
+      "transport_time_multiplier": 0.74
+    },
+    {
+      "config_sha256": "e519ecb3d777f4d4e9e48c33ac7197821b2b823da6a7cb841b9202b529882d0c",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_074__tcv_140__gbuf_1__dbuf_2",
+      "physical_cell_index": 3,
+      "transport_cv_multiplier": 1.4,
+      "transport_time_multiplier": 0.74
+    },
+    {
+      "config_sha256": "59199b00ed89cb4683494f7adfbb6f081b3b4723f7b92a105f9b4f825fed563e",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_128__gbuf_1__dbuf_2",
+      "physical_cell_index": 4,
+      "transport_cv_multiplier": 1.28,
+      "transport_time_multiplier": 0.75
+    },
+    {
+      "config_sha256": "567ec34dd1b2a5d2047dc0c7b83b3b7f2a7bb64a59268cf2dc5adb55bbf0019e",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_132__gbuf_1__dbuf_2",
+      "physical_cell_index": 5,
+      "transport_cv_multiplier": 1.32,
+      "transport_time_multiplier": 0.75
+    },
+    {
+      "config_sha256": "1b20593c12e2dc19a3a54d0b8bab91d937def24c57f97a29b238dc6a6e4a962d",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_136__gbuf_1__dbuf_2",
+      "physical_cell_index": 6,
+      "transport_cv_multiplier": 1.36,
+      "transport_time_multiplier": 0.75
+    },
+    {
+      "config_sha256": "448eedc61bf773487285f6d57b2920c1d62c0ac1d6ce14060f9d040e8d26fba0",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_075__tcv_140__gbuf_1__dbuf_2",
+      "physical_cell_index": 7,
+      "transport_cv_multiplier": 1.4,
+      "transport_time_multiplier": 0.75
+    },
+    {
+      "config_sha256": "01ecf3c2360bd6d09137deedf78a0ef71ee570b65c98a9a7a48fe8ca2489c974",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_128__gbuf_1__dbuf_2",
+      "physical_cell_index": 8,
+      "transport_cv_multiplier": 1.28,
+      "transport_time_multiplier": 0.76
+    },
+    {
+      "config_sha256": "ec4da676fb4fb3ca06f9cb6d715e3d6561fe276472b121c96446606e8df9a05c",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_132__gbuf_1__dbuf_2",
+      "physical_cell_index": 9,
+      "transport_cv_multiplier": 1.32,
+      "transport_time_multiplier": 0.76
+    },
+    {
+      "config_sha256": "f75ecbfb6d42af822347d62e52fe15ed8233eeff0ab4ce8913d52d95bb4711ea",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_136__gbuf_1__dbuf_2",
+      "physical_cell_index": 10,
+      "transport_cv_multiplier": 1.36,
+      "transport_time_multiplier": 0.76
+    },
+    {
+      "config_sha256": "fa312e5fa56250fcfa5a6d2f65e3029b3d8f1d053e3df302b6dacf6b52507789",
+      "d_output_buffer_capacity": 2,
+      "g_input_buffer_capacity": 1,
+      "g_process_time_multiplier": 0.8,
+      "grid_version": 0,
+      "physical_cell_id": "switch_gproc_080__transport_076__tcv_140__gbuf_1__dbuf_2",
+      "physical_cell_index": 11,
+      "transport_cv_multiplier": 1.4,
+      "transport_time_multiplier": 0.76
+    }
+  ],
+  "confirmation_truth_used": false,
+  "development_basis": "Deadline-switch pilot r001 was independently authenticated under scientific hash 6fe7f919093500e1d0a2f1a515a16ad17a5560bff1d804fcdeb8f7e317c2577b. At transport=0.75, CV=1.25 retained eligible machine contexts and near-eligible AGV contexts, while CV=1.50 retained an eligible AGV context but no eligible machine context. This pilot freezes a local interpolation of that transition without changing any gate.",
+  "diagnostic_design_sha256": "82935ac24014ebb25721a286e12dca04035ce1239015a8956eae55fca625c0e1",
+  "diagnostic_script_sha256": "f2da1d27377dcc2686c849decebf8719068993308826a12f0654d982e2d3e1eb",
+  "factor_levels": {
+    "transport_cv_multiplier": [
+      1.28,
+      1.32,
+      1.36,
+      1.4
+    ],
+    "transport_time_multiplier": [
+      0.74,
+      0.75,
+      0.76
+    ]
+  },
+  "fixed_context_changes": {
+    "d_output_buffer_capacity": 2,
+    "g_input_buffer_capacity": 1,
+    "g_process_time_multiplier": 0.8
+  },
+  "formal_grid_evidence": false,
+  "minimum_deadline_separation_min": 8,
+  "n_pairs_per_action_cell": 128,
+  "physical_cell_count": 12,
+  "pilot_id": "deadline_switch_pilot_r002",
+  "protocol_sha256": "67d8799c66f12117e34bd4d4413b9de2fde2d0e850f39b25ad9778c31d122b0e",
+  "required_switch_oracle_action_ids": [
+    "g_machine_plus_1",
+    "agv_plus_1_and_g_input_buffer_plus_1"
+  ],
+  "schema_version": "oracle-deadline-switch-diagnostic-design-v2",
+  "scientific_question": "Can a localized transport-variability transition create a stable machine-to-AGV oracle switch when only the deadline changes?",
+  "seed_root": 202726000000,
+  "seed_stride": 10000,
+  "source_commit": "0c208869ae1fca277eb4bcce802baf4463ff223f",
+  "source_status_before_truth": [
+    " M artifacts/results/current/oracle_diversity/context_development/grid_verdict.json",
+    " M artifacts/results/current/oracle_diversity/context_freeze/attempt_ledger.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/"
+  ],
+  "status": "frozen_before_diagnostic_truth",
+  "worker_plan": {
+    "inner_workers_per_unit": 4,
+    "outer_action_units": 8,
+    "worker_slots": 32
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "candidate_context_count": 252,
+  "candidate_context_sha256": "2e9065279467a1b0a3b82433626a6898f863cd4ebb76d880709560fa8891e691",
+  "catalog_sha256": "89fa2fc31a68cdc914a5bb92df8d71743e2e113bf0584661f5073e96c921c1a8",
+  "catalog_source_file_sha256": "34739f544d278b7a449d5da681b0dad94301734e0d3e42cede25ddc06508861a",
+  "confirmation_truth_opened": false,
+  "full_action_count": 52,
+  "grid_revision_audit_sha256": "158cb4b9ab97fc775734b618e7e5b9e936d2ec47a3a8c51e4910723650d849eb",
+  "historical_renderer_refactored": false,
+  "maximal_action_ids": [
+    "g_machine_plus_1",
+    "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+    "agv_plus_1_and_g_input_buffer_plus_1"
+  ],
+  "physical_grid_count": 36,
+  "physical_grid_sha256": "bda6aac07d3f89018db5a09275971d694a22b253114eb7511450466ad8dcfd2f",
+  "pilot_summary_sha256": "20de9c96617ac6cc87997a96f01cc3deff0e0bb2d781100a6b0f9ec76073c9cf",
+  "primary_action_count": 18,
+  "protocol_file_sha256": "2ede09423dccc8dcbd27583a7af2db87ea885acc5053ca2be8e8b89eb53635a2",
+  "protocol_freeze_identity_sha256": "b2387e142b7278f466229248240b75b0d806dc2e59bd3d35e0b895e768cb79a0",
+  "protocol_path": "<DRIVE>\\<REPO>\\configs\\oracle_diversity.json",
+  "protocol_sha256": "f51457f5ae41daf729018b0be28728930eeb854049978bb038f68846a701d825",
+  "schema_version": "oracle-protocol-freeze-v1",
+  "seed_collision_audit_sha256": "ad65029ba5c03b55186bb18a7cd27f532a56905bb36fb33359671ecaa41803e4",
+  "seed_registry_sha256": "fb37132139fddeb59ed994a29049c705a9c27d56bddc1c804d8da1068f798c45",
+  "selected_cpu_profile_sha256": "f6cd5912446b9708f45171906aca0fd1202db96a10b0bbf0a5791b938098945e",
+  "smoke_scientific_result_sha256": "0ff381d4da9de0bddce1707135d6b0583205758f6ebc58ae428d6579ebcb7735",
+  "source_identity": {
+    "source_commit": "9b65ea2f48fcfc1425d400c8091f92deed6b3087",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "frozen_before_context_truth"
+}

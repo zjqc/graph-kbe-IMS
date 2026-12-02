@@ -1,0 +1,32 @@
+{
+  "log_directory": "logs",
+  "output_directories": [
+    "analysis"
+  ],
+  "steps": [
+    {
+      "arguments": [
+        "-m",
+        "scripts.iise_revision_followup",
+        "e2-e5",
+        "--design",
+        "configs/iise_revision_followup.json",
+        "--transfer-design",
+        "configs/iise_revision_transfer.json",
+        "--sensitivity-design",
+        "configs/iise_revision_sensitivity.json",
+        "--proposal-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+        "--des-run",
+        "C:/Users/dell/makespan-doob-h-remote/iise-20261125-des-3ace99",
+        "--output",
+        "{task}/analysis",
+        "--case1",
+        "artifacts/results/current/v15_oracle_diversity_hardening_v5/ODH4_v5_confirmation",
+        "--case-protocol",
+        "configs/v15_oracle_diversity_hardening_v5.json"
+      ],
+      "id": "analysis"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "best_median_throughput_replications_per_second": 11.075956151274822,
+  "best_median_throughput_worker_slots": 48,
+  "candidate_summaries": {
+    "42": {
+      "eligible": true,
+      "maximum_throughput": 8.433563934645198,
+      "median_throughput": 8.409504832325586,
+      "minimum_throughput": 8.366803251751179,
+      "peak_ram_gib": 3.9698410034179688,
+      "worker_slots": 42
+    },
+    "48": {
+      "eligible": true,
+      "maximum_throughput": 11.189508332345344,
+      "median_throughput": 11.075956151274822,
+      "minimum_throughput": 10.880137287389495,
+      "peak_ram_gib": 4.520526885986328,
+      "worker_slots": 48
+    },
+    "52": {
+      "eligible": true,
+      "maximum_throughput": 8.442449826266033,
+      "median_throughput": 8.431794312245158,
+      "minimum_throughput": 8.244379033096976,
+      "peak_ram_gib": 4.890056610107422,
+      "worker_slots": 52
+    }
+  },
+  "environment_manifest_sha256": "03ec096e2a9fe468bf196d0bccbc9a22a36ea03475ad50dacb276dcd45b50192",
+  "logical_cpu_count": 56,
+  "near_optimal_fraction": 0.97,
+  "ram_total_gib": 127.25018310546875,
+  "result_identity_verified": true,
+  "result_sha256": "768f80e0a43aa94026134b1773192ccf3eaa84049c67e2b08909675251b80bf9",
+  "schema_version": "oracle-selected-cpu-profile-v1",
+  "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+  "selected_cpu_profile_sha256": "d1154fdfa0a5189a99401f8b761c23871d5b49144bc6dc35cc8ec1cdf5ceaf17",
+  "selected_plan": {
+    "inner_workers_per_unit": 16,
+    "outer_action_units": 3,
+    "worker_slots": 48
+  },
+  "selected_worker_slots": 48,
+  "selection_threshold_replications_per_second": 10.743677466736576,
+  "source_identity": {
+    "source_commit": "9b65ea2f48fcfc1425d400c8091f92deed6b3087",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "selected_before_context_truth",
+  "workload_sha256": "dc38709f3afc9e8d5fcb47e8455ad5f7796f286b19e83677d81eb4761e2ccdea"
+}

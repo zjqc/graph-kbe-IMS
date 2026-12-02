@@ -1,0 +1,15 @@
+{
+  "analysis_context_count": 168,
+  "command_manifest_sha256": "157ec2b6613cc6b3554b388f55197aefcfc5ee8d57ad98df6cd0f297d46e1414",
+  "eligible_context_count": 34,
+  "failure_category": "missing_buffer_package",
+  "grid_verdict": "FAIL",
+  "grid_verdict_sha256": "3054c38b2217b3362b11a28dd84b15f545861381de901438e7243e10b80c7acb",
+  "ledger_identity_sha256": "8aeb445adad793a0bd88c58d513ca23205662ee1b9ed2e798fc443a8e395f374",
+  "matrix_scientific_result_sha256": "b8cd6d9b1f21833b2876bd9a7617d68be1bbf3ce5f4305cdcacef22289b3b43d",
+  "qualification_assessments_sha256": "8ee0b3e40bdb2cdf18916646a57069ab9e63f30b91247ba1b7f13f3df52403a9",
+  "schema_version": "oracle-stage-summary-v1",
+  "stage": "qualify",
+  "stage_summary_sha256": "ac40256368aa1e001926fbdd5c56a1f46e3dd615ff624057099df8cc94061e0a",
+  "status": "complete"
+}

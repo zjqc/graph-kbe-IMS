@@ -1,0 +1,21 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_transfer",
+                      "truth",
+                      "--design",
+                      "configs/iise_revision_transfer.json",
+                      "--protocol",
+                      "configs/v15_full_state_graph_kbe_preregistration.json",
+                      "--freeze",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-xfer-c6c72177/proposals/proposal_freeze.json",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-xfer-c6c72177/truth",
+                      "--workers",
+                      "54"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-xfer-c6c72177\\workspace",
+    "start_utc":  "2026-11-25T12:03:31.9883201Z",
+    "job_file_sha256":  "d1e32abde1f5ebb49b516ebcba46d115874fefc1f6f133ae609f21848bab99ea"
+}

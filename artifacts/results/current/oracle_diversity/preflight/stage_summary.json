@@ -1,0 +1,11 @@
+{
+  "command_manifest_sha256": "ce940652db6a7e74d0822bbcb18bd18328667bf0f6162b368f75e534a02573ef",
+  "manifest_identity_sha256": "43df1524a49803f6dd66b975876262050a18766855df8bcb7344091f030508eb",
+  "protocol_amendment_sha256": "deae7317d539442da1a2825db50669c8e3a35af733e14405ffe12fbf29bc2e9e",
+  "protocol_freeze_identity_sha256": "5a088b4663b323353d96715e0b98e7812c8bb91f1668801a6205be0d2ade08a3",
+  "schema_version": "oracle-stage-summary-v1",
+  "selected_cpu_profile_sha256": "b18690ee30d3be42424063194622bf88555b4943ab15dae9143af56dc82a94fa",
+  "stage": "preflight",
+  "stage_summary_sha256": "968251087cd2b9401f1b04a60ac22845093863e7b9f4f2397e3ee87832ac4cf2",
+  "status": "complete"
+}

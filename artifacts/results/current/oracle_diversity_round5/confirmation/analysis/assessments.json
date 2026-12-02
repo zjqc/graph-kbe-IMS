@@ -1,0 +1,2279 @@
+{
+  "additional_truth_simulation_count": 0,
+  "assessments": [
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "baseline_success": 0.6884765625,
+      "buffer_monotonicity_required": false,
+      "cell_role": "machine_discriminating",
+      "due_shift_min": -16.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "machine",
+      "gate_slack_min": 0.21152343750000002,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "machine",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.6884765625
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": -0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.6787109375
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.6982421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.697265625
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": 0.0107421875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.69921875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0224609375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.7109375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.0244140625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.712890625
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.697265625
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.3115234375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": -0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.6796875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": 0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.697265625
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": -0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.6796875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": 0.0224609375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.7109375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.0087890625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.697265625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": 0.0244140625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.712890625
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.0224609375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.7109375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.0244140625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.712890625
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.7021484375
+        }
+      ],
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.287109375,
+      "pooled_family_scores": {
+        "buffer": 0.712890625,
+        "machine": 1.0,
+        "transport": 0.7021484375
+      },
+      "pooled_family_uplift": 0.3115234375,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+      "split_baseline_success": [
+        0.705078125,
+        0.671875
+      ],
+      "split_family_best_action_ids": [
+        "g_machine_plus_1",
+        "g_machine_plus_1"
+      ],
+      "split_family_margins": [
+        0.271484375,
+        0.296875
+      ],
+      "split_family_uplifts": [
+        0.294921875,
+        0.328125
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "baseline_success": 0.3505859375,
+      "buffer_monotonicity_required": false,
+      "cell_role": "machine_discriminating",
+      "due_shift_min": -24.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "machine",
+      "gate_slack_min": 0.2505859375,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "agv_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "machine",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3505859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3525390625
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3505859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": -0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.349609375
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": -0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.349609375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0166015625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.005859375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3564453125
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.0078125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3583984375
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.6494140625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3505859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": -0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.349609375
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3505859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": 0.0166015625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": -0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.349609375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": 0.005859375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3564453125
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.0166015625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.005859375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3564453125
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+          "success_hat": 0.3505859375
+        }
+      ],
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.6328125,
+      "pooled_family_scores": {
+        "buffer": 0.3671875,
+        "machine": 1.0,
+        "transport": 0.3583984375
+      },
+      "pooled_family_uplift": 0.6494140625,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "115e0795daf5084ed608732663221a70bd471e89c07f670edfb25d74e1052264",
+      "split_baseline_success": [
+        0.359375,
+        0.341796875
+      ],
+      "split_family_best_action_ids": [
+        "g_machine_plus_1",
+        "g_machine_plus_1"
+      ],
+      "split_family_margins": [
+        0.61328125,
+        0.646484375
+      ],
+      "split_family_uplifts": [
+        0.640625,
+        0.658203125
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "baseline_success": 0.2197265625,
+      "buffer_monotonicity_required": false,
+      "cell_role": "machine_discriminating",
+      "due_shift_min": 8.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "machine",
+      "gate_slack_min": 0.1197265625,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "machine",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2197265625
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.0029296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.22265625
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": -0.005859375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2138671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0048828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.224609375
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": 0.01171875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2314453125
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.220703125
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": -0.0029296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.216796875
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.205078125
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.7802734375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": 0.0166015625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.236328125
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": 0.0048828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.224609375
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.234375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2177734375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.0078125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2275390625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2177734375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2177734375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.2177734375
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.0048828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.224609375
+        }
+      ],
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.763671875,
+      "pooled_family_scores": {
+        "buffer": 0.236328125,
+        "machine": 1.0,
+        "transport": 0.224609375
+      },
+      "pooled_family_uplift": 0.7802734375,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+      "split_baseline_success": [
+        0.20703125,
+        0.232421875
+      ],
+      "split_family_best_action_ids": [
+        "g_machine_plus_1",
+        "g_machine_plus_1"
+      ],
+      "split_family_margins": [
+        0.7734375,
+        0.744140625
+      ],
+      "split_family_uplifts": [
+        0.79296875,
+        0.767578125
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "baseline_success": 0.53515625,
+      "buffer_monotonicity_required": false,
+      "cell_role": "machine_discriminating",
+      "due_shift_min": 16.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "machine",
+      "gate_slack_min": 0.36484375,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "d_output_buffer_plus_1",
+          "d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_2",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "machine",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.53515625
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.01953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5546875
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.53515625
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": -0.00390625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.53125
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": -0.005859375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.529296875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.01171875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.546875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.544921875
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.017578125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.552734375
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.46484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": 0.0029296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5380859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5361328125
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5205078125
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": 0.0029296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5380859375
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.0048828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5400390625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": 0.0107421875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5458984375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.0048828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5400390625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.0107421875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5458984375
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.02734375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+          "success_hat": 0.5625
+        }
+      ],
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.4375,
+      "pooled_family_scores": {
+        "buffer": 0.5546875,
+        "machine": 1.0,
+        "transport": 0.5625
+      },
+      "pooled_family_uplift": 0.46484375,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "7086919f63ceee29663bfa0bcb225b8c89449e12a501ab77812d56e652a26d02",
+      "split_baseline_success": [
+        0.53515625,
+        0.53515625
+      ],
+      "split_family_best_action_ids": [
+        "g_machine_plus_1",
+        "g_machine_plus_1"
+      ],
+      "split_family_margins": [
+        0.447265625,
+        0.423828125
+      ],
+      "split_family_uplifts": [
+        0.46484375,
+        0.46484375
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "baseline_success": 0.576171875,
+      "buffer_monotonicity_required": false,
+      "cell_role": "transport_discriminating",
+      "due_shift_min": -25.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "transport",
+      "gate_slack_min": 0.3164453125,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_4",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ]
+      ],
+      "oracle_mechanism_family": "transport",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.576171875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.576171875
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.57421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.576171875
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.5771484375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.576171875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.576171875
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.423828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.0673828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.6435546875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.57421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.57421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.5771484375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.57421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.5771484375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": -0.001953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.57421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.5771484375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.0009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.5771484375
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.423828125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 1.0
+        }
+      ],
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.3564453125,
+      "pooled_family_scores": {
+        "buffer": 0.5771484375,
+        "machine": 0.6435546875,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.423828125,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+      "split_baseline_success": [
+        0.578125,
+        0.57421875
+      ],
+      "split_family_best_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1"
+      ],
+      "split_family_margins": [
+        0.357421875,
+        0.35546875
+      ],
+      "split_family_uplifts": [
+        0.421875,
+        0.42578125
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "baseline_success": 0.2607421875,
+      "buffer_monotonicity_required": false,
+      "cell_role": "transport_discriminating",
+      "due_shift_min": -33.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "transport",
+      "gate_slack_min": 0.1607421875,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [],
+      "oracle_mechanism_family": "transport",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2607421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2607421875
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": 0.0068359375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.267578125
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2607421875
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2744140625
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2607421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2607421875
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.7392578125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.08203125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.3427734375
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": 0.0068359375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.267578125
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": 0.0068359375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.267578125
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2744140625
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": 0.0068359375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.267578125
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2744140625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": 0.0068359375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.267578125
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2744140625
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.013671875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 0.2744140625
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.7392578125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+          "success_hat": 1.0
+        }
+      ],
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.6572265625,
+      "pooled_family_scores": {
+        "buffer": 0.2744140625,
+        "machine": 0.3427734375,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.7392578125,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "df2dd716ec541b9274c320b044ab556dccd91ad26681a86b425f0612e8bc962d",
+      "split_baseline_success": [
+        0.26171875,
+        0.259765625
+      ],
+      "split_family_best_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1"
+      ],
+      "split_family_margins": [
+        0.66796875,
+        0.646484375
+      ],
+      "split_family_uplifts": [
+        0.73828125,
+        0.740234375
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "baseline_success": 0.44921875,
+      "buffer_monotonicity_required": false,
+      "cell_role": "transport_discriminating",
+      "due_shift_min": -6.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "transport",
+      "gate_slack_min": 0.34921875,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "d_output_buffer_plus_1",
+          "d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "transport",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.44921875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.44921875
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4638671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.44921875
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.458984375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.44921875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.44921875
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.55078125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.0478515625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4970703125
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4638671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4638671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.458984375
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4638671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.458984375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": 0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.4638671875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.458984375
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": 0.009765625,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.458984375
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.55078125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 1.0
+        }
+      ],
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.5029296875,
+      "pooled_family_scores": {
+        "buffer": 0.4638671875,
+        "machine": 0.4970703125,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.55078125,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+      "split_baseline_success": [
+        0.427734375,
+        0.470703125
+      ],
+      "split_family_best_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1"
+      ],
+      "split_family_margins": [
+        0.515625,
+        0.490234375
+      ],
+      "split_family_uplifts": [
+        0.572265625,
+        0.529296875
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    },
+    {
+      "additional_truth_simulation_count": 0,
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "baseline_success": 0.7470703125,
+      "buffer_monotonicity_required": false,
+      "cell_role": "transport_discriminating",
+      "due_shift_min": 2.0,
+      "eligible": true,
+      "expected_oracle_mechanism_family": "transport",
+      "gate_slack_min": 0.15292968750000002,
+      "missing_mechanism_families": [],
+      "nonmonotonic_action_pairs": [
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_1",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_2_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_2",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_3",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ],
+        [
+          "g_input_buffer_plus_4",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+        ],
+        [
+          "g_input_buffer_plus_4",
+          "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+        ]
+      ],
+      "oracle_mechanism_family": "transport",
+      "paired_truth_rows": [
+        {
+          "action_id": "no_action",
+          "cost": 0.0,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.7470703125
+        },
+        {
+          "action_id": "g_input_buffer_plus_1",
+          "cost": 0.08,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.7470703125
+        },
+        {
+          "action_id": "d_output_buffer_plus_1",
+          "cost": 0.11,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2",
+          "cost": 0.16,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.7470703125
+        },
+        {
+          "action_id": "d_output_buffer_plus_2",
+          "cost": 0.22,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3",
+          "cost": 0.24,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.7470703125
+        },
+        {
+          "action_id": "g_input_buffer_plus_4",
+          "cost": 0.32,
+          "delta_p_hat": 0.0,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.7470703125
+        },
+        {
+          "action_id": "agv_plus_1",
+          "cost": 0.9,
+          "delta_p_hat": 0.2529296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 1.0
+        },
+        {
+          "action_id": "g_machine_plus_1",
+          "cost": 1.0,
+          "delta_p_hat": 0.0126953125,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.759765625
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+          "cost": 0.19,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+          "cost": 0.27,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_2",
+          "cost": 0.3,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+          "cost": 0.35,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+          "cost": 0.38,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+          "cost": 0.43,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+          "cost": 0.46,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_2",
+          "cost": 0.54,
+          "delta_p_hat": -0.0146484375,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 0.732421875
+        },
+        {
+          "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+          "cost": 0.98,
+          "delta_p_hat": 0.2529296875,
+          "n_pairs": 1024,
+          "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+          "success_hat": 1.0
+        }
+      ],
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.240234375,
+      "pooled_family_scores": {
+        "buffer": 0.7470703125,
+        "machine": 0.759765625,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.2529296875,
+      "practical_equivalence_tolerance": 0.02,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "schema_version": "oracle-diversity-round5-candidate-assessment-v1",
+      "seed_vector_sha256": "ee3d3b69de6100171d01c276c139528e807985942244114fb4b5d750925d6e01",
+      "split_baseline_success": [
+        0.71484375,
+        0.779296875
+      ],
+      "split_family_best_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1"
+      ],
+      "split_family_margins": [
+        0.263671875,
+        0.216796875
+      ],
+      "split_family_uplifts": [
+        0.28515625,
+        0.220703125
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ],
+      "truth_source": "same_physical_trace_deadline_recensoring",
+      "unsupported_action_ids": []
+    }
+  ],
+  "confirmation_assessments_sha256": "0d0cbc190f7064517c5d62b281b0964e5f3d9b6b109d8b27809bc4e2c15f9a7b",
+  "proposal_fields_read": [],
+  "replication": {
+    "context_set_verdict": {
+      "buffer_monotonicity_required": false,
+      "context_count": 8,
+      "distinct_practical_reporting_action_count": 2,
+      "eligible": true,
+      "expected_family_counts": {
+        "machine": 4,
+        "transport": 4
+      },
+      "family_counts": {
+        "machine": 4,
+        "transport": 4
+      },
+      "minimum_deadline_separation_min": 8.0,
+      "physical_cell_count": 4,
+      "practical_reporting_action_counts": {
+        "agv_plus_1": 4,
+        "g_machine_plus_1": 4
+      },
+      "reasons": [],
+      "same_trace_practical_action_switch_count": 0,
+      "same_trace_practical_action_switch_quota_required": false,
+      "schema_version": "oracle-round5-context-set-verdict-v1",
+      "selected_context_ids": [
+        "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+        "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+        "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+        "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+        "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+        "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+        "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+        "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002"
+      ],
+      "selected_rows_sha256": "75bf973dc1b8c8d076c722020381e6a0ac3c0ba9e6cbc129260af5354636ff86"
+    },
+    "gate_lowered": false,
+    "raw_exact_id_drift_count": 0,
+    "replicated": true,
+    "replication_audits": [
+      {
+        "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "g_machine_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "g_machine_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "g_machine_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "g_machine_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "agv_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "agv_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "agv_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      },
+      {
+        "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+        "mechanism_family_identity_required": true,
+        "practical_set_intersection": [
+          "agv_plus_1",
+          "agv_plus_1_and_g_input_buffer_plus_1"
+        ],
+        "raw_exact_id_drift": false,
+        "raw_exact_identity_required": false,
+        "reasons": [],
+        "replicated": true,
+        "schema_version": "oracle-diversity-round5-context-replication-audit-v1"
+      }
+    ],
+    "schema_version": "oracle-round5-truth-replication-verdict-v1",
+    "seed_extension_used": false
+  },
+  "schema_version": "oracle-round5-confirmation-assessments-v1"
+}

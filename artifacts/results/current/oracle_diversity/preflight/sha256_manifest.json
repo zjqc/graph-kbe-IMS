@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "path": "command_manifest.json",
+      "sha256": "ff7ac31579e526f62044dc43622517214f38dc64dd3d3fa6e6d02a4ddb52e39a",
+      "size_bytes": 865
+    },
+    {
+      "path": "environment_manifest.json",
+      "sha256": "266740d2ccbb9c3abd2800d71e820990f71b687a2a759020d2fe02f61cf7414b",
+      "size_bytes": 473
+    },
+    {
+      "path": "seed_collision_audit.json",
+      "sha256": "d12d46069ed993d8d3015544b327e70df8c3cb84326a4c0648495bc9203553f4",
+      "size_bytes": 4038
+    },
+    {
+      "path": "selected_cpu_profile.json",
+      "sha256": "08b742922eb5dca03e64550d66f39077a7ef09f25328219d33b60b4688a97d1d",
+      "size_bytes": 2129
+    },
+    {
+      "path": "pilot_summary.json",
+      "sha256": "30f02210e830c8bb3c95e7f631bd2b1df9957e7b0d211ecacdb674c0bb432f9a",
+      "size_bytes": 2711
+    },
+    {
+      "path": "protocol_freeze.json",
+      "sha256": "4cdf7cbc58206852557025383dd9072c1d08ccf417696619427a6804566bdd92",
+      "size_bytes": 2020
+    },
+    {
+      "path": "protocol_amendment.json",
+      "sha256": "9e125a28bd8582a975cec8fc7a67311af9d2b0f42d793cfadbca85380f46772e",
+      "size_bytes": 886
+    }
+  ],
+  "manifest_identity_sha256": "43df1524a49803f6dd66b975876262050a18766855df8bcb7344091f030508eb",
+  "schema_version": "oracle-sha256-manifest-v1"
+}

@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+  "model_identity_sha256": "e2e52ad09dc809ce67bf5ab68c17e34330159a4d74a59ef352a2f09146455ee9",
+  "schema": "graph_kbe_development_model_preflight_v1",
+  "selected_candidate": "G2_KBE_1",
+  "status": "development_model_preflight_passed",
+  "training_data_provenance_sha256": "2c0da0bd98afaf3feee2e651d3b14615316d90f7fe4066028e5be7d6469cbf51",
+  "validation_outcomes_parsed": false,
+  "verified_file_count": 56
+}

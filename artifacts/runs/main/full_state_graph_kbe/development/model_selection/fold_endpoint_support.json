@@ -1,0 +1,63 @@
+{
+  "fold_count": 5,
+  "fold_reports": [
+    {
+      "fold_index": 0,
+      "train_failure_count": 254,
+      "train_has_both_outcomes": true,
+      "train_path_count": 1280,
+      "train_success_count": 1026,
+      "validation_failure_count": 66,
+      "validation_has_both_outcomes": true,
+      "validation_path_count": 320,
+      "validation_success_count": 254
+    },
+    {
+      "fold_index": 1,
+      "train_failure_count": 265,
+      "train_has_both_outcomes": true,
+      "train_path_count": 1280,
+      "train_success_count": 1015,
+      "validation_failure_count": 55,
+      "validation_has_both_outcomes": true,
+      "validation_path_count": 320,
+      "validation_success_count": 265
+    },
+    {
+      "fold_index": 2,
+      "train_failure_count": 244,
+      "train_has_both_outcomes": true,
+      "train_path_count": 1280,
+      "train_success_count": 1036,
+      "validation_failure_count": 76,
+      "validation_has_both_outcomes": true,
+      "validation_path_count": 320,
+      "validation_success_count": 244
+    },
+    {
+      "fold_index": 3,
+      "train_failure_count": 264,
+      "train_has_both_outcomes": true,
+      "train_path_count": 1280,
+      "train_success_count": 1016,
+      "validation_failure_count": 56,
+      "validation_has_both_outcomes": true,
+      "validation_path_count": 320,
+      "validation_success_count": 264
+    },
+    {
+      "fold_index": 4,
+      "train_failure_count": 253,
+      "train_has_both_outcomes": true,
+      "train_path_count": 1280,
+      "train_success_count": 1027,
+      "validation_failure_count": 67,
+      "validation_has_both_outcomes": true,
+      "validation_path_count": 320,
+      "validation_success_count": 253
+    }
+  ],
+  "identity_sha256": "60637282fbf6de3751a2a9ffa3310a7db1b36d5c267bb39227a050d283b96bcf",
+  "passed": true,
+  "schema": "graph_kbe_fold_endpoint_support_v1"
+}

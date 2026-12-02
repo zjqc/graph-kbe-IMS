@@ -1,0 +1,287 @@
+{
+  "schema_version": "budgeted-action-ranking-protocol-v1",
+  "status": "protocol_runtime_selected_before_52_action_outcomes",
+  "chronology": {
+    "large_catalog_proposal_outcomes_opened": false,
+    "large_catalog_truth_outcomes_opened": false,
+    "runtime_calibration_must_precede_development_truth": true,
+    "proposal_artifact_must_be_committed_before_partition_truth": true,
+    "development_iteration_may_use_development_truth": true,
+    "confirmation_truth_may_change_method": false,
+    "confirmation_fixed_look_count": 1,
+    "adaptive_confirmation_sample_size_allowed": false,
+    "failed_and_unresolved_results_retained": true
+  },
+  "sources": {
+    "catalog_spec_path": "configs/budgeted_engineering_action_catalog.json",
+    "catalog_spec_file_sha256": "64350208f932cdccac0bb76ccb6dd9b3e4a65199950134ec8dfaabac12917778",
+    "catalog_variant_id": "budgeted_integer_under_100",
+    "case_protocol_path": "configs/prospective_design.json",
+    "case_protocol_file_sha256": "7209878b5ff4274ff591d3283334ce863863ec8363f0791e34f07bc8499719c7",
+    "graph_protocol_path": "configs/full_state_graph_kbe_preregistration.json",
+    "graph_protocol_file_sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e"
+  },
+  "catalog": {
+    "expected_action_count": 52,
+    "maximum_action_count": 100,
+    "expected_catalog_sha256": "89fa2fc31a68cdc914a5bb92df8d71743e2e113bf0584661f5073e96c921c1a8",
+    "expected_grammar_sha256": "c4a4eda92563897d9bed7d25e113ba7df8b2f006d345511bc9c3ecabcd44d85e",
+    "budget_levels": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ],
+    "expected_budget_action_counts": [
+      14,
+      18,
+      44,
+      47,
+      52
+    ],
+    "maximum_changed_opportunities": 3,
+    "integer_buffer_increments": {
+      "buffer_in_G": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "buffer_out_D": [
+        1,
+        2
+      ]
+    }
+  },
+  "frozen_predictor": {
+    "primary_method_id": "G2_KBE_1",
+    "model_family": "ridge_anchored_full_state_graph_KBE",
+    "selected_candidate": "G2_KBE_1",
+    "model_identity_sha256": "0c33fefc9a469935ebe448cc668490795c123cb9c234fc518528c30d67e46fb5",
+    "development_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "training_data_provenance_sha256": "2c0da0bd98afaf3feee2e651d3b14615316d90f7fe4066028e5be7d6469cbf51",
+    "predictor_identities": {
+      "G2_KBE_1": "selected_ensemble:fe1740d74d27b06dad5ccbd4d895146b9cf5d697f6fac9eeda543b6f4fe5ff5a",
+      "projected_ridge": "projected_ridge.json:9514c444f2e383c89902bf19b1f811f6164ac17ef97ef33f009a1af76bd4aca2"
+    },
+    "fit_reexecution_allowed": false,
+    "validation_outcomes_may_be_reopened": false
+  },
+  "partitions": {
+    "seed_stride": 10000,
+    "pair_index_origin": 1,
+    "deadline_contexts_min": [
+      0.0,
+      -8.0
+    ],
+    "development": {
+      "role": "method_development_only",
+      "physical_cell_ids": [
+        "gproc_100__transport_100",
+        "gproc_110__transport_115"
+      ],
+      "proposal_paths_per_context": 64,
+      "truth_pairs_per_action_cell": 512,
+      "proposal_seed_root": 202630000000,
+      "truth_seed_root": 202631000000,
+      "formal_iteration_limit": 3
+    },
+    "confirmation": {
+      "role": "one_look_independent_action_set_confirmation",
+      "physical_cell_ids": [
+        "gproc_100__transport_115",
+        "gproc_110__transport_100"
+      ],
+      "proposal_paths_per_context": 64,
+      "truth_pairs_per_action_cell": 1024,
+      "proposal_seed_root": 202632000000,
+      "truth_seed_root": 202633000000,
+      "fixed_look_count": 1
+    }
+  },
+  "methods": {
+    "primary_method_id": "G2_KBE_1",
+    "deterministic_comparator_ids": [
+      "structural_bottleneck",
+      "G2_score_per_cost",
+      "projected_ridge"
+    ],
+    "random_comparator_id": "seeded_random",
+    "random_permutation_replicates": 1000,
+    "random_seed_root": 202634000000,
+    "score_orientation": "higher_is_better",
+    "tie_break": [
+      "lower_normalized_cost",
+      "action_id"
+    ],
+    "bundle_scoring": "exact_transformed_state_not_atomic_score_addition",
+    "training_fit_count": 0
+  },
+  "metrics": {
+    "truth_order": "paired_delta_p_desc_then_lower_cost_then_action_id",
+    "primary_metric_ids": [
+      "oracle_top5_recall_at_10",
+      "ndcg_at_10",
+      "selected_action_uplift_regret"
+    ],
+    "oracle_top_k": 5,
+    "proposal_top_k": 10,
+    "ndcg_gain": "paired_delta_p_minus_budget_minimum",
+    "secondary_metric_ids": [
+      "kendall_tau_b",
+      "spearman_rho"
+    ],
+    "macro_average_unit": "partition_context_by_budget",
+    "development_gate": {
+      "minimum_mean_oracle_top5_recall_at_10": 0.8,
+      "minimum_mean_ndcg_at_10": 0.85,
+      "maximum_mean_selected_action_uplift_regret": 0.05,
+      "must_exceed_seeded_random_95_percentile_for": [
+        "oracle_top5_recall_at_10",
+        "ndcg_at_10"
+      ]
+    },
+    "confirmation_gate": {
+      "minimum_mean_oracle_top5_recall_at_10": 0.8,
+      "minimum_mean_ndcg_at_10": 0.85,
+      "maximum_mean_selected_action_uplift_regret": 0.05,
+      "must_exceed_seeded_random_95_percentile_for": [
+        "oracle_top5_recall_at_10",
+        "ndcg_at_10"
+      ]
+    }
+  },
+  "runtime": {
+    "hardware": {
+      "logical_cpu_count": 56,
+      "physical_core_count": 28,
+      "ram_total_gib": 127.25,
+      "gpu_device": "cuda:0",
+      "gpu_name": "NVIDIA RTX PRO 2000 Blackwell",
+      "gpu_memory_mib": 16311
+    },
+    "native_threads_per_worker": 1,
+    "proposal": {
+      "state_bank_worker_slots": 42,
+      "gpu_owner_process_count": 1,
+      "cpu_truth_concurrency_allowed": false,
+      "historical_profile_role": "Graph_KBE_bank_generation_reference_only"
+    },
+    "truth_pilot": {
+      "status": "selected_before_52_action_outcomes",
+      "evidence_partition": "calibration_only",
+      "confirmation_outcomes_forbidden": true,
+      "fixed_seed_manifest_required": true,
+      "pilot_seed_root": 202629000000,
+      "pilot_pairs_per_action": 128,
+      "pilot_action_ids": [
+        "no_action",
+        "g_input_buffer_plus_3",
+        "d_output_buffer_plus_2",
+        "agv_plus_1",
+        "g_machine_plus_1_and_agv_plus_1",
+        "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_4"
+      ],
+      "warmup_repeats_per_candidate": 1,
+      "measured_repeats_per_candidate": 3,
+      "near_optimal_fraction": 0.97,
+      "maximum_ram_fraction": 0.8,
+      "result_identity_required": true,
+      "candidate_plans": [
+        {
+          "worker_slots": 28,
+          "outer_action_units": 2,
+          "inner_workers_per_unit": 14
+        },
+        {
+          "worker_slots": 42,
+          "outer_action_units": 3,
+          "inner_workers_per_unit": 14
+        },
+        {
+          "worker_slots": 48,
+          "outer_action_units": 3,
+          "inner_workers_per_unit": 16
+        },
+        {
+          "worker_slots": 52,
+          "outer_action_units": 4,
+          "inner_workers_per_unit": 13
+        }
+      ],
+      "selected_plan": {
+        "worker_slots": 48,
+        "outer_action_units": 3,
+        "inner_workers_per_unit": 16
+      },
+      "selection_evidence": {
+        "source_commit": "d83b0fb3c36bd57bca8652f4d6bbea62d932ccaa",
+        "measured_repeats_per_candidate": 3,
+        "best_median_throughput_worker_slots": 48,
+        "best_median_throughput_replications_per_second": 10.441620195853504,
+        "selection_threshold_replications_per_second": 10.128371589977899,
+        "selected_worker_slots": 48,
+        "workload_sha256": "a0c3b7fbda0d98d5f7522d8968027d84ab785f76273036ba8ccbda998e85fa1b",
+        "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+        "result_sha256": "b4172bc6e7961d15ee1a42dc10d3efeeadb089b4d45d724c457632466c536aa9",
+        "result_identity_verified": true,
+        "all_result_identities_equal": true,
+        "confirmation_outcomes_used": false,
+        "selected_profile_path": "artifacts/results/current/budgeted_action_ranking/runtime_selection/selected_cpu_profile.json",
+        "selected_profile_sha256": "000673c67c9ab1f83f974c1edac537078087a6c6b96907a7a333efbb500628ec",
+        "pilot_summary_path": "artifacts/results/current/budgeted_action_ranking/runtime_selection/pilot_summary.json",
+        "pilot_summary_sha256": "f660aec0828014fd91ef718d6a206bd6170b725a7cf05e434794fb7e34fc5515"
+      }
+    }
+  },
+  "runtime_capture": {
+    "timer": "time.perf_counter",
+    "required_stage_ids": [
+      "catalog_compile",
+      "state_bank",
+      "action_scoring",
+      "paired_truth",
+      "analysis"
+    ],
+    "required_row_fields": [
+      "stage_id",
+      "partition_id",
+      "context_id",
+      "budget_level",
+      "catalog_action_count",
+      "evaluated_action_count",
+      "proposal_path_count",
+      "truth_pair_count",
+      "action_state_count",
+      "worker_contract",
+      "wall_seconds",
+      "timer"
+    ],
+    "per_action_rows_required": false,
+    "training_time_policy": "separate_explicitly_amortized_row_if_reported"
+  },
+  "development_iteration_policy": {
+    "failed_iteration_must_be_immutable": true,
+    "one_method_axis_change_per_iteration": true,
+    "diagnostic_order": [
+      "exact_action_state_validity_and_support",
+      "dynamic_law_remainder",
+      "bundle_interaction_scoring",
+      "score_saturation_and_stability",
+      "comparator_leakage",
+      "paired_truth_variance",
+      "parallel_runtime_bottleneck"
+    ],
+    "confirmation_reuse_as_development_forbidden": true,
+    "new_study_required_after_confirmation_failure": true
+  },
+  "scope": {
+    "complete_only_within_declared_budgeted_synthetic_grammar": true,
+    "global_engineering_feasible_domain_complete": false,
+    "real_plant_feasibility_verified": false,
+    "simulator_replacement_claimed": false,
+    "confirmation_contexts_historically_untouched_claimed": false,
+    "allowed_claim": "larger_finite_catalog_top_k_screening_quality_and_runtime_with_independent_52_action_truth"
+  }
+}

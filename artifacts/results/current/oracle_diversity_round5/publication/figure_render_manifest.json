@@ -1,0 +1,60 @@
+{
+  "figure_render_manifest_sha256": "b37e503f1dee7a46bb2d2b4021eafefff3c4282d09b132cca7bb9be50c833a44",
+  "new_seed_count": 0,
+  "new_simulation_count": 0,
+  "new_training_fit_count": 0,
+  "rendered_outputs": [
+    {
+      "figure_id": "context_oracle_diversity",
+      "format": "png",
+      "generated_at_utc": "2026-08-13T05:21:09.205981+00:00",
+      "height_inches": 5.8,
+      "output_sha256": "e6c9999c1b5544e6f46de23535595d195a5003365565c4768dfe456b80705eee",
+      "renderer_source_sha256": "1eca9892f587744d9b5d7a93e31adceba66baa546e3d093e6f812d3e9697b580",
+      "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914",
+      "style_sha256": "464cd1871c357626c3fabbbbef2b8c8de1f82b56fc3aa51e37af6e6e4d4f35b6",
+      "width_inches": 10.6
+    },
+    {
+      "figure_id": "context_oracle_diversity",
+      "format": "pdf",
+      "generated_at_utc": "2026-08-13T05:21:09.205981+00:00",
+      "height_inches": 5.8,
+      "output_sha256": "32e208889aab6808b02d81ffb0d2e83bf0d3227bb5888f66f12c0b7407764959",
+      "renderer_source_sha256": "1eca9892f587744d9b5d7a93e31adceba66baa546e3d093e6f812d3e9697b580",
+      "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914",
+      "style_sha256": "464cd1871c357626c3fabbbbef2b8c8de1f82b56fc3aa51e37af6e6e4d4f35b6",
+      "width_inches": 10.6
+    },
+    {
+      "figure_id": "method_comparison",
+      "format": "png",
+      "generated_at_utc": "2026-08-13T05:21:09.205981+00:00",
+      "height_inches": 5.4,
+      "output_sha256": "ba78c9fef09f2604417e2a0aef971865d326e832a7fe2eeef498f9c9ee91e58d",
+      "renderer_source_sha256": "1eca9892f587744d9b5d7a93e31adceba66baa546e3d093e6f812d3e9697b580",
+      "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914",
+      "style_sha256": "464cd1871c357626c3fabbbbef2b8c8de1f82b56fc3aa51e37af6e6e4d4f35b6",
+      "width_inches": 12.0
+    },
+    {
+      "figure_id": "method_comparison",
+      "format": "pdf",
+      "generated_at_utc": "2026-08-13T05:21:09.205981+00:00",
+      "height_inches": 5.4,
+      "output_sha256": "77cb4b5c042cc61d3ac4dc1702c983f5f47d19ffada7cc071caa535b24172d2f",
+      "renderer_source_sha256": "1eca9892f587744d9b5d7a93e31adceba66baa546e3d093e6f812d3e9697b580",
+      "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914",
+      "style_sha256": "464cd1871c357626c3fabbbbef2b8c8de1f82b56fc3aa51e37af6e6e4d4f35b6",
+      "width_inches": 12.0
+    }
+  ],
+  "renderer_source_sha256": "1eca9892f587744d9b5d7a93e31adceba66baa546e3d093e6f812d3e9697b580",
+  "schema_version": "oracle-round5-figure-render-manifest-v1",
+  "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914",
+  "style": {
+    "font_family": "DejaVu Sans",
+    "palette": "colorblind"
+  },
+  "style_sha256": "464cd1871c357626c3fabbbbef2b8c8de1f82b56fc3aa51e37af6e6e4d4f35b6"
+}

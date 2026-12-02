@@ -1,0 +1,14 @@
+{
+  "action_id": "g_machine_plus_1",
+  "base_seed": 202920020000,
+  "config_sha256": "98924839d51062f113ee481443efaa5b88a9e6375e19ced11c468ad9d8dda906",
+  "elapsed_seconds": 197.1170258000202,
+  "matrix_identity_sha256": "631edea84382967f9c68a2eb0a44c3e47cf3e43763e557ce5fdcatalog_auditc5874ac83",
+  "metrics_sha256": "b69df12ce0a00a869b99af5d2a575cec9edde6e010b69fa15ffdd11442349a9e",
+  "n_pairs": 256,
+  "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+  "raw_npz_sha256": "7d7e883142c939a2da52009f9f06f36060b88504777e5c1a774c25e23a0333be",
+  "schema_version": "budgeted-action-result-v1",
+  "seed_vector_sha256": "877c8c1a337af03c2c9c251705c3c5cfc92bc7eaa3979030714b3c43b2368fff",
+  "timer": "time.perf_counter"
+}

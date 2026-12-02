@@ -1,0 +1,926 @@
+{
+  "schema_version": "full-state-graph-kbe-preregistration-v2",
+  "status": "gate5_one_look_blocked_closed",
+  "design_identity": {
+    "path": "docs/design/2026-07-11-full-state-graph-kbe-committor-design.md",
+    "content_commit": "535b00b33f35b7bb45bf10533f8f21624caef357",
+    "content_canonical_lf_sha256": "e6be62cc362b1a978aec41113bd163ccbfb3b22a4c61c97ccba2d9131401166a",
+    "written_spec_approval_commit": "b31f0edbecafed6572137cc5b108bff111870ff7",
+    "written_spec_approval_canonical_lf_sha256": "86a517fd7ff54fbe3a58cf43248db5012d8c1fba4a3e65edc2051d20bfdcb5db"
+  },
+  "implementation_plan": {
+    "path": "docs/design/2026-07-11-full-state-graph-kbe-implementation-plan.md",
+    "planning_anchor_commit": "b31f0edbecafed6572137cc5b108bff111870ff7",
+    "execution_mode": "inline",
+    "first_batch_tasks": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "pre_g3_no_look_amendment": {
+    "schema": "graph_kbe_pre_g3_no_look_amendment_v1",
+    "status": "code_and_spec_frozen_before_development_selection",
+    "reason": "analysis_pipeline_adversarial_audit_before_candidate_training",
+    "development_selection_started": false,
+    "aggregate_development_outcomes_inspected": false,
+    "confirmation_input_used": false,
+    "theory_reset_canonical_lf_sha256": "e84220d7338841a693b5b7d3fa332d35027472ce9eeff5f1794b0cdfce18572b",
+    "design_canonical_lf_sha256": "997e867d963e2b1336036bc41db6d0dceef3f7b96079a154cb6a837889a1d68a",
+    "implementation_plan_canonical_lf_sha256": "77ac33d5bec60aa9a72db3f8975616f91925d5c45eb2934cd1804120579aaa5b",
+    "audit_canonical_lf_sha256": "6ddb627df14062f0a73e140c56833825b3e8d33d6b3672db5a17d12b0dda7772"
+  },
+  "g3r2_runtime_amendment": {
+    "schema": "graph_kbe_g3r2_runtime_amendment_v2",
+    "status": "paper_eligible_G3r2_frozen_before_execution",
+    "legacy_g3v1_paper_authority": false,
+    "legacy_g3v1_treatment": "diagnostic_post_hoc_only",
+    "aggregate_development_outcomes_used_for_amendment": false,
+    "confirmation_input_used": false,
+    "g3r2_started_at_amendment_freeze": false,
+    "same_frozen_development_raw_bank_required": true,
+    "runtime_evidence_freeze_commit": "9cedcef81f940662bb89cb6088c595c3b9ce8624",
+    "e1_gate_checkpoint_commit": "bf575fd05d27c98539677c33aeedc704b51a1e59",
+    "runtime_amendment_plan": "docs/design/2026-07-12-g3r2-runtime-evidence-plan.md",
+    "runtime_amendment_plan_canonical_lf_sha256": "c4eb0c5d4f9e3e2075932f62a6e1ee863afbf31857a022631a1bd3f54f19e844"
+  },
+  "g3_development_evidence": {
+    "schema": "graph_kbe_g3_development_evidence_v1",
+    "status": "G3_passed_development_evidence_locked",
+    "decision": "pass",
+    "stage": "G3r2R1",
+    "completed_on": "2026-07-23",
+    "scientific_source_commit": "23020939eb79a2b947e5c8000b939fce46274fb7",
+    "finalizer_execution_commit": "fc0da3fb3206fcadc32fdfc4de689aa20d3569d4",
+    "run_identity_sha256": "d74a1d90138029320db8609029dcbceee67f3d769670e0150588bf2f15d3285c",
+    "environment_attestation_sha256": "3ab43b719d5d9be2d791d22009f06e515786eb7e2b651d516f4a035755bd8629",
+    "recovery_invocation_index": 2,
+    "repair_from_invocation_index": 1,
+    "fit_reexecution_count": 0,
+    "verified_receipt_count": 6,
+    "final_output_manifest_path": "development/model_selection/sha256_manifest.json",
+    "final_output_manifest_sha256": "60a9545d33e6fb17e35c19e08911b8adf56998de7a573bf3ec9a0156e632458e",
+    "final_output_manifest_file_count": 56,
+    "run_terminal_sha256": "96450969c9da4c3c1770dec4def86c26f25bacffd93390f1714b8122208c8f1d",
+    "invocation_terminal_sha256": "2fb5f800f3e95ab5c2e6bb3118132ee54d2d614d3c11fd4afc96e24420aa6360",
+    "finalizer_terminal_sha256": "45bef8c38d5c2da2f19e77077e89c72fec1cc296b1c4d2762919a898d8068343",
+    "outer_terminal_sha256": "8c9f61a473a9d163edb2450082b8bd01cd660b2da30084bd6a9a0cc78375187d",
+    "receipt_sha256_by_fit": {
+      "final/selected/seed=2026109001": "f19866d346f5b7763a86054082f40ed122db4b03961a3f3635e9229b8f255eb7",
+      "final/selected/seed=2026109002": "22030aaff33741251edfa00afb646ae3176bcda570ebc3ae266ad909707a9be9",
+      "final/selected/seed=2026109003": "05f6dd43e47d95fdc892aeee35cd23e3276bcba8685b2ce4a65986eb9d0262d2",
+      "final/endpoint/seed=2026109001": "1d69a086ffc49f162b9badba2765b2d1c4a692cd4afe081aac6ab72587093dab",
+      "final/endpoint/seed=2026109002": "96b90b04e428696211df59d00e3b5f1b1ab747b934977537c4db0095ce5471fa",
+      "final/endpoint/seed=2026109003": "180198972f21382593ab1069c391a1bb914ca9f2edc2af1948185400ee3adae1"
+    },
+    "selected_candidate": "G2_KBE_1",
+    "selection_reason": "strictly_lower_brier",
+    "g1_mean_path_balanced_brier": 0.13243422829311047,
+    "selected_mean_path_balanced_brier": 0.13156146498881222,
+    "selected_minus_g1_brier": -0.0008727633042982519,
+    "endpoint_mean_path_balanced_brier": 0.13071787673504043,
+    "selected_minus_endpoint_brier": 0.0008435882537717876,
+    "noninferiority_margin": 0.001,
+    "selected_final_epoch_count": 44,
+    "endpoint_final_epoch_count": 35,
+    "development_gate_passed": true,
+    "validation_bank_allowed": true,
+    "confirmation_outcomes_used": false,
+    "audit_path": "docs/research/full_state_graph_kbe_pilot_audit.md",
+    "audit_canonical_lf_sha256": "8317acc1b46b298d2ffa78fe4d1ba2fc119a4321c41829f43043de8d8cfc59e8",
+    "next_action": "freeze_G4_validation_design_before_generation"
+  },
+  "g4_validation_design_evidence": {
+    "schema": "graph_kbe_g4_validation_design_evidence_v1",
+    "status": "G4_validation_design_feasible_and_frozen",
+    "decision": "pass",
+    "completed_on": "2026-07-23",
+    "source_g3_evidence_commit": "83d7142cfdb4138db8a0321b6ab24101b72f230b",
+    "analysis_source_path": "src/full_state_graph_runner.py",
+    "analysis_source_canonical_lf_sha256": "6810d9c8ecd74d0527731cd9fe889b04adf5fcfff5c84c24543ecf611f37f61c",
+    "analysis_functions": [
+      "estimate_graph_kbe_development_variance",
+      "plan_graph_kbe_validation_size"
+    ],
+    "source_oof_path": "development/model_selection/cross_fitted_predictions.npz",
+    "source_oof_sha256": "96b0027fed7fa9d7b9817d6bdbb0d511eaf61d282116e3abf985b0eda3a088c5",
+    "source_final_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "source_path_count": 1600,
+    "selected_candidate": "G2_KBE_1",
+    "model_seeds": [
+      2026109001,
+      2026109002,
+      2026109003
+    ],
+    "bootstrap_replications": 10000,
+    "bootstrap_seed": 2026109031,
+    "candidate_family": [
+      "G1_KBE_01",
+      "G2_KBE_1"
+    ],
+    "candidate_reports": {
+      "G1_KBE_01": {
+        "gate5a_observed_sd": 0.07533796217711718,
+        "gate5b_observed_sd": 0.027058732719442372
+      },
+      "G2_KBE_1": {
+        "gate5a_observed_sd": 0.07618381984946503,
+        "gate5b_observed_sd": 0.03113577995959773
+      }
+    },
+    "gate5a_planning_sd": 0.08087601638348763,
+    "gate5b_planning_sd": 0.032614213521705994,
+    "variance_input_sha256": "4a6a0ad6af406c7a236440c983b8514282cc1576a608de924cd38d0d88287e4f",
+    "variance_identity_sha256": "0374ec87888675d0c33a1f63b91466d5336a18bfcb0ffb1d5417890102d8ebf9",
+    "gate5a_bootstrap_max_sha256": "e3910319871cda797e7b4bd593477fc48f974f84e5215c387e000f95c565eaec",
+    "gate5b_bootstrap_max_sha256": "da13e78cea2bd47eeccfbf1e81991ee9999e785571cd732c09485b4499368f3c",
+    "one_sided_alpha": 0.05,
+    "power": 0.8,
+    "sample_size_inflation": 1.2,
+    "minimum_paths": 5000,
+    "maximum_paths": 20000,
+    "round_up_to_paths": 100,
+    "gate5a_null_margin": 0.0025,
+    "gate5a_design_alternative": 0.005,
+    "gate5b_null_margin": 0.0,
+    "gate5b_design_alternative": 0.001,
+    "gate5a_raw_required_n": 6471,
+    "gate5a_required_n": 7800,
+    "gate5b_raw_required_n": 6577,
+    "gate5b_required_n": 7900,
+    "validation_path_count": 7900,
+    "validation_seed_range": [
+      2026110001,
+      2026117900
+    ],
+    "validation_seed_values_sha256": "0b0576f357e3f395956df6cf4e9d6daa326023edd2d62d6efca07e7875381ebf",
+    "validation_size_plan_identity_sha256": "875cd04640994c35cbf028c87fadc7f76759099e0fd5c5a9070d0aff1920935d",
+    "validation_generation_started": false,
+    "validation_outcomes_used": false,
+    "confirmation_outcomes_used": false,
+    "generation_authorization": "requires_clean_commit_containing_this_freeze",
+    "audit_path": "docs/research/full_state_graph_kbe_pilot_audit.md",
+    "audit_canonical_lf_sha256": "a85f555b4dcedff322475e7ca649230983b4e1c549a3c2c01bf2eed2a7695057",
+    "next_action": "generate_G5_one_look_only_from_clean_freeze_commit"
+  },
+  "validation_freeze": {
+    "schema": "graph_kbe_validation_freeze_v1",
+    "status": "development_model_frozen",
+    "freeze_commit": "CURRENT_CLEAN_COMMIT_CONTAINING_THIS_CONTRACT",
+    "freeze_parent_commit": "f7048be219bcf413fbbf2cad48e8707b55e85589",
+    "freeze_commit_subject": "feat_add_graph_kbe_gate5_one_look_runner",
+    "generation_contract_commit": "f7048be219bcf413fbbf2cad48e8707b55e85589",
+    "g3_evidence_commit": "83d7142cfdb4138db8a0321b6ab24101b72f230b",
+    "g4_design_commit": "ca36438fcdfd2cd869c44d31275b2335d31c551d",
+    "analysis_source_path": "src/full_state_graph_runner.py",
+    "analysis_source_canonical_lf_sha256": "6810d9c8ecd74d0527731cd9fe889b04adf5fcfff5c84c24543ecf611f37f61c",
+    "validation_runner_source_path": "src/full_state_graph_runner.py",
+    "validation_runner_canonical_lf_sha256": "f5b1c7f68d01730e1a6dcac978a5cd2083b786e090af585228e4dcf9173001c0",
+    "source_oof_path": "development/model_selection/cross_fitted_predictions.npz",
+    "source_oof_sha256": "96b0027fed7fa9d7b9817d6bdbb0d511eaf61d282116e3abf985b0eda3a088c5",
+    "source_final_manifest_sha256": "e57f19276334a3603d32eeb4cb4cc446093881a442829ed157be96faabf95a38",
+    "selected_candidate": "G2_KBE_1",
+    "model_seeds": [
+      2026109001,
+      2026109002,
+      2026109003
+    ],
+    "variance_identity_sha256": "0374ec87888675d0c33a1f63b91466d5336a18bfcb0ffb1d5417890102d8ebf9",
+    "validation_size_plan_identity_sha256": "875cd04640994c35cbf028c87fadc7f76759099e0fd5c5a9070d0aff1920935d",
+    "path_count": 7900,
+    "base_seed": 2026110001,
+    "last_seed": 2026117900,
+    "seed_range": [
+      2026110001,
+      2026117900
+    ],
+    "validation_seed_values_sha256": "0b0576f357e3f395956df6cf4e9d6daa326023edd2d62d6efca07e7875381ebf",
+    "output_directory": "artifacts/runs/main/full_state_graph_kbe/validation/bank_n7900_seed2026110001",
+    "development_model_directory": "artifacts/runs/main/full_state_graph_kbe/development/model_selection",
+    "evaluation_output_directory": "artifacts/runs/main/full_state_graph_kbe/validation/one_look",
+    "training_climatology": 0.8,
+    "validation_bank_generated": false,
+    "validation_look_count": 0,
+    "validation_outcomes_used": false,
+    "confirmation_outcomes_used": false,
+    "audit_path": "docs/research/full_state_graph_kbe_pilot_audit.md",
+    "audit_canonical_lf_sha256": "851cb8007d301cf15206d04ed310a7f3c2dde74f0c8a25308599948f9e88d7d7"
+  },
+  "gate5_one_look_validation_evidence": {
+    "schema": "graph_kbe_gate5_one_look_validation_evidence_v1",
+    "status": "G5A_failed_G5B_not_tested",
+    "decision": "blocked",
+    "completed_on": "2026-07-25",
+    "source_commit": "ca0ed149f026c79f432de89999824ce686965941",
+    "output_directory": "artifacts/runs/main/full_state_graph_kbe/validation/one_look",
+    "validation_bank_directory": "artifacts/runs/main/full_state_graph_kbe/validation/bank_n7900_seed2026110001",
+    "validation_look_count": 1,
+    "fit_reexecution_count": 0,
+    "independent_verifier_status": "independent_no_fit_verification_passed",
+    "result_manifest_sha256": "6d0d5582514e6a2e1763acd67e0fd1fbedd834d2b282fb700a233a9b9dfbdea8",
+    "evaluation_sha256": "99a93a2943b89108e99878282413a8e7b926ea064a309d384dabe6f1dec7ce02",
+    "gate_status": "G5A_failed_G5B_not_tested",
+    "failed_predicates": [
+      "projected_minus_graph_kbe_ci_lower_strict"
+    ],
+    "passed_predicates": [
+      "graph_kbe_brier_skill_minimum",
+      "graph_kbe_calibration_gap_maximum",
+      "graph_kbe_ece_maximum",
+      "integrity_error_count_zero",
+      "validation_look_count_exact"
+    ],
+    "gate5a_passed": false,
+    "gate5b_tested": false,
+    "gate5b_passed": false,
+    "open_allowed": false,
+    "confirmation_outcomes_used": false,
+    "second_look_allowed": false,
+    "audit_path": "docs/research/full_state_graph_kbe_pilot_audit.md",
+    "audit_canonical_lf_sha256": "eae025ae31098e41c99d24ab818c0ce68bde5562f6f1df756cc95a4da14732e5",
+    "next_action": "preserve_G5_blocked_verdict_keep_OA10_closed"
+  },
+  "gate5_post_result_diagnostic": {
+    "schema": "graph_kbe_gate5_target_alignment_diagnostic_v1",
+    "status": "target_misalignment_not_precision_failure",
+    "source_commit": "ca0ed149f026c79f432de89999824ce686965941",
+    "selected_candidate": "G2_KBE_1",
+    "development": {
+      "estimate": -0.0011237423686601747,
+      "path_standard_deviation": 0.07618381984946504,
+      "cluster_standard_error": 0.001904595496236626,
+      "ci_lower": -0.004258339223683418,
+      "confidence_level": 0.95,
+      "n_independent_path_clusters": 1600,
+      "comparator_path_balanced_brier": 0.1274935247343102,
+      "candidate_path_balanced_brier": 0.1286172671029704,
+      "positive_path_fraction": 0.533125,
+      "cluster_contribution": "mean_paired_brier_difference_within_path"
+    },
+    "validation": {
+      "estimate": -0.004093642987747223,
+      "path_standard_deviation": 0.07846183262164536,
+      "cluster_standard_error": 0.00088276458567096,
+      "ci_lower": -0.005545831829432699,
+      "confidence_level": 0.95,
+      "n_independent_path_clusters": 7900,
+      "comparator_path_balanced_brier": 0.1270489120396746,
+      "candidate_path_balanced_brier": 0.13114255502742184,
+      "positive_path_fraction": 0.5436708860759494,
+      "cluster_contribution": "mean_paired_brier_difference_within_path"
+    },
+    "development_alignment_gate": {
+      "status": "blocked_development_target_misalignment",
+      "point_estimate_positive": false,
+      "point_estimate_supports_design_alternative": false,
+      "ci_lower_positive": false,
+      "applies_to_new_preregistration_only": true
+    },
+    "validation_precision": {
+      "status": "precision_met_or_exceeded_plan",
+      "planning_path_standard_deviation": 0.08087601638348763,
+      "realized_path_standard_deviation": 0.07846183262164536,
+      "realized_to_planning_sd_ratio": 0.970149571284582
+    },
+    "design_alternative": 0.005,
+    "null_margin": 0.0025,
+    "development_oof_sha256": "96b0027fed7fa9d7b9817d6bdbb0d511eaf61d282116e3abf985b0eda3a088c5",
+    "result_manifest_sha256": "6d0d5582514e6a2e1763acd67e0fd1fbedd834d2b282fb700a233a9b9dfbdea8",
+    "evaluation_sha256": "99a93a2943b89108e99878282413a8e7b926ea064a309d384dabe6f1dec7ce02",
+    "independent_verifier_status": "independent_no_fit_verification_passed",
+    "validation_look_count": 1,
+    "fit_reexecution_count": 0,
+    "validation_endpoint_contrast_evaluated": false,
+    "second_look_allowed": false,
+    "open_allowed": false,
+    "new_preregistration_required": true,
+    "new_validation_seed_namespace_required": true,
+    "diagnostic_identity_sha256": "e081b2eb8b1ec62f8dd96fa5cf4474309d34a6d9d2da0a878d1dcfa39325ebb2"
+  },
+  "gate5_successor_design": {
+    "schema": "graph_kbe_gate5_successor_design_v1",
+    "status": "development_only_planning",
+    "source_diagnostic_identity_sha256": "43690fb312fff8836a1eb5f836affc4d4628c0c623726c2197678d85594f0559",
+    "plan_path": "docs/design/2026-07-25-gate5-target-alignment-remediation-plan.md",
+    "primary_development_contrast": "projected_ridge_oof_brier_minus_candidate_oof_brier",
+    "development_alignment_required_before_validation_generation": true,
+    "current_validation_partition_reuse_allowed": false,
+    "current_validation_seed_namespace_reuse_allowed": false,
+    "new_preregistration_required": true,
+    "new_validation_seed_namespace_required": true,
+    "successor_candidate_selected": false,
+    "successor_validation_generation_allowed": false,
+    "open_allowed": false
+  },
+  "information_structure": "conditioned_calendar",
+  "supported_policy": {
+    "dispatch_rule": "fcfs",
+    "transport_dispatch_rule": "oldest_ready_first",
+    "hidden_random_tie_breaker": false
+  },
+  "state_contract": {
+    "state_schema": "compact_markov_v3_graph_kbe",
+    "tape_schema": "doob_transition_tape_v4_full_state_kbe",
+    "slice_time_dtype": "float64",
+    "ready_time_dtype": "float64",
+    "full_successor_state_required": true,
+    "all_enabled_events_required": true,
+    "partial_row_action": "reject_entire_row"
+  },
+  "model": {
+    "hidden_dim": 96,
+    "message_blocks": 3,
+    "mlp_layers": 2,
+    "activation": "silu",
+    "dropout": 0.05,
+    "model_seeds": [
+      2026109001,
+      2026109002,
+      2026109003
+    ],
+    "fold_count": 5,
+    "fold_seed": 2026109011,
+    "calibrator": "none"
+  },
+  "candidates": [
+    {
+      "id": "G0_ENDPOINT",
+      "lambda_kbe": 0.0,
+      "lambda_interface": 0.0
+    },
+    {
+      "id": "G1_KBE_01",
+      "lambda_kbe": 0.1,
+      "lambda_interface": 1.0
+    },
+    {
+      "id": "G2_KBE_1",
+      "lambda_kbe": 1.0,
+      "lambda_interface": 1.0
+    }
+  ],
+  "training": {
+    "optimizer": "adamw",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "maximum_epochs": 80,
+    "batch_paths": 8,
+    "gradient_clip_norm": 1.0,
+    "patience": 10,
+    "minimum_epochs": 20,
+    "validation_frequency_epochs": 1,
+    "shuffle_rule": "deterministic_seed_plus_epoch_whole_paths",
+    "checkpoint_metric": "held_out_path_balanced_brier",
+    "mixed_precision": false,
+    "pilot_may_change_scientific_hyperparameters": false
+  },
+  "training_selection": {
+    "whole_path_folds": true,
+    "primary_metric": "path_balanced_brier",
+    "brier_tie_tolerance": 0.0001,
+    "noninferiority_margin": 0.001,
+    "brier_tie_breaker": "lower_raw_kbe_residual_then_G1_KBE_01",
+    "final_epoch_rule": "ceiling_median_one_based_best_epoch_across_selected_folds_and_seeds",
+    "endpoint_final_epoch_rule": "ceiling_median_one_based_best_epoch_across_G0_folds_and_seeds",
+    "final_ensemble": "arithmetic_mean_of_three_full_development_refits",
+    "projected_comparator": {
+      "kind": "ridge",
+      "penalty": 0.001,
+      "standardization": "development_training_only",
+      "historical_checkpoint_allowed": false
+    }
+  },
+  "materialization": {
+    "dataset_schema": "full_state_graph_kbe_rows_v1",
+    "dataset_identity_schema": "full_state_graph_kbe_merkle_v2",
+    "artifact_schema": "full_state_graph_dataset_artifact_v3",
+    "expected_dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "output_directory": "development/materialized_v3",
+    "graph_shard_size": 2048,
+    "graph_storage": "typed_npz_shards",
+    "compression": "npz_compressed",
+    "pickle_allowed": false,
+    "verify_every_file_before_load": true,
+    "round_trip_validation_required": true
+  },
+  "development_selection": {
+    "output_directory": "development/model_selection",
+    "entry_point": "artifact_owned_g3r2_transaction",
+    "legacy_v2_entry_authority": false,
+    "one_attempt_per_run_identity": true
+  },
+  "exact_oracle_training_audit": {
+    "seed": 2026109021,
+    "device": "cuda:0",
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 100,
+    "gradient_clip_norm": 1.0,
+    "lambda_kbe": 1.0,
+    "lambda_interface": 1.0,
+    "endpoint_comparator": {
+      "candidate_id": "G0_ENDPOINT",
+      "lambda_kbe": 0.0,
+      "lambda_interface": 0.0,
+      "same_initialization_seed_and_training_budget": true
+    },
+    "target_metric": "exact_committor_value_mse",
+    "minimum_relative_exact_mse_improvement": 0.01,
+    "final_total_loss_must_be_strictly_below_initial": true,
+    "final_raw_kbe_mse_must_be_strictly_below_endpoint_comparator": true,
+    "failure_action": "block_before_development_model_selection"
+  },
+  "row_sampling": {
+    "rows_per_path": 12,
+    "target_terminal_fractions": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "consecutive_rows_per_fraction": 4,
+    "retain_every_enabled_event_on_selected_row": true,
+    "thin_enabled_events": false
+  },
+  "seed_namespaces": {
+    "pilot": {
+      "first": 2026091001,
+      "last": 2026091064,
+      "count": 64,
+      "partition": "development_pilot"
+    },
+    "development": {
+      "first": 2026100001,
+      "last": 2026101600,
+      "count": 1600,
+      "partition": "development"
+    },
+    "model_seeds": [
+      2026109001,
+      2026109002,
+      2026109003
+    ],
+    "fold_seed": 2026109011,
+    "exact_oracle_audit_seed": 2026109021,
+    "variance_bootstrap_seed": 2026109031,
+    "validation_reserved": {
+      "first": 2026110001,
+      "last": 2026130000,
+      "count": 20000,
+      "partition": "independent_validation_reserved_prefix"
+    },
+    "sealed_strict_validation": {
+      "first": 2026080001,
+      "last": 2026090000,
+      "count": 10000,
+      "partition": "sealed_forbidden_input"
+    },
+    "collision_policy": "block_before_any_bank_generation"
+  },
+  "evidence_partitions": {
+    "pilot": {
+      "role": "development_runtime_and_storage_only",
+      "eligible_for_primary_inference": false
+    },
+    "development": {
+      "role": "model_selection_variance_and_sample_size_planning",
+      "eligible_for_primary_inference": false
+    },
+    "validation": {
+      "role": "one_look_independent_primary_gate",
+      "eligible_for_model_selection": false,
+      "eligible_for_primary_inference": true
+    },
+    "sealed_strict_validation": {
+      "role": "historical_failure_motivation_only",
+      "eligible_for_model_or_sample_size_selection": false
+    }
+  },
+  "development_raw_freeze": {
+    "schema": "graph_kbe_development_raw_freeze_v2",
+    "status": "raw_locked_before_g3_training_amendment",
+    "evidence_partition": "development",
+    "confirmation_outcomes_used_for_tuning": false,
+    "model_training_started": false,
+    "generator_source_commit": "e18338807abb751170547f179b38a0685229e75d",
+    "path_count": 1600,
+    "retained_row_count": 19200,
+    "enabled_event_count": 133214,
+    "interface_count": 72000,
+    "seed_range": [
+      2026100001,
+      2026101600
+    ],
+    "worker_slots": 42,
+    "raw_total_size_bytes": 3352456348,
+    "workload_sha256": "ebccd450332ad0df995c306a69c76387aae5c4e919236fc0c06ccd1f4351f28c",
+    "seed_values_sha256": "ca3206fd4a73855a644764c2a43a4e6683ccd252564f269b841a0af8ca3c25cd",
+    "scientific_result_sha256": "66f32b3661eb6cebea89dce9aa9ce4111f5380a81dbe20e21a675573d82a32c5",
+    "graph_context_sha256": "d96e766940d9d146bb7907d50387dd3cccd5825b4b079881a72fc923ef72dd45",
+    "calendar_sequence_sha256": "18d01858df7d47ef7d79a94f398ac0b4f3eb35b83ee92697d63b6a74be6717a3",
+    "raw_run_metadata_sha256": "52989e5073d9c4164b3348c6462ce94d5b80a44dfa0ebc1fcb1a60c3b88ce249",
+    "raw_path_tape_manifest_sha256": "c3a53c5ab324f55554160acac0219f48798a52ffb88fe87ed42c3410c361da01",
+    "raw_top_manifest_sha256": "efc52587c966b0466aea27fc3d28f83209e894a75f3d4ed311bbd844e9a3a61f",
+    "terminal_t": 257.0,
+    "supersedes_raw_freeze_v1_sha256": "171dca2609e49f889432943ea07c57318d03f86f5ae82d7092a25a69aa426119"
+  },
+  "bank_generation": {
+    "case_id": "mini_terminal_g",
+    "replicate": 0,
+    "tau_min": 0.0,
+    "doob_successor_mode": "exact_event_csr",
+    "record_doob_successors": true,
+    "record_doob_transition_tape": true,
+    "record_doob_compact_action_state": true,
+    "record_doob_short_trajectory_state": true,
+    "block_length": 4,
+    "target_terminal_fractions": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "doob_successors_on_short_trajectory_state": true,
+    "doob_max_successor_slices_per_path": 12,
+    "rows_per_path": 12,
+    "full_successors_on_every_row": true,
+    "partial_row_action": "reject_entire_row",
+    "information_structure": "conditioned_calendar",
+    "external_release_state_contract": {
+      "location_kind": 0,
+      "pending_release_flag": 0,
+      "released_waiting_admission_flag": 1,
+      "admission_rule": "finite_input_capacity_fcfs",
+      "inbound_agv_reservations_precede_external_admission": true,
+      "input_buffer_capacity_may_be_exceeded": false
+    },
+    "pilot": {
+      "path_count": 64,
+      "base_seed": 2026091001,
+      "seed_range": [
+        2026091001,
+        2026091064
+      ],
+      "evidence_partition": "development_pilot",
+      "allowed_worker_slots": [
+        28,
+        42,
+        48,
+        52
+      ],
+      "warmup_repeats": [
+        0
+      ],
+      "measured_repeats": [
+        1,
+        2,
+        3
+      ],
+      "output_pattern": "pilot/workers_{worker_slots}_repeat_{repeat}"
+    },
+    "development": {
+      "path_count": 1600,
+      "base_seed": 2026100001,
+      "seed_range": [
+        2026100001,
+        2026101600
+      ],
+      "evidence_partition": "development",
+      "output_directory": "development/bank_n1600_seed2026100001"
+    },
+    "validation": {
+      "base_seed": 2026110001,
+      "reserved_seed_range": [
+        2026110001,
+        2026130000
+      ],
+      "maximum_path_count": 20000,
+      "evidence_partition": "independent_validation",
+      "output_pattern": "validation/bank_n{path_count}_seed{base_seed}",
+      "path_count_status": "frozen_7900_by_G4_before_G5"
+    }
+  },
+  "runtime": {
+    "python_executable": "<DRIVE>\\Users\\user\\.conda\\envs\\ADGenv\\python.exe",
+    "cpu_worker_slot_candidates": [
+      28,
+      42,
+      48,
+      52
+    ],
+    "native_threads_per_worker": 1,
+    "near_optimal_throughput_fraction": 0.97,
+    "cpu_bank_import_must_be_torch_free": true,
+    "gpu_device": "cuda:0",
+    "cpu_generation_and_gpu_training_may_overlap": false
+  },
+  "formal_runtime_evidence": {
+    "schema": "graph_kbe_formal_runtime_contract_v2",
+    "measurement_schema": "graph_kbe_runtime_evidence_v2",
+    "fit_schedule_schema": "graph_kbe_fit_schedule_v1",
+    "expected_fit_schedule_sha256": "2fb0aaf99f20c51bfb9d14ca5c3c49350ea49255c99b9ea56b48f1cc4ec1ed03",
+    "expected_total_fit_count": 59,
+    "expected_neural_fit_count": 53,
+    "expected_ridge_fit_count": 6,
+    "memory_sample_interval_seconds": 0.05,
+    "runtime_identity": {
+      "schema": "graph_kbe_runtime_identity_v1",
+      "host": {
+        "hostname": "<HOST>",
+        "platform": "Windows-10-10.0.26200-SP0",
+        "system": "Windows",
+        "release": "10",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 143 Stepping 8, GenuineIntel",
+        "logical_cpu_count": 56,
+        "physical_cpu_count": 28,
+        "ram_total_bytes": 136633843712
+      },
+      "python": {
+        "executable": "<DRIVE>\\Users\\user\\.conda\\envs\\ADGenv\\python.exe",
+        "version": "3.10.20",
+        "implementation": "CPython",
+        "architecture_bits": 64
+      },
+      "packages": {
+        "numpy": "2.2.5",
+        "torch": "2.10.0+cu128"
+      },
+      "cuda": {
+        "requested_device": "cuda:0",
+        "available": true,
+        "logical_index": 0,
+        "physical_index": 0,
+        "device_name": "NVIDIA RTX PRO 2000 Blackwell",
+        "nvidia_smi_device_name": "NVIDIA RTX PRO 2000 Blackwell",
+        "device_uuid": "<GPU-UUID>",
+        "torch_device_uuid": "<DEVICE-UUID>",
+        "compute_capability": [
+          12,
+          0
+        ],
+        "total_memory_bytes": 17102864384,
+        "torch_cuda_build_version": "12.8",
+        "cudnn_version": 91002,
+        "driver_version": "582.08"
+      },
+      "threads": {
+        "torch_num_threads": 8,
+        "torch_num_interop_threads": 1,
+        "environment": {
+          "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+          "CUDA_VISIBLE_DEVICES": null,
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "PYTORCH_CUDA_ALLOC_CONF": null,
+          "PYTHONHASHSEED": "0",
+          "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE": null,
+          "NVIDIA_TF32_OVERRIDE": null,
+          "CUDA_LAUNCH_BLOCKING": null
+        }
+      },
+      "determinism": {
+        "deterministic_algorithms_enabled": true,
+        "deterministic_debug_mode": 2,
+        "cudnn_deterministic": true,
+        "cudnn_benchmark": false,
+        "cudnn_allow_tf32": false,
+        "cuda_matmul_allow_tf32": false,
+        "float32_matmul_precision": "highest"
+      }
+    },
+    "runtime_identity_sha256": "f38a70c61e150fca23930d7f1270ad427b927c1f1dfb4b6d1f61cc5c111192e2",
+    "required_environment": {
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "CUDA_VISIBLE_DEVICES": null,
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTORCH_CUDA_ALLOC_CONF": null,
+      "PYTHONHASHSEED": "0",
+      "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE": null,
+      "NVIDIA_TF32_OVERRIDE": null,
+      "CUDA_LAUNCH_BLOCKING": null
+    },
+    "torch_configuration": {
+      "torch_num_threads": 8,
+      "torch_num_interop_threads": 1,
+      "deterministic_algorithms_enabled": true,
+      "deterministic_debug_mode": 2,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "float32_matmul_precision": "highest"
+    },
+    "one_attempt_per_run_identity": true,
+    "confirmation_outcomes_used": false
+  },
+  "runtime_pilot": {
+    "status": "G2_passed",
+    "decision": "pass",
+    "source_commit": "7d3c394dda27a422fa18e49d5bf49396dc09ef23",
+    "pilot_path_count": 64,
+    "warmup_repeats_per_candidate": 1,
+    "measured_repeats_per_candidate": 3,
+    "completed_run_count": 16,
+    "selected_worker_slots": 42,
+    "best_median_throughput_worker_slots": 42,
+    "best_median_throughput_paths_per_second": 6.914210453808222,
+    "selection_threshold_paths_per_second": 6.706784140193975,
+    "near_optimal_throughput_fraction": 0.97,
+    "candidate_summaries": {
+      "28": {
+        "median_paths_per_second": 6.210895860085728,
+        "minimum_paths_per_second": 5.78991042253722,
+        "maximum_paths_per_second": 6.224167758769368,
+        "peak_process_tree_ram_gib": 1.2739372253417969,
+        "eligible": true
+      },
+      "42": {
+        "median_paths_per_second": 6.914210453808222,
+        "minimum_paths_per_second": 6.875964508410648,
+        "maximum_paths_per_second": 6.932141698180552,
+        "peak_process_tree_ram_gib": 1.8154640197753906,
+        "eligible": true
+      },
+      "48": {
+        "median_paths_per_second": 6.557656219900967,
+        "minimum_paths_per_second": 6.536891329262262,
+        "maximum_paths_per_second": 6.5972564504884526,
+        "peak_process_tree_ram_gib": 2.0692100524902344,
+        "eligible": true
+      },
+      "52": {
+        "median_paths_per_second": 6.327607613091648,
+        "minimum_paths_per_second": 6.264343143464472,
+        "maximum_paths_per_second": 6.353422424925283,
+        "peak_process_tree_ram_gib": 2.2299728393554688,
+        "eligible": true
+      }
+    },
+    "raw_bytes_per_64_paths": 134199810,
+    "raw_bytes_per_path": 2096872.03125,
+    "projected_development_raw_bytes": 3354995250,
+    "projected_maximum_validation_raw_bytes": 41937440625,
+    "projected_development_fraction_of_e_drive": 0.00041929254896651914,
+    "projected_validation_fraction_of_e_drive": 0.005241156862081489,
+    "projected_combined_post_run_e_drive_used_fraction": 0.020280432953532643,
+    "estimated_development_seconds_at_selected_median": 231.40747749712318,
+    "estimated_maximum_validation_seconds_at_selected_median": 2892.59346871404,
+    "maximum_observed_peak_ram_fraction": 0.017524319297106242,
+    "selected_candidate_peak_ram_fraction": 0.01426688728825388,
+    "workload_sha256": "bf8ceeaef82a0efd02a56d13848892f381f0a8bc00207960f38903c460814640",
+    "seed_manifest_sha256": "01975912b91a9f99a7608f27cb77270faca44122561364fc33e6ce25f9644e21",
+    "scientific_result_sha256": "9d1762711709ac88f75d18d16dcc9bfaddbabb4d43fd172a6793df5d25cf8595",
+    "context_sha256": "73e8cf6f69f355e55cece3c607acebf65286138706f02dc4cd91573e6b97aea4",
+    "calendar_sequence_sha256": "dba5d2d738890c2003abf598f70cfce7d7c340a8ed4221af97566442665a5bbc",
+    "selected_profile_path": "artifacts/runs/main/full_state_graph_kbe/pilot/selected_worker_profile.json",
+    "selected_profile_sha256": "f0c0a68a958978b0042751ed5594469a2aa0df497e1761481813b5fe0598e258",
+    "pilot_manifest_path": "artifacts/runs/main/full_state_graph_kbe/pilot/pilot_manifest.json",
+    "pilot_manifest_sha256": "0c3fb2f398df92e3fe9f1daf0e862573a351df98b88e79b141f0498bee88d3e1",
+    "all_runs_complete": true,
+    "all_result_identities_equal": true,
+    "all_raw_shards_rehashed": true,
+    "worker_failure_count": 0,
+    "serial_fallback_count": 0,
+    "partial_successor_row_count": 0,
+    "state_integrity_error_count": 0
+  },
+  "storage": {
+    "logical_run_root": "artifacts/runs/main/full_state_graph_kbe",
+    "physical_run_root": "<DRIVE>\\<DATA>\\runs\\main\\full_state_graph_kbe",
+    "fallback_drive": "D:",
+    "maximum_projected_disk_fraction": 0.7,
+    "maximum_peak_ram_fraction": 0.7,
+    "tracked_historical_evidence_deletion_allowed": false,
+    "projected_next_run_bytes": 41937440625
+  },
+  "gates": {
+    "G0": {
+      "required_checks": [
+        "supported_policy_match",
+        "complete_context_hash",
+        "graph_round_trip",
+        "graph_permutation_invariance",
+        "conditioned_calendar_only"
+      ],
+      "failure_action": "block_version"
+    },
+    "G1": {
+      "exact_micro_oracle_required": true,
+      "required_equalities": [
+        "generator",
+        "deterministic_interfaces",
+        "terminal_boundary",
+        "graph_round_trip",
+        "production_replay"
+      ],
+      "failure_action": "block_before_model_training"
+    },
+    "G2": {
+      "zero_partial_successor_rows": true,
+      "zero_state_integrity_errors": true,
+      "maximum_projected_disk_fraction": 0.7,
+      "maximum_peak_ram_fraction": 0.7,
+      "failure_action": "block_before_formal_development_bank"
+    },
+    "G3": {
+      "both_endpoint_outcomes_in_every_required_fold": true,
+      "positive_brier_skill_required": true,
+      "all_fixed_seed_runs_finite": true,
+      "exact_oracle_improvement_from_initialization": true,
+      "kbe_noninferiority_brier_margin": 0.001,
+      "failure_action": "block_before_validation_freeze"
+    },
+    "G4": {
+      "clean_commit_freeze_required": true,
+      "freeze_source_schema_models_seeds_sample_size_and_analysis": true,
+      "failure_action": "block_validation_generation"
+    },
+    "G5A": {
+      "minimum_brier_skill": 0.05,
+      "maximum_ece": 0.05,
+      "maximum_absolute_calibration_gap": 0.05,
+      "projected_minus_graph_kbe_ci_lower_strictly_above": 0.0025,
+      "one_look_only": true
+    },
+    "G5B": {
+      "tested_only_if": "G5A_passes",
+      "endpoint_minus_graph_kbe_ci_lower_strictly_above": 0.0,
+      "fixed_sequence_familywise_alpha_preserved": true
+    }
+  },
+  "validation_design": {
+    "one_sided_alpha": 0.05,
+    "power": 0.8,
+    "sample_size_inflation": 1.2,
+    "minimum_paths": 5000,
+    "maximum_paths": 20000,
+    "round_up_to_paths": 100,
+    "gate5a_null_margin": 0.0025,
+    "gate5a_design_alternative": 0.005,
+    "gate5b_null_margin": 0.0,
+    "gate5b_design_alternative": 0.001,
+    "sample_size_inputs": "upper95_bootstrap_max_candidate_cross_fitted_path_level_sd_only",
+    "infeasible_action": "block_validation_do_not_cap",
+    "outcome_look_count": 1
+  },
+  "development_variance_estimation": {
+    "unit": "whole_path",
+    "bootstrap_replications": 10000,
+    "bootstrap_seed": 2026109031,
+    "candidate_family": [
+      "G1_KBE_01",
+      "G2_KBE_1"
+    ],
+    "gate5a_paired_loss": "projected_ridge_oof_brier_minus_candidate_oof_brier",
+    "gate5b_paired_loss": "G0_ENDPOINT_oof_brier_minus_candidate_oof_brier",
+    "candidate_selection_robustification": "maximum_sd_across_both_KBE_candidates_within_each_bootstrap",
+    "planning_sd": "one_sided_95th_percentile_of_bootstrap_max_sd",
+    "development_scores_are_primary_evidence": false
+  },
+  "forbidden_inputs": {
+    "artifact_directory": "artifacts/runs/main/strict_state/banks/validation_n10000_seed2026080001",
+    "seed_range": [
+      2026080001,
+      2026090000
+    ],
+    "path_count": 10000,
+    "state_row_count": 120000,
+    "categories": [
+      "raw_path_rows",
+      "outcomes",
+      "strict_and_projected_checkpoints",
+      "strict_and_projected_predictions",
+      "effect_estimates",
+      "standard_errors",
+      "confidence_intervals",
+      "ece",
+      "calibration_gap",
+      "log_loss"
+    ],
+    "allowed_use": "qualitative_failure_motivation_only",
+    "allowed_for_model_or_sample_size_selection": false
+  },
+  "validation_protocol": {
+    "validation_seeds_use_reserved_prefix_only": true,
+    "raw_hash_preflight_before_outcome_parse": true,
+    "create_immutable_look_ledger_before_outcome_parse": true,
+    "fit_or_recalibrate_on_validation": false,
+    "rerun_after_started_ledger": false,
+    "open_only_if": "G5A_and_G5B_pass"
+  },
+  "stop_rules": {
+    "failed_gate_is_terminal_for_version": true,
+    "weaken_gate_to_continue": false,
+    "negative_or_blocked_result_must_be_committed": true,
+    "formal_simulation_allowed_before_G1": false,
+    "confirmation_started": false,
+    "open_allowed_after_gate5": false,
+    "terminal_gate5_status": "G5A_failed_G5B_not_tested"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "all_result_identities_equal": true,
+  "candidate_run_count": 12,
+  "confirmation_outcomes_used": false,
+  "measured_run_count": 9,
+  "pilot_summary_sha256": "d68b7a8a0ca710c3774bb7eb7a1f06c80c6f33d8277983d19ce9aa23da4f38ca",
+  "process_exclusivity_audit": {
+    "competing_process_count": 0,
+    "current_pid": 15420,
+    "exclusive": true,
+    "scanned_process_count": 287,
+    "schema_version": "full_state_graph_process_audit_v1"
+  },
+  "schema_version": "oracle-runtime-pilot-summary-v1",
+  "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+  "selected_cpu_profile_sha256": "b18690ee30d3be42424063194622bf88555b4943ab15dae9143af56dc82a94fa",
+  "source_identity": {
+    "source_commit": "bd1c8263b5941f36ea5562cf1391abdd55a3fee2",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "selected_before_context_truth",
+  "warmup_run_count": 3,
+  "workload": {
+    "actions": [
+      {
+        "action_id": "no_action",
+        "apply": {},
+        "cost": 0.0
+      },
+      {
+        "action_id": "g_input_buffer_plus_3",
+        "apply": {
+          "buffer_in_capacity": {
+            "G": 3
+          }
+        },
+        "cost": 0.24
+      },
+      {
+        "action_id": "d_output_buffer_plus_2",
+        "apply": {
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        },
+        "cost": 0.22
+      },
+      {
+        "action_id": "agv_plus_1",
+        "apply": {
+          "agv_count": 1
+        },
+        "cost": 0.9
+      },
+      {
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "apply": {
+          "agv_count": 1,
+          "machines_per_stage": {
+            "G": 1
+          }
+        },
+        "cost": 1.9
+      },
+      {
+        "action_id": "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_4",
+        "apply": {
+          "agv_count": 1,
+          "buffer_in_capacity": {
+            "G": 4
+          },
+          "machines_per_stage": {
+            "G": 1
+          }
+        },
+        "cost": 2.22
+      }
+    ],
+    "base_seed": 202629000001,
+    "config_sha256": "0e758332ffe628bd8b9fc6395f29b6cd0f20b77d15bd1a37f0793547823facb6",
+    "confirmation_outcomes_used": false,
+    "evidence_partition": "calibration_only",
+    "n_pairs_per_action": 128,
+    "physical_cell_id": "gproc_080__transport_075__gbuf_1__dbuf_2",
+    "schema_version": "oracle-runtime-pilot-workload-v1"
+  },
+  "workload_sha256": "7630625c97ff64ad4f8619085f2e9bd87688a5e8f14c524ffe67c0b52490727e"
+}

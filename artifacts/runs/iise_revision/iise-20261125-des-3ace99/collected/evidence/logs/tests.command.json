@@ -1,0 +1,17 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "pytest",
+                      "-q",
+                      "-p",
+                      "no:cacheprovider",
+                      "tests/test_iise_revision_designs.py",
+                      "tests/test_small_case_configs.py",
+                      "tests/test_v15_full_state_graph_contract.py",
+                      "tests/test_v15_full_state_successor_replay.py"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-des-3ace99\\workspace",
+    "start_utc":  "2026-11-25T11:58:47.3372993Z",
+    "job_file_sha256":  "fb8437a606455d348c5bc55ceb9d263357c90b16dd50b2defdc75994d5d70c57"
+}

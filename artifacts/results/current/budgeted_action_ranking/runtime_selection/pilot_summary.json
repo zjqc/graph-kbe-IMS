@@ -1,0 +1,140 @@
+{
+  "all_result_identities_equal": true,
+  "candidate_run_count": 16,
+  "confirmation_outcomes_used": false,
+  "measured_run_count": 12,
+  "process_exclusivity_audit": {
+    "competing_process_count": 0,
+    "current_pid": 45084,
+    "exclusive": true,
+    "scanned_process_count": 309,
+    "schema_version": "full_state_graph_process_audit_v1"
+  },
+  "schema_version": "budgeted-truth-pilot-summary-v1",
+  "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+  "selected_profile_path": "<DRIVE>\\<DATA>\\budgeted_action_ranking\\protocol_truth_pilot_d83b0fb\\selected_cpu_profile.json",
+  "selected_profile_sha256": "000673c67c9ab1f83f974c1edac537078087a6c6b96907a7a333efbb500628ec",
+  "selection": {
+    "best_median_throughput_replications_per_second": 10.441620195853504,
+    "best_median_throughput_worker_slots": 48,
+    "candidate_summaries": {
+      "28": {
+        "eligible": true,
+        "maximum_throughput": 6.173487882175708,
+        "median_throughput": 6.152483137268516,
+        "minimum_throughput": 6.125118938663975,
+        "peak_ram_gib": 2.230365753173828,
+        "worker_slots": 28
+      },
+      "42": {
+        "eligible": true,
+        "maximum_throughput": 7.806180633782898,
+        "median_throughput": 7.700609665284964,
+        "minimum_throughput": 7.620048014936136,
+        "peak_ram_gib": 3.3094863891601562,
+        "worker_slots": 42
+      },
+      "48": {
+        "eligible": true,
+        "maximum_throughput": 10.62878208530734,
+        "median_throughput": 10.441620195853504,
+        "minimum_throughput": 10.356853086809028,
+        "peak_ram_gib": 3.7590560913085938,
+        "worker_slots": 48
+      },
+      "52": {
+        "eligible": true,
+        "maximum_throughput": 7.801503747771173,
+        "median_throughput": 7.751844059739264,
+        "minimum_throughput": 7.716419989927799,
+        "peak_ram_gib": 4.074382781982422,
+        "worker_slots": 52
+      }
+    },
+    "near_optimal_fraction": 0.97,
+    "result_identity_verified": true,
+    "result_sha256": "b4172bc6e7961d15ee1a42dc10d3efeeadb089b4d45d724c457632466c536aa9",
+    "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+    "selected_plan": {
+      "inner_workers_per_unit": 16,
+      "outer_action_units": 3,
+      "worker_slots": 48
+    },
+    "selected_worker_slots": 48,
+    "selection_threshold_replications_per_second": 10.128371589977899,
+    "workload_sha256": "a0c3b7fbda0d98d5f7522d8968027d84ab785f76273036ba8ccbda998e85fa1b"
+  },
+  "source_identity": {
+    "source_commit": "d83b0fb3c36bd57bca8652f4d6bbea62d932ccaa",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "status": "selected_before_52_action_outcomes",
+  "warmup_run_count": 4,
+  "workload": {
+    "actions": [
+      {
+        "action_id": "no_action",
+        "apply": {},
+        "cost": 0.0
+      },
+      {
+        "action_id": "g_input_buffer_plus_3",
+        "apply": {
+          "buffer_in_capacity": {
+            "G": 3
+          }
+        },
+        "cost": 0.24
+      },
+      {
+        "action_id": "d_output_buffer_plus_2",
+        "apply": {
+          "buffer_out_capacity": {
+            "D": 2
+          }
+        },
+        "cost": 0.22
+      },
+      {
+        "action_id": "agv_plus_1",
+        "apply": {
+          "agv_count": 1
+        },
+        "cost": 0.9
+      },
+      {
+        "action_id": "g_machine_plus_1_and_agv_plus_1",
+        "apply": {
+          "agv_count": 1,
+          "machines_per_stage": {
+            "G": 1
+          }
+        },
+        "cost": 1.9
+      },
+      {
+        "action_id": "g_machine_plus_1_and_agv_plus_1_and_g_input_buffer_plus_4",
+        "apply": {
+          "agv_count": 1,
+          "buffer_in_capacity": {
+            "G": 4
+          },
+          "machines_per_stage": {
+            "G": 1
+          }
+        },
+        "cost": 2.22
+      }
+    ],
+    "base_seed": 202629000001,
+    "config_sha256": "514d19781670c12f947d3fbf5329ecd070309cb74808ab03304ecca433a0abe3",
+    "confirmation_outcomes_used": false,
+    "evidence_partition": "calibration_only",
+    "n_pairs_per_action": 128,
+    "physical_cell_id": "gproc_100__transport_100",
+    "schema_version": "budgeted-truth-pilot-workload-v1"
+  },
+  "workload_sha256": "a0c3b7fbda0d98d5f7522d8968027d84ab785f76273036ba8ccbda998e85fa1b"
+}

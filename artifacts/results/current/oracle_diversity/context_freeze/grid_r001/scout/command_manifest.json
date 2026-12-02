@@ -1,0 +1,13 @@
+{
+  "command": {
+    "grid_version": 1,
+    "protocol_freeze_identity_sha256": "5a088b4663b323353d96715e0b98e7812c8bb91f1668801a6205be0d2ade08a3",
+    "protocol_sha256": "23bc27f68baf0815be223e48e036dfd7c95c6f618f55350e72acc7a328b110a6",
+    "raw_root": "<DRIVE>\\<REPO>\\artifacts\\runs\\oracle_diversity\\round1\\context_development\\grid_r001\\scout\\raw_action_matrix",
+    "selected_cpu_profile_sha256": "b18690ee30d3be42424063194622bf88555b4943ab15dae9143af56dc82a94fa",
+    "source_commit": "7e83404ff2f19959a329257beeca0f0d80de3a86",
+    "stage": "scout"
+  },
+  "command_manifest_sha256": "d6953cb3ae20959609198a7a4ff0216702ad3fff272b038bf4e7a83875d3c5b4",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

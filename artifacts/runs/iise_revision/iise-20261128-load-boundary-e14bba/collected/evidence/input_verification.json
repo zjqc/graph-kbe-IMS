@@ -1,0 +1,9 @@
+{
+    "verified_utc":  "2026-11-28T13:02:56.6130875Z",
+    "hostname":  "DESKTOP-UFHC5RJ",
+    "input_manifest_sha256":  "024adfb26dc4928091b243366638214bf107803f93456e139f8cac41eaafcf60",
+    "archive_sha256":  "c2fd02cb2fdd93a7d8380f8cded5a8578d538871ab0f9ab0666f49c5b6ff198e",
+    "job_sha256":  "d064ec619746cf132d7ac16f97122340bf4897d26ee4eef0edd27d93c13960f2",
+    "verified_files":  288,
+    "snapshot_commit":  "e526e9ba62c75b5c293dd455e90eb35a515a15cf"
+}

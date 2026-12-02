@@ -1,0 +1,2470 @@
+{
+  "allowed_dirty_roots": [
+    "artifacts/runs/oracle_diversity/",
+    "artifacts/results/current/oracle_diversity/",
+    "artifacts/runs/oracle_diversity_round2/",
+    "artifacts/results/current/oracle_diversity_round2/",
+    "artifacts/runs/oracle_diversity_round3/",
+    "artifacts/results/current/oracle_diversity_round3/",
+    "artifacts/runs/oracle_diversity_round4/",
+    "artifacts/results/current/oracle_diversity_round4/",
+    "artifacts/runs/oracle_diversity_round5/",
+    "artifacts/results/current/oracle_diversity_round5/"
+  ],
+  "byte_identical_to_head": true,
+  "critical_file_sha256_by_path": {
+    "artifacts/results/current/oracle_diversity_round4/development/build_round4_development_package.py": "29bdb1bae71d5ac79e3ec9f1b5a620f369edeb467f9a36432fc5b4367981f599",
+    "artifacts/results/current/oracle_diversity_round4/development/development_context_freeze.json": "76663d91e3e3f3362ee24cd74956d6105805590fd71f838bd6413c054b1a413f",
+    "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_assessments.json.gz": "f2f57fb14ead1ad0c93ba481d97d401571af9232a557e646e0d998c026316b21",
+    "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_design.json": "1a80c311865d759a6f46af6fcc2ed9a895455b93b5d21902351110e7849a4dfa",
+    "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_matrix_summary.json": "533008b511c77498babac4cfdf1596c4dcaee384bc0c1c1f14835a25973ca75a",
+    "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_summary.json": "458910226c028362b6d9f780ed6e2975f53e7f157a2e0577fc61a4532a3dc0f8",
+    "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_pilot_r001.py": "fbcd60cc49f37239d85d643ef05db87e395161bb04e2568c5317afc24356b1cd",
+    "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_pilot_r001.py": "92e28632b1b0e5b3d1313a5cba1cd6b2dc63f5317dd21239c340511353b67137",
+    "artifacts/results/current/oracle_diversity_round4/development/round4_rounded_candidate_probe.py": "8918c9f631b7910a7fd724b291b7c9eae36c7195535eabcec57783a5aba53c7d",
+    "artifacts/results/current/oracle_diversity_round4/development/rounded_candidate_probe.json": "46a61be92dc569db81f2d2db74a81e0d5161bfe608a3193b55d6b75b45499b1a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vector_manifest.json": "bcd400e0857f1b84a23ecd69eca14f8c546986cdb2381066455bb39014a77083",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.json": "0ae6148ec66b8e2d1f4f7c18cf2f54b6d64afbe8e0a233512e4f13a453e045e1",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.npz": "5541b7dab271e3dc108abd71e56e81f0b0992cf6754db4786b64708f4fcbd0f4",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.json": "17add49a142aee62338fabe3de5f7286b30864b4553153c9a523b7be95305897",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.npz": "0e05f79ac3445764a10fe68dce6931cfb25452b6af3cc5ba1bab834fca62b157",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.json": "240f976502b38bc34ec4ee7de6b230a309378b48940eb936c50dd52600a50f00",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.npz": "8b11ce883376a8f188fb1c88bcdee006cbabeb0b11459f654dc31582731ae47f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.json": "6971f75f0c12ed1e80c772c575d8a2b7dbad5481d4959bd76ae7d7fc501f6f59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.npz": "77798010633d7420919eedffa929068a03beb2f39fc8d653310fa9fc48c164bb",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.json": "5a0707523b73863a4993e439642d65bc600d56ff06e00fe93365da4463ae0fa7",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.npz": "17ff73dbc21ec825144243c0b912a1246d8b34b99e6357c67c23e1082c0a9723",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "611c99606fd20258339b69bbd00e6327c5bca7f550cf17bf5dedff9e628de406",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "15dbc8fe55ffbab287eb42699c9ec4d5f1937724af0edc16b15c3e38ab719ac6",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "99232399304148765e2fb590b078392427a5a51d3b03ba18bf4749ade8345d9e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "2de27223b7ca41d9124899fb6d8fbbe7c67a4d0e31566ff309c0efb599e14f91",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.json": "2b86f9ca27a3ff67edbd89e184842682815fd6e60c160ce0993390b281ab8cae",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.npz": "f1a6f2e63f2cddb544ec57ce7d0208266c1a6e7b3c666cdad46ae264829c328d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "2151c95b234797c02f8143799eee1604a56401606b22f5c48abcece6788d7766",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "d3b1f8ded2ae3e273ff28fcf4681a6b5733bc0612fdc274fe119bce512872bca",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "bd349c036b45663424313c2b3c6a405743a87e0c8a7ab96a121f8a6b1a538b0e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "1b1e3d46eb84828b776138c1037b9c8749ea4402d14caf8ebbe8515c37fa32f1",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.json": "9018b228ac3abc9cb47bb554cfb952879b74b5b24285d6e363ee539660e0e543",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.npz": "1f24dbf3adaf90d700f775d3da5cc3ec6f98315b74b5316539e995a041712e56",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "cac2f33a5f3b712552341d580589e55ad689ff8f0dadc8da9ca9c74eec2fb910",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "7dd69ee6236887616fb2f9312d1a6ee7148d007db00e02e88a4349fa23ee20a2",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "52ba6c8abb5dbdc79a5f13fbce59f9195e1fddf47283785cd9fd66170c37a900",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "30031d63cb822a97bf42a89c489939f873cd2a49d667c63ad5517ec61b9e2f98",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.json": "9a1c5ac4f4a922e9e4e08ed37d32af90d33ff91c50e4967f6ad95029d6eeed59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.npz": "8b38fecf3b2337d22d06682272489cbbd0924147e2e3087d8e2fb28172ed6cf3",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "2d3771943372f6e1a89e1ad271efd6ed55b14b35516211d4bfc4ea69ad1b877f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "f4a0f3d1558df7842651bbcb43f89099acb8c7222137d090f0b29ee9e8b7bbf9",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "5870a872e05a54827b969139d06cc63c364d50a0dbdea5cce89943479ef85a16",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "ce24692eb15b691cca9a9e4cf67581cbe2c9a7a901a3c72e02bec5e115710f95",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.json": "d18d39bb071e9315df2a877bb86db1ea989b5d3f0efd65cb4b892f707c52e06e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.npz": "629bfedacdc2015652345d3a87b9803d1501b48a8275e3d0ebd2256a9061ed4d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.json": "e429a1e700fbfc53a1b7ce5a4edd14be94e2c7216723111a6f0c9cde8a169f69",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.npz": "15572ab7f82a63f98f0623c70478b7d7660b9bb11fad28a8f44c8b29b7f8f82e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.json": "6ff13fea28b5a1b0e97f6285e73260886def4753f6fd8576311fa81989033b98",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.npz": "d7d5b173a2c2256b14838fe453747fe0a14e74da4f165973e9593d2aa5eccde2",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.json": "26b1289b7b846c434aabdfbe2690a7822cdfc0333271acc2092ba6e11002a4eb",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.npz": "2caa586e0bfb8cd41d33c71c15d0e3cade4e232183563b3c218468bd68035484",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.json": "c162e97d997d8f7515a37375abbab47de944c7beeefa25b4db65bcbca053eeaa",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.npz": "917f2473ee596e98c7aab082ae84b6faf7a17997552fd6716f460883e284aa48",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.json": "3b5427757d20b58efff5360e820393078d08db49c7886ca2a47d931a1a1463d2",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.npz": "84b95a133d903f2456403794f735aedb68d91a028c3b22b9e42edbf11c8755b2",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.json": "abbb28075a7c273e0fb5c5cf164039165665d0f19bd6f8ba1267111a19713172",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.npz": "64096d0b65341330456507800afc5819f1d7aa82a0eaabac75099384b1764f06",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "2feea1d47bb5b24e6275f386e8e6d7b7db20ec8420102b6ae9ae53936b7c11d5",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "e712a1a8f65df05cb2e104f4f0ca59acc7f64a458f64fb636883e3dd7f8ef582",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "82441d6a352551955ed6e65d022676be94d716ad5dfb28c05aa2b07c211ba917",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "8460e9ddedb2c554076ae51c7dafa3c4d4725f482c613ac0baa8ace772bedf32",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.json": "14867ac6af5e943e0112cdcf05c7609077dbaf95e80a004f1bc5dd37f636c97d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.npz": "1f835b2688cc97025b69cdb56c7b890aafd6ba0ab60e087831b2bf409a31d13d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "ae00c8b61157fc16de1720f72ccee659cea5c48f2c376a500334d6d7d091f35d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "a3a1e8d6907c578e5bd9bacdeb9a47a80642fab1d73403187b30971e77042d57",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.json": "317b7fab6baefd760e2b3cdf7809c8c8b29657afe3d8375282d3582e27aebc1b",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.npz": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "f15b2fba753917847c306c538b874d1546af7c7dbe1b9953ec454d25dd9b3628",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "73dd0dd4e47bdacef35753a52410850658b05c5e9a5a776ddbdfc1a497e58412",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.json": "16e3d5766ec4abbf9283f3f9364487d78eacf2acfae4444d724da13f3a1138b3",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.npz": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "35580d01ae8efec502f1ac93221d5a025d6db8b93a0c70f12477740d403b09d4",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "7870473c7809cd1e911dd1357c536ae3a19123f00c726e17cff35076ae21a8f3",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.json": "60c9d61579cfb3051e41b316ccad47d929e6718766f5e9c8982768f735dec156",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.npz": "c23c6350d502975de1edf9f90dfceeb22ac02b3dccd88fad29ff3e53abdfa17a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.json": "1b67ac21c300d54c0e3ebaa4c423e1dcf76fb4fd976b4d21253106bd230aec3b",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.npz": "be44044f47e2f6045d1f6924df14f62d1e4495a878587bb3c55de646b1e66e99",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.json": "d8ee0a133777e565aa420b12acc7371747c176d222793ae37292f39d1a337ae8",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.npz": "8df83880947b928fe30ea17e8161bf563d21c2465158f7277fdb235c45b18ccd",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.json": "7664c4dca59e5edf4b7868255a193eb8c8355ba493cdcf6dd198489b37d6b320",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.npz": "f8d27b65dccb32fa3562b42fac7272abe36531040b62aec0be1c8d32efc72cba",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.json": "b9c2a1787bcce34868ffd81fa0d8b650733db8b0df6fc27b837a968678fbd20b",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.npz": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.json": "93be3b144b4a7092b0de8a2462e44c904e696f5bdae5c59decd3c1ad928ae364",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.npz": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.json": "10ca33f7a770efbe288782ea2d735efa5c47b34ad6b2a9b5d1a182bb85b53630",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.npz": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "1dae0b81bea0b2ce7f96231c99d4494834181ac9199f83e5ba03917738ed8b69",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "02a6d4db2404e7266a7383cb11c2f1d301541adf33d4b807eae436c319e5c666",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.json": "4e62f33bcf6e5ff74469329102a926f19e3979a83d954c1b7ef9f8a3fb34e633",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.npz": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "07f108fa99d2f2c698788c17fdce7e3491f5ae069616c4f775ae406fadbcd806",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "9b173b73a476a8dd414d9f79e6789d8d29595510cb3fbd221bf12550eca9bdcf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.json": "5cd46d9fd58cac7fac4337a0fb826c8ffb79ade964acdcb378506e2e5369ccaf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.npz": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "8bfe6c846fd637256093d31d45d96b28496f63b574f2a52ea61e44b11399a4e8",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "d372d50329da3f2c6a9312340ad7cb31b95ba34a4c67365a25bd6c05a682b07c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.json": "39a74f33298c43c371f82a60f777e3728e06cf027c92a06cb209d550e1a6bcf8",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.npz": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "8076f71764ba41cd6a4f2c61f274278cd606c400d59dd636464096ec00c0be3f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "d415afc7bba7e70f455cfa7507ef4a0cd941d429710f51a425cafdca0b09f871",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.json": "88bfa2e93dc9f889172240823de434f2c63220cdb805544c3752fd057d6980dd",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.npz": "58806d177726a646f0f66e26a939a02df8929a3f181c5d9de9511392300c7d8d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.json": "328efa36015179eb3601a94badaaf18d84046ab99e6cba2341ca6645ce0e7d91",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.npz": "f2b82b33c692708634690255eab19524d7d9ab56711d2e2b75d6501e33d076ed",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.json": "e1f995baa2d507ea62ae86825ff2a91d153772b55e6c680d5700bec24f35f65d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.npz": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.json": "489fbf80826fea492615a37b7a4d23e9ed76652fcdeb0735a16653e3dbbb0ba0",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.npz": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.json": "b2674995644da275c373aaf50140e0f32d5360e6a3809547c0cb19bcdd9b0992",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.npz": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.json": "4b6472765d08e218e1946e74d33b482903482c8970076fc06a3aded0b72cc74d",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.npz": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.json": "b7ff7a6d80abf282099c6ec233986188cce621ada6300859aab5c1f8317828fa",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.npz": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "9cced5954a08124cf360994a2772d706af6dee07349f2b3ddd63c5b5e3b944ef",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "a412a93d46c45afd36089e19cf5a4d1e54cd9269f1e396b70539bf2d36a3763c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.json": "7da73465f2e824ecd1fbfeddd095d5f73364eb0a82877c0f1799454a22bde38f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.npz": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "5625577661e2e3accde3ac0cad7f4e579a19920fdb0b3bbcde8654cf8b1710ef",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "a71045458095414a92bf100fa5f8d8170568a2effa10e7752b164f8f0dc127ed",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.json": "759d1c76539bb86d8e93a027e764d0759086c32450640e4edd95cf42f1fa6c83",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.npz": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "c989320d933daa16d004cb0d4772c112b3f98e050b9e080c904a560c9f844a5e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "ea1ef0f22108887d786a5328a6566f5f0d650bf899a218da9b6c1c71e2e844fa",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.json": "bf8d480a6ec5607bf2ab7f66c25d2dc3015f926f597eb856dc7b478c4b6dbc2e",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.npz": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "2860eb27a6354f297ec6fb44d9508a7d110e7cf35535f1d2d58712147cee6d79",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "84cc79fb8451fcdec25c5eddcc930e515a4ae017dfb76c39f5822dd8ccc41e95",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.json": "bfd671a990065c4bd543dba4d8336fd4f767bada9a8418f716b97fbe23d8f593",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.npz": "8311c34e41a9d32be12dc2550961bbeaf5ba3a439115e28505c6823b887f9863",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.json": "d1d70ece9ea59176aaeb8e3c6bd6d7d88ec8d42679d746e44b73b7e44a6bf64f",
+    "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.npz": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+    "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_assessments.json.gz": "d5bada22afc98b4cd266ab59de9e8379b6ed6096921b51206076feeb74e9cabc",
+    "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_design.json": "31d699f621f1ec70f30645f3ff25fef7bcdada673c64fe533e3fde6dc20ec655",
+    "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_matrix_summary.json": "aee32b95190bfe109ecefcc6593475c5d8158340a0513fa893a14a4b85421552",
+    "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_summary.json": "0ef0744268f88a1d376881b1e6fefef525ad72c9ebe80739fa503cea72718b79",
+    "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/assessment_recovery_audit.json": "d99c7756e21f9847c4b10edb4e590ddf3a4013bd58aac8ec1b4b5db3eac4ca60",
+    "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/matrix_summary.json": "d828a571dff16f232d74dde9652cfbbece8c36f0429e0c56229070e419562624",
+    "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_assessments.json.gz": "cc2e31fccd634ccf98940catalog_audit80471539b026e60650922ca2cb855a86bc1aab3",
+    "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_verdict.json": "8f6251682154f0a112918fdd1bfb1d4b659730db78bd22937b124157aec8d66e",
+    "artifacts/results/current/oracle_diversity_round5/development/build_round5_development_package.py": "59a6aee0af192595552f30d865555dc21031f14acb8e4607f1ab2962721622db",
+    "artifacts/results/current/oracle_diversity_round5/development/development_context_freeze.json": "1322937b40b62db55ce3e4a91f2194f6c2d346bc5d3d2670511374d68c506968",
+    "artifacts/results/current/oracle_diversity_round5/development/round5_second_machine_rounded_probe.py": "48e6ae287a9fd8074c0bdcf10c0c34296f95ee574a7d1f1075d1541edf6a8d8d",
+    "artifacts/results/current/oracle_diversity_round5/development/second_machine_rounded_probe.json": "a6b531cc9ae0eb2bacdeb38ee9bb40c5fa0c9417a2287e0ef0a4b29da8f5b043",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vector_manifest.json": "d9da73b89450ae3deee2ed99103c0fc1f84c7a684b33d5929b6f0437be12a906",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1.json": "2621f65ba2236849b5f07b2f28bf7c8d7a970b2d59b38ab02aa6cd5e8e66d8b9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1.npz": "246f455d3b94c5930bd005c6231950006abc1699456377a1a202f951f18b4cfb",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1_and_g_input_buffer_plus_1.json": "ce4ca6f8a79b0e1ea2696c62f1e66663c35d518f3598204300b5b6bde15d6f47",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1_and_g_input_buffer_plus_1.npz": "47fc8bc7da8638efb9b40ce7dbb331fc91ef1e5361c04e2f7ca168450991cb1a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_1.json": "694b7baf0975ffae381e62c714038240cafa047390a9c0596ab1881d98759f30",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_1.npz": "36c1a77c1ce88fe0670c0a9594c53af513705626579f0bb5f545ca02ba9d2c15",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_2.json": "cbfcded53ffd1093eb83f94b75b135dd719654cb20435dbd1fc097f7235c9a76",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_2.npz": "cd98e7b81f3e3d2b2597479eb1db4d5df75eb020711b1cd006039613765d740e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1.json": "6cb6744cfbe9f4ad4c51ed43566a117656eb28c03ddb2f86bc85bafbb3308ba8",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1.npz": "dc60189b0a21bf46b86bc1a29e9ba914be8f042b8c9da219e580573b509d9e29",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "af142c2ff23c6b41e0b5a9c3059c1adf1d943b8f467db2104794089ecd732b01",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "4969cfa002e2e0bbdf1f99eb8d6a3b7ea217b20f3bf4ba15d1b69a0e56d58611",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "0331f36af879622ba5f6a3c8b5791af3f6b7de79ee7550574b17ee264fc48113",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "4fc92c4ac8021b63a55af7a0d70d0fb58279d532d4cf8f29827a3c20e163975a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2.json": "44fd9be7dd1749db6b8c1165a763877538abc016254f6593e476a591381c70ac",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2.npz": "b9518e43fa9850f3523b4992b61f4ed003430ead04c3bab571a539d3b4524f2f",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "27fd643e8fc3d4c99c8cdc3a8fb3a668d2d38d7aad200a4b1ba4717440770086",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "7afb19bbf13d5377e4e29129c849984dc0a97c9fd61cf592a33b6f60814a4d16",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "7652c3883a95ca8e7bee15e780ecda39fa723075489ac15cfbf350aa45f8788a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "5970422296b36fd312222e6511515ed70ff34565bc14676748821a33aabab4ad",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3.json": "fdb49da947a8fd99238132820165333f315c54d8907894acb297856a2d6b59ba",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3.npz": "6f41bb9aa29c20930e2dd73f3581be3ee54679bf59628e8caa9437e4737835ee",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "a2f20e049e03d859e301489607805b1681fac7a7bad544aa030900d00cb96764",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "e2edcec252ed5a734ecb3ce7354320f7dd28c8b231fbe33772483d7b7dd72c5b",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "7c00f36241471f9b6c7b28276c0807170df92c5095e07a892334231051ca5307",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "e2edcec252ed5a734ecb3ce7354320f7dd28c8b231fbe33772483d7b7dd72c5b",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4.json": "c2726b8a330f525e1829dc4d4ff6779f1da860c385944dfdbc58378e2fb7dbe1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4.npz": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "456a3ed3280c1351cab50e39a49e551c57de492a781ed2877affea27a3b37768",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "1671f65bba4019e2e1f4a3cdf937baef2271b4299b9efbda67e9455605985f8a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_machine_plus_1.json": "201f1df8dbbe9296799754f03d91a7a3964a6d510d8864cb8f7b7c94ed3d284e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_machine_plus_1.npz": "78ca81cdfb0c909014880ef9b1e8aa1f53516862033f7b0d848279f3799ad2d4",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/no_action.json": "24132df4a9c8b49d0995bb76e780ef34ea0778715cdd4da99e68e63e21176d93",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/no_action.npz": "6234cea0f918df3d273525d96d638eb2d1093acf3e769a9535ad5e5c076a0009",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1.json": "9f18bc62f19c8167d51488961be1599da88386697f54ba68256dbdf32bee591a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1.npz": "905035b53d5e96666e037f48935c29ee8a1d11ad3cbecce9f266be7c791ccb1b",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1_and_g_input_buffer_plus_1.json": "85ec1136d2b913cfa462be7908092c814280db49eafade6cba3aeb70cc18d13e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1_and_g_input_buffer_plus_1.npz": "536fb945c1c722b63a42f953249a04c1ed6ec38645c9e045e154bbafc24cd25e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_1.json": "327ed63bc8148193f1332a6693616f3a663e4c83245712dcf469cb6a190d3b02",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_1.npz": "2ad17c2a79b7c10754fdfa5b55bb317d8099753d60a585388c63ef8c842e2e15",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_2.json": "6788d5fcc1efda6f3df9845c6ef698f3a2b1f8affe769f4dbc7caada3fff9e80",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_2.npz": "c39b9625caab900e0b5943ac5faa7603264cc8ed6fb01f0048e865d63e248002",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1.json": "0d8f3f170f5b648b51ea3d0b0d084068cbff2de4e9add78e1640bfe2dcd43b87",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1.npz": "7122e329ba7d348e004bce204d6c033df45301dc675d5136e56164cdabd665c5",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "db04062f5699fae14f2bb7cf985a1dd7a2fe8faf49c1a376e47b9af7dfbb835b",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "8538793eaeb49db1ca2f13a5bbf26697668cc9cd597e32fa31d8ee10c2884a83",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "5a24ee1a16d6e46e4d669d5d86b1a1adc0dbc67026882a86cf69962192194d9d",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "428e9b833703a2064ef243938edf24d3c0fad741884f50a67111a22a25475d36",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2.json": "0b2484e32835b7604de492dadd69404b2de4b41d2bf9fa5f889abd9208653462",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2.npz": "676a4ee39847122c97155b85258dbe560bb1e0ccf5c2865a029ffa5905a6a3af",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "9b229f1223e9117ef3388c8a799da0e79d05cff4aaac445926d72fa47fdc727d",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "fefeb1ebd3ce5bba8987e69e24f7dbd36f3cb0211ec8778dbc8c58cdb3236b17",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "5881c31590710c0771090b2e391ccfc84441a8797d7462a47d8ae662d1b6da09",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "27eab7c4737468b647370ae0597490a9680d62e0616e8c545d4e927bccdd3a6a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3.json": "331126c982ce5552448ca6790c0bc2608207d1b48d1809f3df0e40b0329c5179",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3.npz": "010ead01b22364a8336e61d687f7f31a4ed52078a4f36fe242df17a6ba3718c1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "2e0678c261e2baaf0b0d0996ced78d8dd3c96d67470412efc3e504e19c295380",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "c55ae3e288c1751b0f13a8310dcd2af8180785683147d912d78cdd04fbf66fed",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "ce1ce59306943e3c8a6e733de9d8f0c9ccd761cb21d0672c072dd555249736bd",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "4e4d246ce37b42ea8592405db156b0631f460dc65030264de30abf544629ae60",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4.json": "81c979a8869a580cd2e8f5823b99754e12010ac87e99a4a7d8bc903c8ee50b0e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4.npz": "37ee5ff184085cb5380b2e5d870aa984396e438e3d1bb1045aa0caf602237549",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "b2bd87ed64bfd5ded57e7bdf6af932cdaf5f6ca6128bdeccef77d6b5d9966906",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "8f147edce43983e1919deedbfa9dd0ef6f69fe7838da8a6ddf000f7745567adb",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "c328f7742c4cd8cf3fe7e615ff795a75bb6d32fbddcc34853cf2cb75df425cde",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "55cf54a0f958e97b8a0574fd7fdf138afa5a4c81f56df699a9c46b0161e8d5fe",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_machine_plus_1.json": "8146c693db740bd913a38054e81d55331ec7c772574d8a8293df06a07e5c91af",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_machine_plus_1.npz": "7b901087c49878310165064659ddee07a580130d30525dfaf76496b4f131d3e0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/no_action.json": "26262a67c1be62ccdeeb3e96c7b80dfc67e8e8546ad59d1b0dec614052fece19",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/no_action.npz": "903e6be3932f5d3a73f17464f0f6999a245d483e454c2995bbae16c8853ab112",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1.json": "4c2077d51f4d0f210f793b6fb620f39db10d3f544b7456da5a75af57cccb9ad9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1.npz": "2e24300054293b3595720919218c6e5a93c9bb75f02c5995b7fba6d26ab08e84",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.json": "97a071a8db0d1ddaed71fbdf2a42c20798f3c1224edea8e73b93f726915565c9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.npz": "884d1f2226d909efe6cddc8a5820bc6a1cf84c612194e6eab074b5e6c74aafc6",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.json": "3995e4fa83a09a33da323b7d36ffe6a0fcf8744f880cce5638dfd7344470d490",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.npz": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.json": "e277c7211d4306adaf92ea5295a3ba02b297a3a0fc996f842344a696d279f80a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.npz": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.json": "8d58b0d189c8c2ad3675ba564d00de815c1343c312e7f313440388840935cab0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.npz": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "920772f4013cb475274a676b9b516d8d1d984752cd487075942cf53ca1628dc2",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "ee53cbd8b31138f9614559ca0fbcb0540cfe3ef68bba0dfe06b8d960fd0df359",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.json": "53d8e43dc51a6f4fba16d4d64db43fcab4a0fc2fe588cd7aa33d583ddb814bd8",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.npz": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "2d6c6d735958948a8b457fa77ae28a3e5b89690a02e02a777cbd9222a7f59d6a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "340f5bbf67cbc244e67f2b9af5031c64deafc2acfef98eeeb0a1e3394be4f141",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.json": "e460c1a034f2b2e61715b38e81a25c089559ed83e5d4c43b9b2d7cf479cd39f5",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.npz": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "9d2bfafb6a0407e3a8a5630035d54ad9c2cb8a11e32c954676c1246d5f105d45",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "efdfbf6e74da129846b89c8009f9ec2ce951546410980b1ca1ecf2a78995aade",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.json": "ba21d6854c8185b8073eb4196aabdf540a9c2d00a6095cc114346a8a3eab4af9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.npz": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "6ed1c8b795992c317465db33bb1b625aeec575a414f5bd077d7cdc239307781d",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "8e0ac388559f991eb7ccc2ae4744d207b5bcf82ca256779d2d0763276dee5375",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_machine_plus_1.json": "bcedca26caff8040c1a0caf11940ecd7926d04024afa473d76de778a0dfadfee",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_machine_plus_1.npz": "7d7e883142c939a2da52009f9f06f36060b88504777e5c1a774c25e23a0333be",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/no_action.json": "949605872a801c74d3d46841fc6bff51109fc5a05ac3bf04b47cf67acee966db",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/no_action.npz": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1.json": "10500164ad9397933154973ef516105079615316af8e074e08d5147fb8bef260",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1.npz": "23f662900abaee9dd4369d77405d26ab58523bf5184aeba2ecbc7f738811f6ca",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.json": "00e5896efbbd8c4caa776902b2f4276754214d10c3b2768297cdc179f45d95cf",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.npz": "f75e20f5313fd28b06e4238ba7975c70486b500c03df3b91f67c263c3a00974a",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.json": "1ae3c98f291519435ae303ca9ba7d290dcbadd4c41eb2a98ae1a58892207357f",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.npz": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.json": "04b4cdfd0839a6c532d9bd29eb2f1a28cd26dcfb7e2cada42da3c685c5ad57b7",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.npz": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.json": "01c061fe3093541d20847397217e4a9b512f5e02226c143341bcf4a4b40627ba",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.npz": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json": "68fcb30d4236bc63c84792737665abac61eb7d3504f8c1eb5cd105722c5884b4",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json": "ebb36b8e61d93afcc7b4b0ede80c254441792d6f8f0c4a9be68b5c482eeb638f",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.json": "7d804d487cdffb39650f0483e5be76cab03a3ca933d2de832ad39466a253ca66",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.npz": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json": "f49d012670d60255ac629a8bb887a6ffa3a34982b36afe5c1d4c527cbbd86bba",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json": "c1ec1d2eec9ca91cb3242b6f158a00a5e6f03b11d0f0125e487a7dd9b9ca2e9c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.json": "411cd46addd067d011faf2b3b64f803ae806cd346cac54e3ec75592603ee85e7",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.npz": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json": "03bbce6a7b2e2f16569fe94bb6b54e8e2769d9e455c4f64c6d85643acac093f3",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json": "6158731e3b3fa470ddfabb00590ef07813a9ef7481794ba4ced77b4576694f4d",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.json": "98a4acea9077d31cb1079e0edb120be2ba00bf7499712600f969a68ccb89fe25",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.npz": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json": "47e3f5d38cf465051853d21a9f44d2c3dcefb2d25270119e812df4d10d53745b",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json": "c0d7e956a6a305157192aa0a4d086b3993da258ce05224bae55cb3da7cbe9e54",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_machine_plus_1.json": "ac64f6c8efef1a8e723f1615e709f87507730244875c4674daf12055cdbab76c",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_machine_plus_1.npz": "e30ad48e47611c1c97f1cd75fa18dd31c62c41c6211095a46db824dd0f126507",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/no_action.json": "f712c0d5f0a5a05b40f11320bf9b52993d0359b563a77ddcc40c922c15467ef8",
+    "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/no_action.npz": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+    "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/matrix_summary.json": "b49f52a15ce94c9125a2251f3f1ccf75e089fa391db337363cdf9bf7bcc435f3",
+    "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/stage_a_assessments.json.gz": "bbc21961c601144941d15c453d698317c8c50ab7cab30a4a316c1ea41d53df4d",
+    "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/stage_a_verdict.json": "a7284972ad72c979c6516548c0599813f92edc397c56c9d58ea0d9fd3271a0ee",
+    "configs/budgeted_engineering_action_catalog.json": "34739f544d278b7a449d5da681b0dad94301734e0d3e42cede25ddc06508861a",
+    "configs/full_state_graph_kbe_preregistration.json": "23fb815704540c3accb85b5e3b28254d8d3da6371ff6f0a3c20cae5600448369",
+    "configs/oracle_diversity_round2.json": "e9b71f164191968050a2ab9ea65fd68f1f0eba807ec4a8d7715ca4738087b0b0",
+    "configs/oracle_diversity_round3.json": "8623cdc5a6fcbd9274c1b7cb77dcf91af3e1bb49c2f5e4c8d721bc6959dc9756",
+    "configs/oracle_diversity_round4.json": "dcd7034a363aad23c9556ff1f481501d7c91bb4cb205ec76a0ea4636ea657a6a",
+    "configs/oracle_diversity_round5.json": "20aa0bab866a06c8fb98a8cc26dc7a654a0620244271723691bee4644f69045a",
+    "docs/design/2026-08-12-oracle-diversity-round4-design.md": "1e464c5f8d326936fb480b6b63b1e0fef599e2e3c064aeee70cd1e89929ba012",
+    "docs/design/2026-08-13-oracle-diversity-round5-design.md": "6bee8708afa16e5b9bcb1b2b542fcf15bf9ca8d91d870eb623d17dd97f33e0e1",
+    "src/oracle_diversity_runner.py": "7e5155ac5deacbd1773c577e213a59366ce9fe7eaf60d88e47a2dd4848fa8bc6",
+    "src/oracle_diversity_round2_runner.py": "935e699280300a0964601deb2b72ae01cef65efb65df6818a9f1ee2fbaf8dbd5",
+    "src/oracle_diversity_round3.py": "1ea791598c5930f17f71b44d3b95951feb91fd95b8cd1eaa011e93ec97372259",
+    "src/oracle_diversity_round3_runner.py": "576f447edaae1eebf1db24e8b56bcb4ff5df7be6009c59efa904fdef981ca533",
+    "src/oracle_diversity_round4.py": "5d2dfd43047797fe4f3f080bc4eb38001ebcec07859b12a38f5c5b8190af518f",
+    "src/oracle_diversity_round4_runner.py": "7e48840c9a5374160b41e9be10c07333121c3a9895ffa61e713f9ff6492697eb",
+    "src/oracle_diversity_round5.py": "b4b6a767537fcc548466a584e399e065bb69f84723944d450d5cf6b2bf310dbf",
+    "src/oracle_diversity_round5_method_runner.py": "6b29e429c4518ce8f1b6a3bd1a74000f84e28c06d98f9ce81872117031e8eca8",
+    "src/oracle_diversity_round5_reporting.py": "7a5fab0d23d821172ee2d12132934e86b5e824b857e672d11c4ec8dbc5375481",
+    "src/oracle_diversity_round5_runner.py": "efd696d93c8809d3a2c8c0ca0f5ab95d92c80de21bd935e2cebe62074e6463e8"
+  },
+  "critical_files": [
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/oracle_diversity_round5.json",
+      "sha256": "050fd43d1443b8dc52688918eb3e9745d1dd14ac342169d69b694e03519e4080",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round5.py",
+      "sha256": "c993affb72ccae35be9bcecb035f642bdd0c536aca5d46dae1ddfe2c309916a8",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round5_runner.py",
+      "sha256": "5ade6908fe53ee9b44d6829012748f023b3e79f3d4be13b9680ddc76435a4607",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round4.py",
+      "sha256": "db303e1e9ec8cb32291a74631c7eda127d16ae589519b6f05f6b57b8aa06e75f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round4_runner.py",
+      "sha256": "aa0a63a3011adfd5fc182998b659a79cf398d980603e128c7be55ca202438b69",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round3.py",
+      "sha256": "c8e8916ef2c16f6f90843adf44bdd850473ac8e64bf4b8c12a0aca62a5105df7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round3_runner.py",
+      "sha256": "63ce00806bfc81e51689e02a0337e4d6fdb96fcd9cc5a2c89e9fc56085789641",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round2_runner.py",
+      "sha256": "5d81dd9689217bbaffddb50ccc3d3ecd8c530f4ab37516263cd2114608c2a0f7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_runner.py",
+      "sha256": "ff2cba6d9d1fb52bf5a4c6f5e8317faca3ad23791d71bf399c9248377db12ab4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round5_method_runner.py",
+      "sha256": "09caefeb923d04aa88890991ca48bfd23b5aee18e7c14e83a84f4742c32e138b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "src/oracle_diversity_round5_reporting.py",
+      "sha256": "ce9e92cbbcf42e51d0d2d16256ec6fad479547429b00c09ff2779c45f9e1761a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/budgeted_engineering_action_catalog.json",
+      "sha256": "64350208f932cdccac0bb76ccb6dd9b3e4a65199950134ec8dfaabac12917778",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "docs/design/2026-08-13-oracle-diversity-round5-design.md",
+      "sha256": "1e0b771dc26b923fb0ef795eb141bf9323b27765944ecd4daac75d6f714591a7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/full_state_graph_kbe_preregistration.json",
+      "sha256": "46d15d33d2ef4176e7ddab412df7aa662fd9ce8ea74c271dae82867ce82a761e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/development_context_freeze.json",
+      "sha256": "62e557b0560b8c8f9e76f1397a17cb16c20b99687813de7eb771a1196f68d854",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/oracle_diversity_round2.json",
+      "sha256": "f41985c79d36df077e70df9bfe46cfb2a9243c37174cc9dd90488fdc9a5d31b5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/oracle_diversity_round3.json",
+      "sha256": "5554774b0281289c7735908231f4ef7e4ad7f8998984ea2783086723cb9a61f1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "configs/oracle_diversity_round4.json",
+      "sha256": "091a10793c01a9c0bc8edba2514940583a85fab0ec034ee33493aaa6744a77d1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/build_round5_development_package.py",
+      "sha256": "4c5957f1a02a7630f174073de4406d894293c081c822f2fc23be6fee2a6ef1bb",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_design.json",
+      "sha256": "a3c620a9a13d0f0587d5388dddb643d353dbedac15850d37d26fba25b1d61380",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_summary.json",
+      "sha256": "0fceeb90ef170f459aa192d945b61360a6bfc0a558c7d285c69d6d88dd74b41a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/second_machine_rounded_probe.json",
+      "sha256": "79cfac2e844f51f4e6f27bb70840fae9192fc901c08646dd765148f0cb7c0aca",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/round5_second_machine_rounded_probe.py",
+      "sha256": "0ad830038049b43ba472e0721a56252e829b1bc9703132b9d9effebac30109c2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vector_manifest.json",
+      "sha256": "0aa824c27043fd94732134f6492dca3f51d7ce38513019933e98679064720ca7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/development_context_freeze.json",
+      "sha256": "1b9283cb3c015178aa2d27d002e8a8e297fde4057cd5f20ea6ceb7d4393307e2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/stage_a_assessments.json.gz",
+      "sha256": "a38d539501b0cf12f783dcfabe2f53f65404ddda3451852bcced6372d5503a59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/matrix_summary.json",
+      "sha256": "c168319b8ef0c2521a7744da51d85e3db85ec465478d3ba9af01dbd9c4a1b0a0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/round4_no_go/stage_a_verdict.json",
+      "sha256": "43df14b7278ec7099acc0811675770d291bb6bcc42e87d4720e6a1d35be7faab",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1.json",
+      "sha256": "f8a8539a991caf55a35ea8e3efaa63502a31dd68ead47889533194fda8204f7c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1.npz",
+      "sha256": "246f455d3b94c5930bd005c6231950006abc1699456377a1a202f951f18b4cfb",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "b2055ccc97c2d9ad43f13576d6816dac5887af8dd2f6ac7517c8e53ba75c4958",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "47fc8bc7da8638efb9b40ce7dbb331fc91ef1e5361c04e2f7ca168450991cb1a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_1.json",
+      "sha256": "8d343f1a5dc91257836ed3d9335ad5abadd8addfaa65173dc5f37aa15eb354b2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_1.npz",
+      "sha256": "36c1a77c1ce88fe0670c0a9594c53af513705626579f0bb5f545ca02ba9d2c15",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_2.json",
+      "sha256": "d5936c640b0b1ee7ecce6bb80cc860b060cc94b72e61d6d11d09bbb12cbf3196",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/d_output_buffer_plus_2.npz",
+      "sha256": "cd98e7b81f3e3d2b2597479eb1db4d5df75eb020711b1cd006039613765d740e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1.json",
+      "sha256": "69871a99a93b739da424336b7e130633d282a81fb81949c09a4161a00813f896",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1.npz",
+      "sha256": "dc60189b0a21bf46b86bc1a29e9ba914be8f042b8c9da219e580573b509d9e29",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "8cfb0ee6130f93bf2a2a355969e5bad59bf44749efca6e250a5558431840a96f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "4969cfa002e2e0bbdf1f99eb8d6a3b7ea217b20f3bf4ba15d1b69a0e56d58611",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "32f5049c17404f4365291f2d284fbe1e2bbb5428604055a6b760801495bf8419",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "4fc92c4ac8021b63a55af7a0d70d0fb58279d532d4cf8f29827a3c20e163975a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2.json",
+      "sha256": "6b1770c63e442858d9b713e438c23b9ae6f73668c09ae16f598623f5c449e143",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2.npz",
+      "sha256": "b9518e43fa9850f3523b4992b61f4ed003430ead04c3bab571a539d3b4524f2f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "4ec238bb8a3aa2e5faabf0b5053a799bbb8ec8365664a0ae3d7e12fbf91d7391",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "7afb19bbf13d5377e4e29129c849984dc0a97c9fd61cf592a33b6f60814a4d16",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "044db27fff03d7f8b07d2ec2ff5da39c37d1e16a25a4b4c779bf2796397d5ce6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "5970422296b36fd312222e6511515ed70ff34565bc14676748821a33aabab4ad",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3.json",
+      "sha256": "71d58525266c0f4e76309d358048b05a8e23106adabbbe713ec5f94e6a51583b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3.npz",
+      "sha256": "6f41bb9aa29c20930e2dd73f3581be3ee54679bf59628e8caa9437e4737835ee",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "71b31c5ab4c31f5032f550d44d90db2994a474d5967f96a64e8d7d64e2862da3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "e2edcec252ed5a734ecb3ce7354320f7dd28c8b231fbe33772483d7b7dd72c5b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "959c9d40b042300d03b09f50b606a6d14fcad6430f7893e991cf2f8830789fc5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "e2edcec252ed5a734ecb3ce7354320f7dd28c8b231fbe33772483d7b7dd72c5b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4.json",
+      "sha256": "1b50e45244fe8d8abbc7927cca67431465673075d0db1d7e0ff8d44e5888a7b4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4.npz",
+      "sha256": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "afad12df2b6aa70aad5b606e0a160cd8608098f94e438db9138b58a1a11b8a53",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "fb430322675d16ac75f42e8c82e5fecd90e66bc78e6dabdb7a516b14f1340fab",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "04a134b937e6e8538b873c4a654dd54bbefe422a71e1983f1913ccdf58c35223",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_machine_plus_1.json",
+      "sha256": "09c88a6a4b7defefa49b797bc12164f255f3e41f222a4f781ff23fa4b5738b40",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/g_machine_plus_1.npz",
+      "sha256": "78ca81cdfb0c909014880ef9b1e8aa1f53516862033f7b0d848279f3799ad2d4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/no_action.json",
+      "sha256": "9b3974c7c5826c4cd99e89d7a25eaab223912bf434c6f7f72a6214d825dc6cc5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_100/no_action.npz",
+      "sha256": "6234cea0f918df3d273525d96d638eb2d1093acf3e769a9535ad5e5c076a0009",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1.json",
+      "sha256": "9ca29f8d0b0ddaee10bfeac73567904f6427c4c7f16c969a1d384b030ca167f8",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1.npz",
+      "sha256": "905035b53d5e96666e037f48935c29ee8a1d11ad3cbecce9f266be7c791ccb1b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "da96e9af66242bc5663798a253fac129e36cde90070cb4a9e7ac44e8fba820bb",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "536fb945c1c722b63a42f953249a04c1ed6ec38645c9e045e154bbafc24cd25e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_1.json",
+      "sha256": "677714de616ab088ed55a0f33fafafa7172889e4060012a370ea0c3f8760041a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_1.npz",
+      "sha256": "2ad17c2a79b7c10754fdfa5b55bb317d8099753d60a585388c63ef8c842e2e15",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_2.json",
+      "sha256": "798104a63eedc23df0017fdb059934791c0adab2c1edb6bc51854bfd48c0b9bd",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/d_output_buffer_plus_2.npz",
+      "sha256": "c39b9625caab900e0b5943ac5faa7603264cc8ed6fb01f0048e865d63e248002",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1.json",
+      "sha256": "dcf832a5c1923118cbcc47a0ad696733737ee6ba1ed373c499f0e3e824844f66",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1.npz",
+      "sha256": "7122e329ba7d348e004bce204d6c033df45301dc675d5136e56164cdabd665c5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "ce082cd7c89cb81750a6a971f7b45b144ce55821677dd0308ce0a6dce5a6b084",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "8538793eaeb49db1ca2f13a5bbf26697668cc9cd597e32fa31d8ee10c2884a83",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "22bf33efad587433647a030290b687ebccc0438f68d18b3ea7c3f843141d3797",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "428e9b833703a2064ef243938edf24d3c0fad741884f50a67111a22a25475d36",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2.json",
+      "sha256": "b903b1a46fcf44a2c821b438acdd1bb61fdae244d4ca6096c63faa6cf82a233d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2.npz",
+      "sha256": "676a4ee39847122c97155b85258dbe560bb1e0ccf5c2865a029ffa5905a6a3af",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "da8fc88ad202ee516066fd781eff435e94d9d4f3e16de49b02cdf6377b80153f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "fefeb1ebd3ce5bba8987e69e24f7dbd36f3cb0211ec8778dbc8c58cdb3236b17",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "b66902765601fc440a42a47f584834b5570c89e47931b8fa92074fb6819d633d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "27eab7c4737468b647370ae0597490a9680d62e0616e8c545d4e927bccdd3a6a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3.json",
+      "sha256": "d37a29cfcfabc7ce569fb582d6061ee799b37e7510cd4522bd1a41787675f7f5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3.npz",
+      "sha256": "010ead01b22364a8336e61d687f7f31a4ed52078a4f36fe242df17a6ba3718c1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "9b0a86b62b52786948b9654eeb9d55042404e518364d357f77d0895c89e42401",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "c55ae3e288c1751b0f13a8310dcd2af8180785683147d912d78cdd04fbf66fed",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "48a2dfc64e4a6a03c21942a3e8062222c14b892e1d5bfb11a19638601777b49e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "4e4d246ce37b42ea8592405db156b0631f460dc65030264de30abf544629ae60",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4.json",
+      "sha256": "b20130058103c72a90ea7df4a0c435df5519fa6ceac8dbd57f624c531534888d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4.npz",
+      "sha256": "37ee5ff184085cb5380b2e5d870aa984396e438e3d1bb1045aa0caf602237549",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "d5accb5d240121d2fd7f5a4987f1eb22e73be1d94301a4dc57aadcaa75f8dae2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "8f147edce43983e1919deedbfa9dd0ef6f69fe7838da8a6ddf000f7745567adb",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "3b38c48657a227d529440fa6289b7d4b892aee5492a6fd57910d69ee413aecf9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "55cf54a0f958e97b8a0574fd7fdf138afa5a4c81f56df699a9c46b0161e8d5fe",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_machine_plus_1.json",
+      "sha256": "e47370cc0b4455bd2bb3c721115d74c8f5c85175bfc8ce89a1b8c6420dbb005b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/g_machine_plus_1.npz",
+      "sha256": "7b901087c49878310165064659ddee07a580130d30525dfaf76496b4f131d3e0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/no_action.json",
+      "sha256": "e63e2d4a2590b1edbf4d54b4e292b9e998673a720e136c276c3e8a79afebf0c9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/machine_115/no_action.npz",
+      "sha256": "903e6be3932f5d3a73f17464f0f6999a245d483e454c2995bbae16c8853ab112",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1.json",
+      "sha256": "87fd8ae9dd14f9ad592e2a97be40b7cd3a2935ec5f86810134816d0d932fdbe6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1.npz",
+      "sha256": "2e24300054293b3595720919218c6e5a93c9bb75f02c5995b7fba6d26ab08e84",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "46c3e2a6560d71c1e19756d071b2b2bea9ad713fc50dd02e983e9bb5f802fc81",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "884d1f2226d909efe6cddc8a5820bc6a1cf84c612194e6eab074b5e6c74aafc6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.json",
+      "sha256": "9f1c44d30dc78b63634dfad584ee69f85da3852d17605ab52cb748083c1004bf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.npz",
+      "sha256": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.json",
+      "sha256": "0dc8158470851d0885840e3be4a3b7a5407d7e507083bec732e8137a43613bbf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.npz",
+      "sha256": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.json",
+      "sha256": "c78427b1ffcd427debed3756f043d0802d64d66cf89eadec37402090ef7270f7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.npz",
+      "sha256": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "bac626169ce5b46efe337002d90bbbeb5ecd5334e0be0a850598fb3054e29910",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "71ca43cffffbbd3d8e466ec6f8200e3d8dcd079a94ae5dc8fbba5ed51886b935",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.json",
+      "sha256": "1cdf8a4d31c05985ae066a12e68c15c4e467443dbedf3d1fa276b73e90b2ffdc",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.npz",
+      "sha256": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "d66ee845216e6d9643a35d11485e13c420700539ef95bb8b5f78bb9472f554fd",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "07043c2a97a15b21ed11e10f5d6aaca0a716ea22ecc10af78988163beff3f0e3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.json",
+      "sha256": "17b8fc695bdf83fdd655c8c4e9df850ce9190f889c5274410582a793f77dbda4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.npz",
+      "sha256": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "0e03e43d84e685a754d4fd694a341804edc97e97e1646860b0e9e95c35c14823",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "aa0c4d33aa13f17af3dc2450daf7c03a0faf0f7037e81731e21c513f68b9f71a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.json",
+      "sha256": "958221f87a7c6b9506f07517a1542aa1c30246752f3b8d40d86dffd18fabc213",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.npz",
+      "sha256": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "928bf36f4fc836ccc2901458f660cdcce4c1fcdecc77af0fa7552edca18ae805",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "7bab2983a06ca2e205ce116741649dd065fc2f6cbf7ea0e2186028af2dce7b9c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "e3cc73722df2d269129c44e36e9585ee065d78b7c32372701c45fd185b3fefa2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "33ad9f90f9c9be4dbf12da1d8e06a73d02eb2417f2e029a6867fb384857eead0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_machine_plus_1.json",
+      "sha256": "2ff937dd2a430ca1451236521ea3b8df2a27a42c8f5915686bb90cfcd0208f8e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/g_machine_plus_1.npz",
+      "sha256": "7d7e883142c939a2da52009f9f06f36060b88504777e5c1a774c25e23a0333be",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/no_action.json",
+      "sha256": "b1554b8eedc43523d3687cbb7ab6400a79a070d2224a73f8a41da144a2662b26",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_100/no_action.npz",
+      "sha256": "64c5bc92b5b5b1a888970307a2bc29f69e6d8795ab3551481888cb06831268e9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1.json",
+      "sha256": "e6e70efd6b646bc50fcae8ae8922bfa8e654cfad8bf31570b78506b6ba533a16",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1.npz",
+      "sha256": "23f662900abaee9dd4369d77405d26ab58523bf5184aeba2ecbc7f738811f6ca",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "40fb70ca733c3594f01f0301fd0aa54610bb141bdca01ce314c779b85f13e692",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "f75e20f5313fd28b06e4238ba7975c70486b500c03df3b91f67c263c3a00974a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.json",
+      "sha256": "31ce46f7b68e04a3b2bfb1606eb5c28714b2765defe640c415ef62a618200b58",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.npz",
+      "sha256": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.json",
+      "sha256": "e2f79d7debf364660699a17437728e1d94a033ed6a07d2361f8bc803df05270b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.npz",
+      "sha256": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.json",
+      "sha256": "2f958ddb2f8577705632aa888c7db315dee279907ecc3c2ab3dd1c4194537272",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.npz",
+      "sha256": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "82fb707f74ade2799b04c6d857673961c9ff74b884096c4b1aa95485c91be5ba",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "8c3ea3e4ed54ea0d88bd3be7ac2031d360bce297e7864014c083f9f30d7ea13b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.json",
+      "sha256": "5581e01eea3b519eeaeb443ca81973aad9198d053212aa77b1fcfc3e0d6a9339",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.npz",
+      "sha256": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "75ba4c97602e46bb839a916b6dab06666a31268b3afcdb840e5468ef2d4b350b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "260a256fd3f71794a97496d37566bb522c636e715ea669970f330a1fed2931d4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.json",
+      "sha256": "330a60767ae39c6bc90d4298faabfb982189c1350a18ae42447ff4d23d504a4c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.npz",
+      "sha256": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "9ae517334a3da0d9e7eda9aedc8c0f9714bc0ff33fc9a74dd2e6e6875a9de2d2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "1eddd20c01ae5091956b29d7ca6f451f0767bdd4fa48237f6c998b277f7a74d4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.json",
+      "sha256": "b1f9140b165beccb38d31c70973272395e0e7802f334dd5bb87a5bca59e3c297",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.npz",
+      "sha256": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "d7020f62c825c28a7d3e13666eba0c3e8646f499ca1dda7676ae71670ffa71f6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "0e66928110281d8ed5af1cb9946ddfc43d834fe09f1850695f9d2779936feaf1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "89e6616a56052f310648bfc6c603e96d2ea6b6027d8e8f36843c803a78803e1c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "02635059783e9218f39d1ecfda756f26aaefcef1546d82da429b537453ba0e7e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_machine_plus_1.json",
+      "sha256": "48ada813e1c9fddd18595db1928ea63650cbce631c5fc62374762bb096d7182b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/g_machine_plus_1.npz",
+      "sha256": "e30ad48e47611c1c97f1cd75fa18dd31c62c41c6211095a46db824dd0f126507",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/no_action.json",
+      "sha256": "f6586c1fc3ae125011eaea6fdcacad486eae182806ea5254c35305e0c904d028",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round5/development/selected_raw_vectors/transport_115/no_action.npz",
+      "sha256": "6e7714f575357e5358cbd60501532d03e2d83ee471155b05d2e668caaca67737",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "docs/design/2026-08-12-oracle-diversity-round4-design.md",
+      "sha256": "fd0a450fafc274a553dba8efea6cc3e377c49bfa52d65ef9b964d29eb610fa2b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/build_round4_development_package.py",
+      "sha256": "8451c87e7fde2fa6f6c7f9792b9bdf2be4d9cab4964e682768aeb59d314ce2ee",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_assessments.json.gz",
+      "sha256": "f2f57fb14ead1ad0c93ba481d97d401571af9232a557e646e0d998c026316b21",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_matrix_summary.json",
+      "sha256": "76c8480743cd3eedee8f5b70280b610b56cd99d771a658db31489b3edafb54a4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_pilot_r001.py",
+      "sha256": "0ad2d77932328f6a4ba4069ae717e896047f17848118722fe92af79ecb6eea45",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/rounded_candidate_probe.json",
+      "sha256": "3ae9a186c996d267ebd053f9a893963c13abe4234be74828b151775e0bbf9689",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/round4_rounded_candidate_probe.py",
+      "sha256": "c14ce0287d9ddc9165f8400e1fa364f900749e8643b383ff83a78079f4c090ab",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vector_manifest.json",
+      "sha256": "7dcbb993b79df4980e07102ba3e5774ccca953e2f2315c4bf397a23fdada70c1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_assessments.json.gz",
+      "sha256": "d5bada22afc98b4cd266ab59de9e8379b6ed6096921b51206076feeb74e9cabc",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_design.json",
+      "sha256": "2cb6c9d118e84a9a632a8e5436822192ecc506489907fdb556415bdc2e6ef233",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_matrix_summary.json",
+      "sha256": "a5fce8eb5b749a76fc6b0c40f2af1d533cb40f9843e511443b94b00d26b3a4f7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_pilot_r001.py",
+      "sha256": "e5bdedcb92d04329160fa9e1f964f1f858d97af8c1284c854f712968c12ed73e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_summary.json",
+      "sha256": "9637ce7ed39dd24f262c97d68e4549bc2ab8b38c140ed0a19da53989d12e19c5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/assessment_recovery_audit.json",
+      "sha256": "9ea9909ffdfb451220f2d48b796b0ccb29c340533f4d612585808f71bb11dbaa",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_assessments.json.gz",
+      "sha256": "cc2e31fccd634ccf98940eac080471539b026e60650922ca2cb855a86bc1aab3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/matrix_summary.json",
+      "sha256": "b8434b49d54dfe95b573a51850328e0ed96d75ba58ab08b31608547cec4a406a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_verdict.json",
+      "sha256": "a3dab2b6f43af4fc416a26ac8c747c57e149835b9d93cef8b457bf50d0904bb5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.json",
+      "sha256": "fdd26f88a73115ca67beb6e23354e3bb61cf04aecae79f51be244d5672ce6ea0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.npz",
+      "sha256": "5541b7dab271e3dc108abd71e56e81f0b0992cf6754db4786b64708f4fcbd0f4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "ee56b3de58416bfa6f67c2d1d5f68a1816d9ca6d462ea556f106389864c4a303",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "0e05f79ac3445764a10fe68dce6931cfb25452b6af3cc5ba1bab834fca62b157",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.json",
+      "sha256": "3718e466523df17175d5955f6d53cbdc503c43f48a85de9c37c678e8f5a68811",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.npz",
+      "sha256": "8b11ce883376a8f188fb1c88bcdee006cbabeb0b11459f654dc31582731ae47f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.json",
+      "sha256": "85f37af44064ef44c26b93188cfe02465a6f1dd6da7083a19ec6a3593e4d7cab",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.npz",
+      "sha256": "77798010633d7420919eedffa929068a03beb2f39fc8d653310fa9fc48c164bb",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.json",
+      "sha256": "145dc2ca7a417f8ef4409b2e0d98963f5dc7e7febc17d17cfe59f2963f77d030",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.npz",
+      "sha256": "17ff73dbc21ec825144243c0b912a1246d8b34b99e6357c67c23e1082c0a9723",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "ab531425477a3f5b51503c9fec283b13419f20a384667dd2e06563a4c8782bd5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "15dbc8fe55ffbab287eb42699c9ec4d5f1937724af0edc16b15c3e38ab719ac6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "4b40ae0228ba2760bbbd61788b07261eebb0d4cc70b6aa9641072aa57d90a768",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "2de27223b7ca41d9124899fb6d8fbbe7c67a4d0e31566ff309c0efb599e14f91",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.json",
+      "sha256": "aabafe0ec3ceb778e39a6a64d3abc8b0360ef2892716753b3a68866ab7f277f5",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.npz",
+      "sha256": "f1a6f2e63f2cddb544ec57ce7d0208266c1a6e7b3c666cdad46ae264829c328d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "c5c1d424430f24993490f2d1b021c5a16ee366c7c9219469d67f025affab0ded",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "d3b1f8ded2ae3e273ff28fcf4681a6b5733bc0612fdc274fe119bce512872bca",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "261e87dc5ed1c51703a31f74c0fa58557f8cbad61b9bde1cf7bd7a7f39bc64a0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "1b1e3d46eb84828b776138c1037b9c8749ea4402d14caf8ebbe8515c37fa32f1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.json",
+      "sha256": "cb3147c85c235f96b567c9c50ca7ee26ddd9bafa7911c940f911bc2c7e79c826",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.npz",
+      "sha256": "1f24dbf3adaf90d700f775d3da5cc3ec6f98315b74b5316539e995a041712e56",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "2cb7fc7dfb76da58645c2172dfbe4a1af6bd94e03c8e6362bca1f6b3bf5416c0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "7dd69ee6236887616fb2f9312d1a6ee7148d007db00e02e88a4349fa23ee20a2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "c636bb50a4b303a01bc2dfb5885173982e33eeb512358250155ebfd05259c003",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "30031d63cb822a97bf42a89c489939f873cd2a49d667c63ad5517ec61b9e2f98",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.json",
+      "sha256": "d4fe1c8d9ed54e657a39826616193752f16336f055a2fd2dbc08152a25584ddf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.npz",
+      "sha256": "8b38fecf3b2337d22d06682272489cbbd0924147e2e3087d8e2fb28172ed6cf3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "4fdd7a38dcefaa4c93f9ba3d95005954f87329482d4393f3530027dc6b6fd199",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "f4a0f3d1558df7842651bbcb43f89099acb8c7222137d090f0b29ee9e8b7bbf9",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "230671efab6f7d9897604b1abfafe9bc9f652fb9ee28e271da996da3d70a919b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "ce24692eb15b691cca9a9e4cf67581cbe2c9a7a901a3c72e02bec5e115710f95",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.json",
+      "sha256": "cf1beeb35d993a71e6eff44024461603a2dc15c24ffeac9e3e4254c46ad889a6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.npz",
+      "sha256": "629bfedacdc2015652345d3a87b9803d1501b48a8275e3d0ebd2256a9061ed4d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.json",
+      "sha256": "8c164eee4d9fc86b32709e807d14cdda453f2916e21d0139a6d045af01819757",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.npz",
+      "sha256": "15572ab7f82a63f98f0623c70478b7d7660b9bb11fad28a8f44c8b29b7f8f82e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.json",
+      "sha256": "610e3fb4e671234ead32f379e920da399e3bae0f9d131172cd138f517dd1218d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.npz",
+      "sha256": "d7d5b173a2c2256b14838fe453747fe0a14e74da4f165973e9593d2aa5eccde2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "113f94b051268bf2f94b3c3f302ac3892efc1d9143b40d8d8a43333c106ee020",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "2caa586e0bfb8cd41d33c71c15d0e3cade4e232183563b3c218468bd68035484",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.json",
+      "sha256": "45cc7b98d4e736d1206f0ac9db25715cca354c73751beb3919e65eda119bb237",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.npz",
+      "sha256": "917f2473ee596e98c7aab082ae84b6faf7a17997552fd6716f460883e284aa48",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.json",
+      "sha256": "74ac8944cb6b187cb92a29920f363da2a6465ca0a9dee03489c672d42b4440f6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.npz",
+      "sha256": "84b95a133d903f2456403794f735aedb68d91a028c3b22b9e42edbf11c8755b2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.json",
+      "sha256": "775279407d036a9787cdbaef99ec5575befd51195a868290bb454952ae7d3017",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.npz",
+      "sha256": "64096d0b65341330456507800afc5819f1d7aa82a0eaabac75099384b1764f06",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "f98d1326d22e3bcc0b673bf051c1b475da8702c92dffdda21570a6f8e5fa7cc6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "e712a1a8f65df05cb2e104f4f0ca59acc7f64a458f64fb636883e3dd7f8ef582",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "ce446af163d0a2cb4f9e3b74b27a364f4f371dd849abf3034f30f3b884a83e56",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "8460e9ddedb2c554076ae51c7dafa3c4d4725f482c613ac0baa8ace772bedf32",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.json",
+      "sha256": "d006cb22f88ec3a2f1487e5df630a71aeaed1a18150447aa158528cd3d00dc57",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.npz",
+      "sha256": "1f835b2688cc97025b69cdb56c7b890aafd6ba0ab60e087831b2bf409a31d13d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "056f77e52365304da6ab66d78a494a9adabd839a65fe95f0f36197b964ebe6b4",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "22ebb75c50496c3a085753182383ce6a248cdfe46dce6f94532e45fe687a86a1",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.json",
+      "sha256": "2b154fe37a29c1fa3813e0c78fe783c4106af5cedc06a0232e3fed764d21ea3b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.npz",
+      "sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "6251cb05272471fa0b92d19c65b561492b99df61f19a6c93d5877febe62dccf0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "a1ffb470914a0d57bf509ffe3fc24a3d03a034642788e9152d6742d6d8470f7a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.json",
+      "sha256": "1de390085ddb063d00c2f7af2f493e6d7bd3be75a143269b2bb2c4d0f145f5ed",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.npz",
+      "sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "98e2a5585e18c3ea7bb9c6ed8252881a003b6845e2845c9e42f76ee6d17157fe",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "7f4a3e29afc44b59652a5aacb570e009c9cfa6ab07fac297f2b5563adc45af39",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.json",
+      "sha256": "99366f56f200e19be74592b04b6f468b169b45126fbf227da035d3d44f09f7dc",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.npz",
+      "sha256": "c23c6350d502975de1edf9f90dfceeb22ac02b3dccd88fad29ff3e53abdfa17a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.json",
+      "sha256": "76c62d5c538529e5689ea58305b6b566092803dff124c45f1d30df65e037a5fe",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.npz",
+      "sha256": "be44044f47e2f6045d1f6924df14f62d1e4495a878587bb3c55de646b1e66e99",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.json",
+      "sha256": "3ac679be7f75f295a6d15e01f82f80a11a254740c2cbc7d5fc1143c280bb265c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.npz",
+      "sha256": "8df83880947b928fe30ea17e8161bf563d21c2465158f7277fdb235c45b18ccd",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "54cb784f0a2ee02fc3db64319cdf2a5022b7ea171384b7a32250f1dd5728792c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "f8d27b65dccb32fa3562b42fac7272abe36531040b62aec0be1c8d32efc72cba",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.json",
+      "sha256": "192bbecd7fb8c80c4726bb19a5604969a706c65c09a44c859376cc2c0791982e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.npz",
+      "sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.json",
+      "sha256": "e7bf607b54804339b08c56b5a5a7c637b6fec01c36e1dbb64bc2af928c939b51",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.npz",
+      "sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.json",
+      "sha256": "3b622961e32819448659da1b474dfd589034f6398375e0a248662f5da0a4412d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.npz",
+      "sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "5895ff65014c1aa0e9015045be8ec08381a1fb14e043f4d8de6e2f7d670d93f8",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "030c4a39a895021a1dfd12e0cb59d6fc236c5ccb9192e456f8a9ee00f58433bd",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.json",
+      "sha256": "81fdeb00508cb36b5f24b2e4c506edfdeb096bbafed91ca9d289297823a83673",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.npz",
+      "sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "aea8311d630386d61f3792476a20f3f61c8fb41ca9a7d98a245246e1cc503bd6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "1c7fb513b314c29155cee27927ec0fe96b8a8c920da84099b8f48d629f9818b6",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.json",
+      "sha256": "cba2344386da2c2016ab7881f1a6a52c4adc38a1c6d1c0eff17932d644766ba0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.npz",
+      "sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "68c41341c0141d7fdfad1c73bf5b365c6547f99fbbc6304c6bd0b4877da8dda2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "f04b717e03502c07b10ee39d1512ddc775f309ce4acf906d9b3aa793c88b33c7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.json",
+      "sha256": "c7a06366c08cf6e9dd24c378d9c8526089d48f0c0bc6645803ad4ccae58f370e",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.npz",
+      "sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "57da24284c9ad85b51bb4e350685dd29c9669ca7cd2951c568f6cc7ef4df8eff",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "896ec6e88c17cdfcb2b15cb0401167525b3f8b989fd35e9757059a9f31b50d1a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.json",
+      "sha256": "572ee4a4fcb2ee2cb071eaaedb64e24ac321e8439763f8dbe05eec6d00956c51",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.npz",
+      "sha256": "58806d177726a646f0f66e26a939a02df8929a3f181c5d9de9511392300c7d8d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.json",
+      "sha256": "f42cf3ca3cdc8ecafc1b64582551a038c6a311e406c65bc641ed2980c9806cf7",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.npz",
+      "sha256": "f2b82b33c692708634690255eab19524d7d9ab56711d2e2b75d6501e33d076ed",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.json",
+      "sha256": "5c7bfe8e4385ed605a0abc6d05a537140811e2740046f2fdf19d3e37a21ca1ac",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.npz",
+      "sha256": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.json",
+      "sha256": "7021a50d42846fbfa510e30674cf3a508078f7cb2d5f87c7722b0690f5ce8ad2",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.npz",
+      "sha256": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.json",
+      "sha256": "8e67014146a149fa144debec21ab25fef638d14b6603132c4f9551b543f8a7bd",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.npz",
+      "sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.json",
+      "sha256": "6c1739c9201d7e8a5ffda899fada6606850b4bcd759e26e0d1a648994d123d55",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.npz",
+      "sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.json",
+      "sha256": "d380d9bcfea8a63119b3f60ed7d427c4948e3b6394118e9baf1da099c2bce87c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.npz",
+      "sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json",
+      "sha256": "9715d094a09af49e01919baf6d911a22af50355545baeec2c8852635c2f58935",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz",
+      "sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json",
+      "sha256": "426252ef438d41b9b145b7a13c108d158f413831e8f6c32a6e4b605d4112d95a",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz",
+      "sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.json",
+      "sha256": "a08bb709d0dcdb038d1a584330b49411f58bcd439ad4c524bcd5c5b54fb32e6c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.npz",
+      "sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json",
+      "sha256": "a0fc3ccdc7081dbbfe188520f94df4f3f144538ee737d5f98a5eac2f80e6896d",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz",
+      "sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json",
+      "sha256": "d383cb46f5bee7ebc1ac84a51d77b995da9c9d50bb45f988eaf8bcd52b42fe01",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz",
+      "sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.json",
+      "sha256": "9853671b23e47aef34789b0872952e122bc28f19ee7363b0bbb2e261573b46ca",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.npz",
+      "sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json",
+      "sha256": "224b1dfb065c51b3ae5a37e86df241312da068dabbd0c8ce25072c689b2d1d26",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz",
+      "sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json",
+      "sha256": "fdb7cb6d59a5be1bd16f1fc620ae15890c278962b4ef5d799d1618f51125ff5b",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz",
+      "sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.json",
+      "sha256": "a5c0991880878ad5175b30f8038713c57af276ce122981f25fb5d860cebc4f24",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.npz",
+      "sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json",
+      "sha256": "c05d9c73129e61d2ce95a73a47e6d74da3a57fbfb4cbcd94cd0148e7c920ab1f",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz",
+      "sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json",
+      "sha256": "4276729bdeb279b6366e1bd9aea641e4ffaf6b479996b91af027d0e74394cb68",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz",
+      "sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.json",
+      "sha256": "b2cac41e115f43a06fbf8c20fc8683dff58d46d853d1ed230fd7a6bfbc8f5b44",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.npz",
+      "sha256": "8311c34e41a9d32be12dc2550961bbeaf5ba3a439115e28505c6823b887f9863",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.json",
+      "sha256": "9b633b474b3d83f10cebee3f209b5d62792dfd948687dbe58affd9f0887536a0",
+      "tracked": true
+    },
+    {
+      "byte_identical_to_head": true,
+      "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.npz",
+      "sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+      "tracked": true
+    }
+  ],
+  "disallowed_dirty_paths": [],
+  "formal_source_audit_sha256": "6781bf9ea627dee56e01875c8d61bd44918b367340854c176ec5492395e79b49",
+  "legacy_dirty_paths": [
+    " M artifacts/results/current/oracle_diversity/context_development/grid_verdict.json",
+    " M artifacts/results/current/oracle_diversity/context_freeze/attempt_ledger.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/environment_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/grid_verdict.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/qualification_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/qualification/stage_summary.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/environment_manifest.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/qualification_shortlist.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/scout_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/scout_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/context_freeze/grid_r002/scout/stage_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_family_followup_r008_full18/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r001/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r002/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r003/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r004/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r005/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r006/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/buffer_pressure_pilot_r007_screen/family_assessment.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r001/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/deadline_switch_pilot_r002/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity/diagnostics/oracle_r008_mechanism_probe.py",
+    "?? artifacts/results/current/oracle_diversity_round2/preflight_round2_preflight/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round2/preflight_round2_preflight/formal_source_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round2/preflight_round2_preflight/preflight_runtime_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round2/preflight_round2_preflight/protocol_freeze.json",
+    "?? artifacts/results/current/oracle_diversity_round2/preflight_round2_preflight/seed_registry.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/assessments.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/buffer_branch_freeze.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/preliminary_context_freeze.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_truth/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_truth/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_truth/matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_truth/runtime_environment.json",
+    "?? artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_truth/truth_launch_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/formal_source_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/preflight_runtime_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/protocol_freeze.json",
+    "?? artifacts/results/current/oracle_diversity_round3/development_round3_preflight/seed_registry.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/recovery_scripts/oracle_round2_full15_family_scan.py",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/recovery_scripts/oracle_round3_full_breakpoint_mechanism_scan.py",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/recovery_scripts/oracle_round3_stage_a_assessment_recovery.py",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/recovery_scripts/oracle_round4_candidate_probe.py",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_assess/assessments.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_assess/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_assess/recovery_evidence/assessment_recovery_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_assess/stage_a_verdict.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_truth/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_truth/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_truth/matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_truth/runtime_environment.json",
+    "?? artifacts/results/current/oracle_diversity_round3/context_round3_context_freeze/stage_a_truth/truth_launch_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/full_breakpoint_mechanism_scan_r001/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/full_breakpoint_mechanism_scan_r001/full_breakpoint_rows.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/machine_pressure_pilot_r001/machine_pressure_pilot_r001.py",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/round4_rounded_candidate_probe.py",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/diagnostic_assessments.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/diagnostic_design.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/diagnostic_matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/transport_pressure_pilot_r001/transport_pressure_pilot_r001.py",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/round2_full15_family_scan_r001/diagnostic_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/round4_candidate_probe_r001.json",
+    "?? artifacts/results/current/oracle_diversity_round3/diagnostics/round4_rounded_candidate_probe_r001.json",
+    "?? artifacts/results/current/oracle_diversity_round4/development_round4_preflight/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round4/development_round4_preflight/formal_source_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round4/development_round4_preflight/preflight_runtime_audit.json",
+    "?? artifacts/results/current/oracle_diversity_round4/development_round4_preflight/protocol_freeze.json",
+    "?? artifacts/results/current/oracle_diversity_round4/development_round4_preflight/seed_registry.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_assess/assessments.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_assess/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_assess/stage_a_verdict.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_truth/command_manifest.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_truth/events.jsonl",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_truth/matrix_summary.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_truth/runtime_environment.json",
+    "?? artifacts/results/current/oracle_diversity_round4/context_round4_context_freeze/stage_a_truth/truth_launch_audit.json"
+  ],
+  "legacy_dirty_state_sha256": "968b1ab6dcffc76f50265877030cbe35e7e34db7b4edecbacfc8955551ac809d",
+  "schema_version": "oracle-round5-formal-source-audit-v1",
+  "source_commit": "bd85bd34945a9552932b73e05c12c855ffeddf58",
+  "tracked_at_head": true,
+  "round5_dirty_paths_at_check": []
+}

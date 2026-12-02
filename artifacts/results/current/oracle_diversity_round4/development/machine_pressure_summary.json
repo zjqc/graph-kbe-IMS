@@ -1,0 +1,462 @@
+{
+  "confirmation_truth_used": false,
+  "diagnostic_assessments_sha256": "996ebd6ef59205a0b819353af24f7d037fb9c8f62a2dc44aacd721ea6ac1e9e4",
+  "diagnostic_design_sha256": "958954a3080ff9b42c3f6298e60d6686afbe78d5b48d1d0007721d63c9cbe436",
+  "diagnostic_matrix_summary_sha256": "81a2eb581cc4abe9065874ad185dadc17a6f30885181dc7091addeee52290a0a",
+  "diagnostic_summary_sha256": "daa0cc46ae58b81738bdfed139ee34cbdb837c94710f9f47f274bd0a11899886",
+  "formal_grid_evidence": false,
+  "manuscript_replacement_authorized": false,
+  "next_step_rule": "Freeze one machine cell and two deadlines only if at least two adjacent factor cells qualify; otherwise redesign the physical machine axis before any confirmation truth.",
+  "per_cell": [
+    {
+      "assessment_count": 532,
+      "best_machine_pair": {
+        "contexts": [
+          {
+            "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00228",
+            "baseline_success": 0.34375,
+            "due_shift_min": -24.257492065429688,
+            "eligible": true,
+            "gate_slack_min": 0.24375,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.625,
+            "pooled_family_scores": {
+              "buffer": 0.375,
+              "machine": 1.0,
+              "transport": 0.34375
+            },
+            "pooled_family_uplift": 0.65625,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "bdb7dc957b22fc7a4d71b0a9ee79a036b92ac915ba1709fd6bb9668f97f71459",
+            "split_baseline_success": [
+              0.34375,
+              0.34375
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.5625,
+              0.625
+            ],
+            "split_family_uplifts": [
+              0.65625,
+              0.65625
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          },
+          {
+            "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00386",
+            "baseline_success": 0.671875,
+            "due_shift_min": -16.131457328796387,
+            "eligible": true,
+            "gate_slack_min": 0.22812500000000002,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.28125,
+            "pooled_family_scores": {
+              "buffer": 0.71875,
+              "machine": 1.0,
+              "transport": 0.71875
+            },
+            "pooled_family_uplift": 0.328125,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "bdb7dc957b22fc7a4d71b0a9ee79a036b92ac915ba1709fd6bb9668f97f71459",
+            "split_baseline_success": [
+              0.6875,
+              0.65625
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.25,
+              0.25
+            ],
+            "split_family_uplifts": [
+              0.3125,
+              0.34375
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          }
+        ],
+        "deadline_separation_min": 8.1260347366333,
+        "selection_score": [
+          0.22812500000000002,
+          0.28125,
+          0.328125,
+          8.1260347366333,
+          24.257492065429688
+        ]
+      },
+      "demand_multiplier": 1.0,
+      "eligible_count": 358,
+      "eligible_family_counts": {
+        "machine": 358
+      },
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6"
+    },
+    {
+      "assessment_count": 629,
+      "best_machine_pair": {
+        "contexts": [
+          {
+            "analysis_context_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00207",
+            "baseline_success": 0.25,
+            "due_shift_min": -1.1801862120628357,
+            "eligible": true,
+            "gate_slack_min": 0.15,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.671875,
+            "pooled_family_scores": {
+              "buffer": 0.328125,
+              "machine": 1.0,
+              "transport": 0.3125
+            },
+            "pooled_family_uplift": 0.75,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "5efcbe7c134f44d14c94a07fe41b75ea8764d3b753461bafc24fdbfa96b7ea30",
+            "split_baseline_success": [
+              0.25,
+              0.25
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.65625,
+              0.5625
+            ],
+            "split_family_uplifts": [
+              0.75,
+              0.75
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          },
+          {
+            "analysis_context_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00422",
+            "baseline_success": 0.734375,
+            "due_shift_min": 7.082820892333984,
+            "eligible": true,
+            "gate_slack_min": 0.16562500000000002,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.28125,
+            "pooled_family_scores": {
+              "buffer": 0.71875,
+              "machine": 1.0,
+              "transport": 0.609375
+            },
+            "pooled_family_uplift": 0.265625,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "5efcbe7c134f44d14c94a07fe41b75ea8764d3b753461bafc24fdbfa96b7ea30",
+            "split_baseline_success": [
+              0.6875,
+              0.78125
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.25,
+              0.25
+            ],
+            "split_family_uplifts": [
+              0.3125,
+              0.21875
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          }
+        ],
+        "deadline_separation_min": 8.26300710439682,
+        "selection_score": [
+          0.15,
+          0.28125,
+          0.265625,
+          8.26300710439682,
+          1.1801862120628357
+        ]
+      },
+      "demand_multiplier": 1.0,
+      "eligible_count": 438,
+      "eligible_family_counts": {
+        "machine": 438
+      },
+      "g_process_time_multiplier": 1.15,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6"
+    },
+    {
+      "assessment_count": 767,
+      "best_machine_pair": {
+        "contexts": [
+          {
+            "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00227",
+            "baseline_success": 0.3125,
+            "due_shift_min": 8.070829391479492,
+            "eligible": true,
+            "gate_slack_min": 0.2125,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.71875,
+            "pooled_family_scores": {
+              "buffer": 0.28125,
+              "machine": 1.0,
+              "transport": 0.234375
+            },
+            "pooled_family_uplift": 0.6875,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "aec01359aa88021822148556dcebd3998ec9a21f98f262d360b5ae56b9321238",
+            "split_baseline_success": [
+              0.3125,
+              0.3125
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.625,
+              0.6875
+            ],
+            "split_family_uplifts": [
+              0.6875,
+              0.6875
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          },
+          {
+            "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00469",
+            "baseline_success": 0.65625,
+            "due_shift_min": 16.19331455230713,
+            "eligible": true,
+            "gate_slack_min": 0.19999999999999996,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.34375,
+            "pooled_family_scores": {
+              "buffer": 0.65625,
+              "machine": 1.0,
+              "transport": 0.5625
+            },
+            "pooled_family_uplift": 0.34375,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "aec01359aa88021822148556dcebd3998ec9a21f98f262d360b5ae56b9321238",
+            "split_baseline_success": [
+              0.75,
+              0.5625
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.3125,
+              0.34375
+            ],
+            "split_family_uplifts": [
+              0.25,
+              0.4375
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          }
+        ],
+        "deadline_separation_min": 8.122485160827637,
+        "selection_score": [
+          0.19999999999999996,
+          0.34375,
+          0.34375,
+          8.122485160827637,
+          -8.070829391479492
+        ]
+      },
+      "demand_multiplier": 1.15,
+      "eligible_count": 580,
+      "eligible_family_counts": {
+        "machine": 580
+      },
+      "g_process_time_multiplier": 1.0,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6"
+    },
+    {
+      "assessment_count": 1028,
+      "best_machine_pair": {
+        "contexts": [
+          {
+            "analysis_context_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00332",
+            "baseline_success": 0.3125,
+            "due_shift_min": 43.22732734680176,
+            "eligible": true,
+            "gate_slack_min": 0.2,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.625,
+            "pooled_family_scores": {
+              "buffer": 0.375,
+              "machine": 1.0,
+              "transport": 0.265625
+            },
+            "pooled_family_uplift": 0.6875,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "04229165310c509e4c90ffbc23617a144f6770f4bef8c316cb1ceab8fa09a814",
+            "split_baseline_success": [
+              0.25,
+              0.375
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.65625,
+              0.59375
+            ],
+            "split_family_uplifts": [
+              0.75,
+              0.625
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          },
+          {
+            "analysis_context_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__breakpoint_00624",
+            "baseline_success": 0.625,
+            "due_shift_min": 51.29987144470215,
+            "eligible": true,
+            "gate_slack_min": 0.19875,
+            "oracle_mechanism_family": "machine",
+            "physical_cell_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+            "pooled_family_best_action_id": "g_machine_plus_1",
+            "pooled_family_margin": 0.34375,
+            "pooled_family_scores": {
+              "buffer": 0.65625,
+              "machine": 1.0,
+              "transport": 0.53125
+            },
+            "pooled_family_uplift": 0.375,
+            "practical_oracle_action_ids": [
+              "g_machine_plus_1"
+            ],
+            "practical_reporting_action_id": "g_machine_plus_1",
+            "raw_exact_oracle_action_id": "g_machine_plus_1",
+            "rejection_reasons": [],
+            "seed_vector_sha256": "04229165310c509e4c90ffbc23617a144f6770f4bef8c316cb1ceab8fa09a814",
+            "split_baseline_success": [
+              0.53125,
+              0.71875
+            ],
+            "split_family_best_action_ids": [
+              "g_machine_plus_1",
+              "g_machine_plus_1"
+            ],
+            "split_family_margins": [
+              0.375,
+              0.21875
+            ],
+            "split_family_uplifts": [
+              0.46875,
+              0.28125
+            ],
+            "split_oracle_mechanism_families": [
+              "machine",
+              "machine"
+            ]
+          }
+        ],
+        "deadline_separation_min": 8.07254409790039,
+        "selection_score": [
+          0.19875,
+          0.34375,
+          0.375,
+          8.07254409790039,
+          -43.22732734680176
+        ]
+      },
+      "demand_multiplier": 1.15,
+      "eligible_count": 766,
+      "eligible_family_counts": {
+        "machine": 766
+      },
+      "g_process_time_multiplier": 1.15,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6"
+    }
+  ],
+  "qualifying_machine_cell_count": 4,
+  "qualifying_machine_cell_ids": [
+    "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+    "machine_pressure__demand_100__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+    "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+    "machine_pressure__demand_115__gproc_115__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6"
+  ],
+  "schema_version": "oracle-round3-machine-pressure-summary-v1",
+  "scientific_result_sha256": "435a04c5067be686d713ab6ebc7556e81f8375406d4e03f7d6be18fe42a6929b",
+  "status": "complete"
+}

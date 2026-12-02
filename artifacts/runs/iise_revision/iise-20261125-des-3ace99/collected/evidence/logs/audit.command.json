@@ -1,0 +1,18 @@
+{
+    "executable":  "C:\\Users\\dell\\.conda\\envs\\ADGenv\\python.exe",
+    "arguments":  [
+                      "-m",
+                      "scripts.iise_revision_audit_transfer",
+                      "--design",
+                      "configs/iise_revision_transfer.json",
+                      "--run",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-des-3ace99",
+                      "--proposal-run",
+                      "C:/Users/dell/makespan-doob-h-remote/iise-20261125-xfer-c6c72177",
+                      "--output",
+                      "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-des-3ace99/audit"
+                  ],
+    "working_directory":  "C:\\Users\\dell\\makespan-doob-h-remote\\iise-20261125-des-3ace99\\workspace",
+    "start_utc":  "2026-11-25T14:48:03.9726080Z",
+    "job_file_sha256":  "fb8437a606455d348c5bc55ceb9d263357c90b16dd50b2defdc75994d5d70c57"
+}

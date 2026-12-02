@@ -1,0 +1,9 @@
+{
+  "command": {
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "source_commit": "e7227eb661fdd8d2ee3611a43fb844a3a674b595",
+    "stage": "preflight-round5"
+  },
+  "command_manifest_sha256": "73fdd61fe2e02a5c4381c374d2d7ea9a0d2612f1ec33e61211d3e8923ef4aaf8",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

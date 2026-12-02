@@ -1,0 +1,212 @@
+{
+  "schema_version": "oracle-round3-development-context-freeze-v1",
+  "status": "frozen_from_round2_development_before_round3_truth",
+  "selection_rule": {
+    "method_blind": true,
+    "outcome_use": "round2_development_only",
+    "score_order": [
+      "lexicographically_maximize_sorted_gate_slack_min",
+      "lexicographically_maximize_sorted_pooled_family_margin",
+      "lexicographically_maximize_sorted_pooled_family_uplift",
+      "deterministic_context_ids"
+    ],
+    "required_family_ids": [
+      "machine",
+      "transport"
+    ],
+    "optional_family_ids": [
+      "buffer"
+    ],
+    "buffer_quota_required": false,
+    "buffer_monotonicity_required": false,
+    "minimum_distinct_practical_reporting_action_count": 3,
+    "maximum_practical_reporting_action_frequency": 4,
+    "minimum_same_trace_practical_action_switch_count": 2
+  },
+  "round2_development_lineage": {
+    "matrix_summary_path": "artifacts/results/current/oracle_diversity_round3/development/round2_stage_a_matrix_summary.json",
+    "matrix_summary_file_sha256": "e538d477eea46076badd6a24090dbfdb9c312a78f142ff28c722313c7774ca6c",
+    "matrix_scientific_result_sha256": "4994beaf6854f0bafbe71b2ebc708b974b2316bdf8412b8131ff0e5830a3e83f",
+    "assessment_path": "artifacts/results/current/oracle_diversity_round2/context_freeze/stage_a_assess/assessments.json",
+    "assessment_file_sha256": "70bb6c7009681e62d1247adecf84ac31b7cdf8247ed2ef47278469bafe1a0a0d",
+    "assessment_archive_path": "artifacts/results/current/oracle_diversity_round3/development/round2_stage_a_assessments.json.gz",
+    "assessment_archive_file_sha256": "d722f732d645729f924765dc2041066c75532464c0c1e25b94619d50f5fe1301",
+    "assessment_uncompressed_bytes": 89753364,
+    "assessment_identity_sha256": "b7cfe0f410ec7eefb3af165ae0454ad06df97d21ddb59dc8b5bc2212aebe3c2a",
+    "assessment_count": 12361,
+    "paired_seed_count_per_action_cell": 128,
+    "confirmation_role": false
+  },
+  "selected_contexts": [
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000120452530",
+      "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+      "due_shift_min": -120.45253,
+      "oracle_mechanism_family": "buffer",
+      "raw_exact_oracle_action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+      "practical_oracle_action_ids": [
+        "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_1_and_d_output_buffer_plus_2"
+      ],
+      "practical_reporting_action_id": "g_input_buffer_plus_1_and_d_output_buffer_plus_1",
+      "baseline_success": 0.1171875,
+      "pooled_family_uplift": 0.1015625,
+      "pooled_family_margin": 0.0625,
+      "split_family_margins": [
+        0.03125,
+        0.046875
+      ],
+      "gate_slack_min": 0.01125
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m000112429085",
+      "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+      "due_shift_min": -112.429085,
+      "oracle_mechanism_family": "transport",
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "practical_oracle_action_ids": [
+        "agv_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "baseline_success": 0.578125,
+      "pooled_family_uplift": 0.109375,
+      "pooled_family_margin": 0.1015625,
+      "split_family_margins": [
+        0.109375,
+        0.109375
+      ],
+      "gate_slack_min": 0.059375
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000117120075",
+      "physical_cell_id": "variant2_buffer_dmean075_fixedsd1875",
+      "due_shift_min": -117.120075,
+      "oracle_mechanism_family": "buffer",
+      "raw_exact_oracle_action_id": "g_input_buffer_plus_1",
+      "practical_oracle_action_ids": [
+        "g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "g_input_buffer_plus_1",
+      "baseline_success": 0.2265625,
+      "pooled_family_uplift": 0.1171875,
+      "pooled_family_margin": 0.0859375,
+      "split_family_margins": [
+        0.078125,
+        0.09375
+      ],
+      "gate_slack_min": 0.0459375
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean075_fixedsd1875__due_m000108653824",
+      "physical_cell_id": "variant2_buffer_dmean075_fixedsd1875",
+      "due_shift_min": -108.653824,
+      "oracle_mechanism_family": "buffer",
+      "raw_exact_oracle_action_id": "g_input_buffer_plus_2",
+      "practical_oracle_action_ids": [
+        "g_input_buffer_plus_2"
+      ],
+      "practical_reporting_action_id": "g_input_buffer_plus_2",
+      "baseline_success": 0.7109375,
+      "pooled_family_uplift": 0.125,
+      "pooled_family_margin": 0.078125,
+      "split_family_margins": [
+        0.109375,
+        0.0625
+      ],
+      "gate_slack_min": 0.038125
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000031613851",
+      "physical_cell_id": "variant2_transition_tr074_tcv128",
+      "due_shift_min": -31.613851,
+      "oracle_mechanism_family": "machine",
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "baseline_success": 0.2265625,
+      "pooled_family_uplift": 0.1953125,
+      "pooled_family_margin": 0.078125,
+      "split_family_margins": [
+        0.078125,
+        0.078125
+      ],
+      "gate_slack_min": 0.038125
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv128__due_m000023246058",
+      "physical_cell_id": "variant2_transition_tr074_tcv128",
+      "due_shift_min": -23.246058,
+      "oracle_mechanism_family": "machine",
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "baseline_success": 0.6484375,
+      "pooled_family_uplift": 0.1484375,
+      "pooled_family_margin": 0.09375,
+      "split_family_margins": [
+        0.0625,
+        0.109375
+      ],
+      "gate_slack_min": 0.0425
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000030662159",
+      "physical_cell_id": "variant2_transition_tr074_tcv136",
+      "due_shift_min": -30.662159,
+      "oracle_mechanism_family": "machine",
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "baseline_success": 0.34375,
+      "pooled_family_uplift": 0.171875,
+      "pooled_family_margin": 0.0703125,
+      "split_family_margins": [
+        0.078125,
+        0.0625
+      ],
+      "gate_slack_min": 0.0303125
+    },
+    {
+      "analysis_context_id": "variant2_transition_tr074_tcv136__due_m000022659602",
+      "physical_cell_id": "variant2_transition_tr074_tcv136",
+      "due_shift_min": -22.659602,
+      "oracle_mechanism_family": "machine",
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "baseline_success": 0.6796875,
+      "pooled_family_uplift": 0.1171875,
+      "pooled_family_margin": 0.0625,
+      "split_family_margins": [
+        0.0625,
+        0.046875
+      ],
+      "gate_slack_min": 0.0225
+    }
+  ],
+  "context_set_summary": {
+    "context_count": 8,
+    "physical_cell_count": 4,
+    "family_counts": {
+      "buffer": 3,
+      "machine": 4,
+      "transport": 1
+    },
+    "distinct_raw_exact_action_count": 5,
+    "distinct_practical_reporting_action_count": 5,
+    "same_trace_practical_action_switch_count": 2,
+    "minimum_gate_slack": 0.01125
+  },
+  "proposal_fields_read": [],
+  "confirmation_evidence": false,
+  "manuscript_replacement_authorized": false,
+  "development_context_freeze_sha256": "a88ebec93c604c805124d7bb3c321320c92b735622d35470a8cf6577a8823bad"
+}

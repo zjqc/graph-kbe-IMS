@@ -1,0 +1,11 @@
+{
+  "command": {
+    "context_freeze_sha256": "aba6ba88df34fbdcc70bdf66f0b55dfed0915927fd044951cd0598b999f4db78",
+    "proposal_file_sha256": "664b567d3d876a03f4572e10219414eeeb779bc7876de37869317ccbec5e0e05",
+    "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+    "source_commit": "6d23d61d054795e5a2f8960fdaa22e4b413a998e",
+    "stage": "method-truth-round5"
+  },
+  "command_manifest_sha256": "02603e666c9850f523c3609d135ed94fcb10b039f2d146a9fa5c30b4024191c6",
+  "schema_version": "oracle-diversity-command-manifest-v1"
+}

@@ -1,0 +1,153 @@
+{
+  "analysis_context_count": 40,
+  "confirmation_truth_used": false,
+  "diagnostic_assessments_sha256": "489687ff8d735f55d69225c179eb676e159c5a8ca3e29b86579de7dc72a41544",
+  "diagnostic_design_sha256": "b55de2840d247fd3e0aa76d02a7eaa465afc6dec4b01c2e22d94380c26a1da1b",
+  "diagnostic_matrix_summary_sha256": "fe214ed62bbb9bfd095c82e6f06afd2bc59d7407be4d5420f9337c45c3c3b419",
+  "diagnostic_summary_sha256": "72968c4ea0d20863c2a7649aa5da87788c07525dad531ad7c4fb16bad7d4555b",
+  "eligible_buffer_cell_count": 0,
+  "eligible_buffer_context_count": 0,
+  "eligible_buffer_rows": [],
+  "eligible_exact_action_counts": {
+    "g_machine_plus_1": 1
+  },
+  "eligible_mechanism_family_counts": {
+    "machine": 1
+  },
+  "formal_grid_evidence": false,
+  "major_round2_protocol_frozen": false,
+  "mechanism_exact_action_eligible_count": 1,
+  "schema_version": "oracle-buffer-family-full18-summary-v1",
+  "scientific_result_sha256": "69e92f7e0b53d5f761aae8e50a4405171f212961e66b5b890fb1008904306dab",
+  "screen_center_replication": [
+    {
+      "baseline_success": 0.671875,
+      "due_shift_min": -109.0,
+      "exact_action_replicated": true,
+      "followup_oracle_action_id": "g_input_buffer_plus_3",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_d6_gate5__demand_100__gbuf_2__dbuf_1__dsd_200__gsd_050",
+      "pooled_oracle_margin": 0.0078125,
+      "pooled_oracle_uplift": 0.0859375,
+      "screen_oracle_action_id": "g_input_buffer_plus_3"
+    },
+    {
+      "baseline_success": 0.4140625,
+      "due_shift_min": -95.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_d6_gate5__demand_120__gbuf_2__dbuf_1__dsd_200__gsd_050",
+      "pooled_oracle_margin": 0.0703125,
+      "pooled_oracle_uplift": 0.2421875,
+      "screen_oracle_action_id": "g_input_buffer_plus_4"
+    },
+    {
+      "baseline_success": 0.8515625,
+      "due_shift_min": -107.0,
+      "exact_action_replicated": true,
+      "followup_oracle_action_id": "g_input_buffer_plus_1",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_d6_g6__demand_100__gbuf_2__dbuf_1__dsd_200__gsd_050",
+      "pooled_oracle_margin": 0.015625,
+      "pooled_oracle_uplift": 0.0546875,
+      "screen_oracle_action_id": "g_input_buffer_plus_1"
+    },
+    {
+      "baseline_success": 0.8203125,
+      "due_shift_min": -107.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "g_input_buffer_plus_4",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_d6_g6__demand_100__gbuf_2__dbuf_1__dsd_250__gsd_050",
+      "pooled_oracle_margin": 0.015625,
+      "pooled_oracle_uplift": 0.09375,
+      "screen_oracle_action_id": "g_input_buffer_plus_1"
+    },
+    {
+      "baseline_success": 0.078125,
+      "due_shift_min": -83.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "g_input_buffer_plus_3",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "pooled_baseline_saturation",
+        "split_oracle_instability",
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_uniform_4__demand_100__gbuf_1__dbuf_2__dsd_200__gsd_050",
+      "pooled_oracle_margin": 0.0078125,
+      "pooled_oracle_uplift": 0.921875,
+      "screen_oracle_action_id": "g_input_buffer_plus_1"
+    },
+    {
+      "baseline_success": 0.828125,
+      "due_shift_min": -66.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "g_machine_plus_1",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_uniform_4__demand_120__gbuf_2__dbuf_1__dsd_250__gsd_050",
+      "pooled_oracle_margin": 0.015625,
+      "pooled_oracle_uplift": 0.09375,
+      "screen_oracle_action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1"
+    },
+    {
+      "baseline_success": 0.5859375,
+      "due_shift_min": -109.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "g_machine_plus_1",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_uniform_5__demand_100__gbuf_2__dbuf_1__dsd_200__gsd_050",
+      "pooled_oracle_margin": 0.046875,
+      "pooled_oracle_uplift": 0.1875,
+      "screen_oracle_action_id": "g_input_buffer_plus_1"
+    },
+    {
+      "baseline_success": 0.7265625,
+      "due_shift_min": -107.0,
+      "exact_action_replicated": false,
+      "followup_oracle_action_id": "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+      "mechanism_exact_action_eligible": false,
+      "mechanism_rejection_reasons": [
+        "split_oracle_instability",
+        "pooled_oracle_margin_below_gate",
+        "split_oracle_margin_below_gate"
+      ],
+      "physical_cell_id": "screen_uniform_5__demand_100__gbuf_2__dbuf_1__dsd_250__gsd_050",
+      "pooled_oracle_margin": 0.0078125,
+      "pooled_oracle_uplift": 0.0859375,
+      "screen_oracle_action_id": "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+    }
+  ],
+  "status": "complete",
+  "structural_maximality_only_rejection_count": 0,
+  "round1_structural_maximal_eligible_count": 1
+}

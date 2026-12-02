@@ -1,0 +1,11 @@
+{
+    "host":  "DESKTOP-UFHC5RJ",
+    "strict_host_key_checking":  true,
+    "tailscale_ping":  [
+                           "pong from desktop-ufhc5rj (100.107.84.41) via DERP(hkg) in 182ms",
+                           "pong from desktop-ufhc5rj (100.107.84.41) via DERP(hkg) in 150ms",
+                           "pong from desktop-ufhc5rj (100.107.84.41) via DERP(hkg) in 153ms"
+                       ],
+    "tailscale_ping_exit":  1,
+    "verified_utc":  "2026-11-26T03:41:48.2627963Z"
+}

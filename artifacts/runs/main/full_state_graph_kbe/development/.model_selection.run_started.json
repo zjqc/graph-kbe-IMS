@@ -1,0 +1,349 @@
+{
+  "confirmation_outcomes_used": false,
+  "expected_fit_schedule": [
+    {
+      "fit_id": "oracle/G0_ENDPOINT",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "oracle/G2_KBE_1",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=0/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=0/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=0/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=1/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=1/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=1/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=2/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=2/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=2/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=3/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=3/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=3/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=4/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=4/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G0_ENDPOINT/fold=4/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=0/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=0/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=0/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=1/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=1/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=1/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=2/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=2/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=2/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=3/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=3/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=3/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=4/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=4/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G1_KBE_01/fold=4/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=0/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=0/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=0/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=1/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=1/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=1/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=2/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=2/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=2/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=3/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=3/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=3/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=4/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=4/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "cv/G2_KBE_1/fold=4/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "ridge/oof/fold=0",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "ridge/oof/fold=1",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "ridge/oof/fold=2",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "ridge/oof/fold=3",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "ridge/oof/fold=4",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "ridge/full",
+      "kind": "ridge"
+    },
+    {
+      "fit_id": "final/selected/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "final/selected/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "final/selected/seed=2026109003",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "final/endpoint/seed=2026109001",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "final/endpoint/seed=2026109002",
+      "kind": "neural"
+    },
+    {
+      "fit_id": "final/endpoint/seed=2026109003",
+      "kind": "neural"
+    }
+  ],
+  "expected_fit_schedule_sha256": "2fb0aaf99f20c51bfb9d14ca5c3c49350ea49255c99b9ea56b48f1cc4ec1ed03",
+  "ledger_started_at_utc": "2026-07-16T03:22:22.756684Z",
+  "ledger_started_perf_counter_ns": 2407302549510600,
+  "measurement_scope": "post-ledger dataset verification, load, and scientific computation through pre-publication runtime finalization",
+  "process_id": 22184,
+  "run_identity": {
+    "activation_preflight_sha256": "3cab3cbc96999a29cf446b9ab8741b97cddb1ac9c6b0b070208083bf38113a27",
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "device": "cuda:0",
+    "expected_fit_schedule_sha256": "2fb0aaf99f20c51bfb9d14ca5c3c49350ea49255c99b9ea56b48f1cc4ec1ed03",
+    "generator_source_commit": "e18338807abb751170547f179b38a0685229e75d",
+    "protocol_sha256": "e6fa6e17155a6c3efa250849391f95df16d58cc66753cf991c2b6278e843bd12",
+    "raw_freeze_sha256": "ed4c7a49fa065bc2a1eb1a7b7ba81e7b005303dbe2e7c1f1ff51ba0a248956ac",
+    "runtime_comparability_key_sha256": "0599a7e31d82fec0edad77943f61a01808709b139269719013ecf0a5de4dca5e",
+    "runtime_identity_sha256": "f38a70c61e150fca23930d7f1270ad427b927c1f1dfb4b6d1f61cc5c111192e2",
+    "source_commit": "2509bd992ee2699bc775da59b9c2cc4b7b0dc9e9",
+    "stage": "G3r2",
+    "target_directory": "<DRIVE>\\<DATA>\\runs\\main\\full_state_graph_kbe\\development\\model_selection",
+    "training_data_provenance_sha256": "8b9d54d87cb19a8c94819935e14917a67e0faa65b37eae7458c47f945753ae59"
+  },
+  "run_identity_sha256": "65f208f68c3ac96fcd798029dd6da570354a44b20678ff5e92e922b66bd9c3f9",
+  "runtime_comparability": {
+    "dataset_manifest_sha256": "3b4f64741b98edc3ffdf4b31bd0d902f1e824c363156fd3ef3646d8631f2c274",
+    "dataset_sha256": "2d38052c3dc90858f8a88eb3fe5de45caa6c19cc6e7ec18cd17ef1bbfa3e6b13",
+    "expected_fit_schedule_sha256": "2fb0aaf99f20c51bfb9d14ca5c3c49350ea49255c99b9ea56b48f1cc4ec1ed03",
+    "measurement_schema": "graph_kbe_runtime_evidence_v2",
+    "protocol_sha256": "e6fa6e17155a6c3efa250849391f95df16d58cc66753cf991c2b6278e843bd12",
+    "runtime_comparability_key_sha256": "2321786d8ebe12af3c53bf2ab2b1b4c2b9ec0a5db6baeef9095ca304c9aadef8",
+    "runtime_identity_sha256": "f38a70c61e150fca23930d7f1270ad427b927c1f1dfb4b6d1f61cc5c111192e2",
+    "schema": "graph_kbe_runtime_comparability_v1"
+  },
+  "runtime_evidence_schema": "graph_kbe_runtime_evidence_v2",
+  "runtime_identity": {
+    "cuda": {
+      "available": true,
+      "compute_capability": [
+        12,
+        0
+      ],
+      "cudnn_version": 91002,
+      "device_name": "NVIDIA RTX PRO 2000 Blackwell",
+      "device_uuid": "<GPU-UUID>",
+      "driver_version": "582.08",
+      "logical_index": 0,
+      "nvidia_smi_device_name": "NVIDIA RTX PRO 2000 Blackwell",
+      "physical_index": 0,
+      "requested_device": "cuda:0",
+      "torch_cuda_build_version": "12.8",
+      "torch_device_uuid": "<DEVICE-UUID>",
+      "total_memory_bytes": 17102864384
+    },
+    "determinism": {
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms_enabled": true,
+      "deterministic_debug_mode": 2,
+      "float32_matmul_precision": "highest"
+    },
+    "host": {
+      "hostname": "<HOST>",
+      "logical_cpu_count": 56,
+      "machine": "AMD64",
+      "physical_cpu_count": 28,
+      "platform": "Windows-10-10.0.26200-SP0",
+      "processor": "Intel64 Family 6 Model 143 Stepping 8, GenuineIntel",
+      "ram_total_bytes": 136633843712,
+      "release": "10",
+      "system": "Windows"
+    },
+    "packages": {
+      "numpy": "2.2.5",
+      "torch": "2.10.0+cu128"
+    },
+    "python": {
+      "architecture_bits": 64,
+      "executable": "<DRIVE>\\Users\\user\\.conda\\envs\\ADGenv\\python.exe",
+      "implementation": "CPython",
+      "version": "3.10.20"
+    },
+    "schema": "graph_kbe_runtime_identity_v1",
+    "threads": {
+      "environment": {
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "CUDA_LAUNCH_BLOCKING": null,
+        "CUDA_VISIBLE_DEVICES": null,
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "NVIDIA_TF32_OVERRIDE": null,
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTORCH_CUDA_ALLOC_CONF": null,
+        "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE": null
+      },
+      "torch_num_interop_threads": 1,
+      "torch_num_threads": 8
+    }
+  },
+  "runtime_identity_sha256": "f38a70c61e150fca23930d7f1270ad427b927c1f1dfb4b6d1f61cc5c111192e2",
+  "schema": "graph_kbe_development_run_start_v2",
+  "stage": "G3r2",
+  "status": "formal_G3r2_started_no_rerun_same_identity",
+  "target_directory": "<DRIVE>\\<DATA>\\runs\\main\\full_state_graph_kbe\\development\\model_selection",
+  "terminal_ledger": ".model_selection.run_terminal.json",
+  "terminal_manifest": "sha256_manifest.json"
+}

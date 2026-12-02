@@ -1,0 +1,458 @@
+{
+  "context_development_sha256": "2a5a021babf8ddeee10e3ac728658e103affd0ced77d4aa658ce7e2d0633c508",
+  "context_set_summary": {
+    "buffer_monotonicity_required": false,
+    "context_count": 8,
+    "family_counts": {
+      "buffer": 2,
+      "machine": 2,
+      "transport": 4
+    },
+    "physical_cell_count": 4,
+    "same_exact_buffer_id_required": false,
+    "same_trace_practical_action_switch_quota_required": false
+  },
+  "development_context_freeze_sha256": "a251112eb91c505a30f0735647e9365013409e1ad5758918d29cc133e3eec85f",
+  "development_evidence_claims": {
+    "raw_tree_sha256_after": "bfa7127663a4a644ed27331bd0bd710d401297b729253d63f863a3bb2b1fa020",
+    "raw_tree_sha256_before": "bfa7127663a4a644ed27331bd0bd710d401297b729253d63f863a3bb2b1fa020",
+    "raw_tree_unchanged": true,
+    "rounded_selection_additional_truth_simulation_count": 0,
+    "round4_formal_truth_simulation_count": 0
+  },
+  "development_evidence_lineage": {
+    "development_package_builder_file_sha256": "8451c87e7fde2fa6f6c7f9792b9bdf2be4d9cab4964e682768aeb59d314ce2ee",
+    "development_package_builder_path": "artifacts/results/current/oracle_diversity_round4/development/build_round4_development_package.py",
+    "machine_pressure_assessment_archive": {
+      "archive_file_sha256": "f2f57fb14ead1ad0c93ba481d97d401571af9232a557e646e0d998c026316b21",
+      "uncompressed_file_sha256": "4bd40d414e558241b06b84efc354abeccec9b8bc98d5897321ceb6e581b8eda1",
+      "uncompressed_bytes": 4631758,
+      "assessment_identity_sha256": "996ebd6ef59205a0b819353af24f7d037fb9c8f62a2dc44aacd721ea6ac1e9e4",
+      "assessment_count": 2956
+    },
+    "machine_pressure_assessments_file_sha256": "f2f57fb14ead1ad0c93ba481d97d401571af9232a557e646e0d998c026316b21",
+    "machine_pressure_assessments_path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_assessments.json.gz",
+    "machine_pressure_design_file_sha256": "a3c620a9a13d0f0587d5388dddb643d353dbedac15850d37d26fba25b1d61380",
+    "machine_pressure_design_path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_design.json",
+    "machine_pressure_design_sha256": "8be37a0f2929887006caea1e4984141e906acee48fe8ef3c2eebbe02067c832d",
+    "machine_pressure_matrix_summary_file_sha256": "76c8480743cd3eedee8f5b70280b610b56cd99d771a658db31489b3edafb54a4",
+    "machine_pressure_matrix_summary_path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_matrix_summary.json",
+    "machine_pressure_scientific_result_sha256": "435a04c5067be686d713ab6ebc7556e81f8375406d4e03f7d6be18fe42a6929b",
+    "machine_pressure_script_file_sha256": "0ad2d77932328f6a4ba4069ae717e896047f17848118722fe92af79ecb6eea45",
+    "machine_pressure_script_path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_pilot_r001.py",
+    "machine_pressure_summary_file_sha256": "0fceeb90ef170f459aa192d945b61360a6bfc0a558c7d285c69d6d88dd74b41a",
+    "machine_pressure_summary_path": "artifacts/results/current/oracle_diversity_round4/development/machine_pressure_summary.json",
+    "machine_pressure_summary_sha256": "daa0cc46ae58b81738bdfed139ee34cbdb837c94710f9f47f274bd0a11899886",
+    "rounded_candidate_probe_file_sha256": "3ae9a186c996d267ebd053f9a893963c13abe4234be74828b151775e0bbf9689",
+    "rounded_candidate_probe_path": "artifacts/results/current/oracle_diversity_round4/development/rounded_candidate_probe.json",
+    "rounded_candidate_probe_script_file_sha256": "c14ce0287d9ddc9165f8400e1fa364f900749e8643b383ff83a78079f4c090ab",
+    "rounded_candidate_probe_script_path": "artifacts/results/current/oracle_diversity_round4/development/round4_rounded_candidate_probe.py",
+    "selected_raw_vector_manifest_file_sha256": "7dcbb993b79df4980e07102ba3e5774ccca953e2f2315c4bf397a23fdada70c1",
+    "selected_raw_vector_manifest_path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vector_manifest.json",
+    "selected_raw_vector_manifest_sha256": "32eb8e3bff362864670d5ac69c93ae10618652794234853203ce359511245c97",
+    "transport_pressure_assessment_archive": {
+      "archive_file_sha256": "d5bada22afc98b4cd266ab59de9e8379b6ed6096921b51206076feeb74e9cabc",
+      "uncompressed_file_sha256": "dbfbb9f150c275a9ba1c69f99ebf59cf49d9a9e4b1b613f821c62ce0599c6b71",
+      "uncompressed_bytes": 2461604,
+      "assessment_identity_sha256": "57b575c092a96d97843a4fdcaa3c617faab730f58f3fa1e83d15b29c795e75e0",
+      "assessment_count": 1590
+    },
+    "transport_pressure_assessments_file_sha256": "d5bada22afc98b4cd266ab59de9e8379b6ed6096921b51206076feeb74e9cabc",
+    "transport_pressure_assessments_path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_assessments.json.gz",
+    "transport_pressure_design_file_sha256": "2cb6c9d118e84a9a632a8e5436822192ecc506489907fdb556415bdc2e6ef233",
+    "transport_pressure_design_path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_design.json",
+    "transport_pressure_design_sha256": "45fb36ecbba92d397d5fcc940b87dec0eac04fb81f18bbb881b0be97f34d75d9",
+    "transport_pressure_matrix_summary_file_sha256": "a5fce8eb5b749a76fc6b0c40f2af1d533cb40f9843e511443b94b00d26b3a4f7",
+    "transport_pressure_matrix_summary_path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_matrix_summary.json",
+    "transport_pressure_scientific_result_sha256": "2f5c78236f1712c8b60ac0e475f822beb326c03a373617c9dcebcd6a683958d4",
+    "transport_pressure_script_file_sha256": "e5bdedcb92d04329160fa9e1f964f1f858d97af8c1284c854f712968c12ed73e",
+    "transport_pressure_script_path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_pilot_r001.py",
+    "transport_pressure_summary_file_sha256": "9637ce7ed39dd24f262c97d68e4549bc2ab8b38c140ed0a19da53989d12e19c5",
+    "transport_pressure_summary_path": "artifacts/results/current/oracle_diversity_round4/development/transport_pressure_summary.json",
+    "transport_pressure_summary_sha256": "2908c52fec4e7375f726ad250280f463d9731b2ce0645c2600edc6b09dae7a1b",
+    "round3_assessment_recovery_audit_file_sha256": "9ea9909ffdfb451220f2d48b796b0ccb29c340533f4d612585808f71bb11dbaa",
+    "round3_assessment_recovery_audit_path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/assessment_recovery_audit.json",
+    "round3_assessment_recovery_audit_sha256": "202f3ab04bac5dd16cbb1274916561f7d21c550be7f7d856b6aa7780b31839b4",
+    "round3_stage_a_assessment_archive": {
+      "archive_file_sha256": "cc2e31fccd634ccf98940eac080471539b026e60650922ca2cb855a86bc1aab3",
+      "uncompressed_file_sha256": "27d690615abd836b7c009fc35b1c979e43af8741f4f5bfc31fdfb497e860fd07",
+      "uncompressed_bytes": 81019,
+      "assessment_identity_sha256": "dc4c17a2802d056997a6910944ae4496a810c78125d7eea37688f92d1b7f59db",
+      "assessment_count": 8
+    },
+    "round3_stage_a_assessments_file_sha256": "cc2e31fccd634ccf98940eac080471539b026e60650922ca2cb855a86bc1aab3",
+    "round3_stage_a_assessments_path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_assessments.json.gz",
+    "round3_stage_a_assessments_sha256": "dc4c17a2802d056997a6910944ae4496a810c78125d7eea37688f92d1b7f59db",
+    "round3_stage_a_matrix_scientific_result_sha256": "ffc9274932e663209b67c8754231a24689de2eda1e285e6bd28693cabe262c9f",
+    "round3_stage_a_matrix_summary_file_sha256": "b8434b49d54dfe95b573a51850328e0ed96d75ba58ab08b31608547cec4a406a",
+    "round3_stage_a_matrix_summary_path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/matrix_summary.json",
+    "round3_stage_a_verdict_file_sha256": "a3dab2b6f43af4fc416a26ac8c747c57e149835b9d93cef8b457bf50d0904bb5",
+    "round3_stage_a_verdict_path": "artifacts/results/current/oracle_diversity_round4/development/round3_no_go/stage_a_verdict.json",
+    "round3_stage_a_verdict_sha256": "b97d3175b3be4efcbcbe16d89f7a616f9956b39d93ff65351083a01e6837602b"
+  },
+  "manuscript_replacement_authorized": false,
+  "proposal_fields_read": [],
+  "schema_version": "oracle-round4-development-context-freeze-v1",
+  "selected_contexts": [
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m120",
+      "baseline_success": 0.15625,
+      "development_pair_count": 256,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -120.0,
+      "eligible": true,
+      "gate_slack_min": 0.0225,
+      "oracle_mechanism_family": "buffer",
+      "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+      "pooled_family_best_action_id": "g_input_buffer_plus_2",
+      "pooled_family_margin": 0.0625,
+      "pooled_family_scores": {
+        "buffer": 0.2578125,
+        "machine": 0.15625,
+        "transport": 0.1953125
+      },
+      "pooled_family_uplift": 0.1015625,
+      "practical_oracle_action_ids": [
+        "g_input_buffer_plus_2",
+        "g_input_buffer_plus_3",
+        "g_input_buffer_plus_2_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_2_and_d_output_buffer_plus_2",
+        "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_3_and_d_output_buffer_plus_2"
+      ],
+      "practical_reporting_action_id": "g_input_buffer_plus_2",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_input_buffer_plus_2",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "0b0cd66619088c71d9bf0796d17dd94d57940c240017b32d8ab725c10183aa1b",
+      "split_baseline_success": [
+        0.1875,
+        0.125
+      ],
+      "split_family_margins": [
+        0.046875,
+        0.0546875
+      ],
+      "split_family_uplifts": [
+        0.078125,
+        0.140625
+      ],
+      "split_oracle_mechanism_families": [
+        "buffer",
+        "buffer"
+      ]
+    },
+    {
+      "analysis_context_id": "variant2_buffer_dmean065_fixedsd1875__due_m110",
+      "baseline_success": 0.6875,
+      "development_pair_count": 256,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -110.0,
+      "eligible": true,
+      "gate_slack_min": 0.0225,
+      "oracle_mechanism_family": "buffer",
+      "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+      "pooled_family_best_action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+      "pooled_family_margin": 0.0625,
+      "pooled_family_scores": {
+        "buffer": 0.796875,
+        "machine": 0.70703125,
+        "transport": 0.734375
+      },
+      "pooled_family_uplift": 0.109375,
+      "practical_oracle_action_ids": [
+        "g_input_buffer_plus_4",
+        "g_input_buffer_plus_3_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+        "g_input_buffer_plus_3_and_d_output_buffer_plus_2",
+        "g_input_buffer_plus_4_and_d_output_buffer_plus_2"
+      ],
+      "practical_reporting_action_id": "g_input_buffer_plus_4",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_input_buffer_plus_4_and_d_output_buffer_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "0b0cd66619088c71d9bf0796d17dd94d57940c240017b32d8ab725c10183aa1b",
+      "split_baseline_success": [
+        0.7109375,
+        0.6640625
+      ],
+      "split_family_margins": [
+        0.0625,
+        0.046875
+      ],
+      "split_family_uplifts": [
+        0.09375,
+        0.140625
+      ],
+      "split_oracle_mechanism_families": [
+        "buffer",
+        "buffer"
+      ]
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "baseline_success": 0.34375,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -24.0,
+      "eligible": true,
+      "gate_slack_min": 0.24375,
+      "oracle_mechanism_family": "machine",
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.609375,
+      "pooled_family_scores": {
+        "buffer": 0.390625,
+        "machine": 1.0,
+        "transport": 0.359375
+      },
+      "pooled_family_uplift": 0.65625,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "bdb7dc957b22fc7a4d71b0a9ee79a036b92ac915ba1709fd6bb9668f97f71459",
+      "split_baseline_success": [
+        0.34375,
+        0.34375
+      ],
+      "split_family_margins": [
+        0.5625,
+        0.625
+      ],
+      "split_family_uplifts": [
+        0.65625,
+        0.65625
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ]
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "baseline_success": 0.671875,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -16.0,
+      "eligible": true,
+      "gate_slack_min": 0.19875,
+      "oracle_mechanism_family": "machine",
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "pooled_family_best_action_id": "g_machine_plus_1",
+      "pooled_family_margin": 0.265625,
+      "pooled_family_scores": {
+        "buffer": 0.734375,
+        "machine": 1.0,
+        "transport": 0.734375
+      },
+      "pooled_family_uplift": 0.328125,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "g_machine_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "bdb7dc957b22fc7a4d71b0a9ee79a036b92ac915ba1709fd6bb9668f97f71459",
+      "split_baseline_success": [
+        0.6875,
+        0.65625
+      ],
+      "split_family_margins": [
+        0.25,
+        0.21875
+      ],
+      "split_family_uplifts": [
+        0.3125,
+        0.34375
+      ],
+      "split_oracle_mechanism_families": [
+        "machine",
+        "machine"
+      ]
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "baseline_success": 0.28125,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -33.0,
+      "eligible": true,
+      "gate_slack_min": 0.16875,
+      "oracle_mechanism_family": "transport",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.640625,
+      "pooled_family_scores": {
+        "buffer": 0.34375,
+        "machine": 0.359375,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.71875,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "b6e1ff1d620fa30522e270d9b418b093c6f27b6a52bae27f28381cf2e4595cbc",
+      "split_baseline_success": [
+        0.34375,
+        0.21875
+      ],
+      "split_family_margins": [
+        0.5625,
+        0.71875
+      ],
+      "split_family_uplifts": [
+        0.65625,
+        0.78125
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ]
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "baseline_success": 0.5625,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -25.0,
+      "eligible": true,
+      "gate_slack_min": 0.19875,
+      "oracle_mechanism_family": "transport",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.296875,
+      "pooled_family_scores": {
+        "buffer": 0.65625,
+        "machine": 0.703125,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.4375,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "b6e1ff1d620fa30522e270d9b418b093c6f27b6a52bae27f28381cf2e4595cbc",
+      "split_baseline_success": [
+        0.65625,
+        0.46875
+      ],
+      "split_family_margins": [
+        0.21875,
+        0.375
+      ],
+      "split_family_uplifts": [
+        0.34375,
+        0.53125
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ]
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "baseline_success": 0.34375,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": -6.0,
+      "eligible": true,
+      "gate_slack_min": 0.24375,
+      "oracle_mechanism_family": "transport",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.609375,
+      "pooled_family_scores": {
+        "buffer": 0.34375,
+        "machine": 0.390625,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.65625,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "b568295b3707716c808e9bb9710f07c0ecc884ddd980f1fcd9d942dbd380cce7",
+      "split_baseline_success": [
+        0.3125,
+        0.375
+      ],
+      "split_family_margins": [
+        0.53125,
+        0.625
+      ],
+      "split_family_uplifts": [
+        0.6875,
+        0.625
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ]
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "baseline_success": 0.625,
+      "development_pair_count": 64,
+      "development_reference_role": "scouting_only_not_round4_formal_truth",
+      "due_shift_min": 2.0,
+      "eligible": true,
+      "gate_slack_min": 0.19875,
+      "oracle_mechanism_family": "transport",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "pooled_family_best_action_id": "agv_plus_1",
+      "pooled_family_margin": 0.28125,
+      "pooled_family_scores": {
+        "buffer": 0.71875,
+        "machine": 0.703125,
+        "transport": 1.0
+      },
+      "pooled_family_uplift": 0.375,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "proposal_fields_read": [],
+      "raw_exact_oracle_action_id": "agv_plus_1",
+      "rejection_reasons": [],
+      "seed_vector_sha256": "b568295b3707716c808e9bb9710f07c0ecc884ddd980f1fcd9d942dbd380cce7",
+      "split_baseline_success": [
+        0.59375,
+        0.65625
+      ],
+      "split_family_margins": [
+        0.21875,
+        0.34375
+      ],
+      "split_family_uplifts": [
+        0.40625,
+        0.34375
+      ],
+      "split_oracle_mechanism_families": [
+        "transport",
+        "transport"
+      ]
+    }
+  ],
+  "status": "frozen_round4_context_design_before_round4_truth",
+  "round4_formal_truth_used": false
+}

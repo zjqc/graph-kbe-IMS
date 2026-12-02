@@ -1,0 +1,773 @@
+{
+  "package_count": 4,
+  "packages": [
+    {
+      "config_sha256": "f2b00cff33b1fe46805c25ee97c7cc3504ad361fc534a5b97f15cc33fdf5d8d9",
+      "development_pair_count": 256,
+      "directory": "buffer",
+      "entries": [
+        {
+          "bytes": 728,
+          "file_sha256": "fdd26f88a73115ca67beb6e23354e3bb61cf04aecae79f51be244d5672ce6ea0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.json"
+        },
+        {
+          "bytes": 14939,
+          "file_sha256": "5541b7dab271e3dc108abd71e56e81f0b0992cf6754db4786b64708f4fcbd0f4",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1.npz"
+        },
+        {
+          "bytes": 754,
+          "file_sha256": "ee56b3de58416bfa6f67c2d1d5f68a1816d9ca6d462ea556f106389864c4a303",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 14163,
+          "file_sha256": "0e05f79ac3445764a10fe68dce6931cfb25452b6af3cc5ba1bab834fca62b157",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/agv_plus_1_and_g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 739,
+          "file_sha256": "3718e466523df17175d5955f6d53cbdc503c43f48a85de9c37c678e8f5a68811",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 14647,
+          "file_sha256": "8b11ce883376a8f188fb1c88bcdee006cbabeb0b11459f654dc31582731ae47f",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 739,
+          "file_sha256": "85f37af44064ef44c26b93188cfe02465a6f1dd6da7083a19ec6a3593e4d7cab",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 14131,
+          "file_sha256": "77798010633d7420919eedffa929068a03beb2f39fc8d653310fa9fc48c164bb",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 738,
+          "file_sha256": "145dc2ca7a417f8ef4409b2e0d98963f5dc7e7febc17d17cfe59f2963f77d030",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 14487,
+          "file_sha256": "17ff73dbc21ec825144243c0b912a1246d8b34b99e6357c67c23e1082c0a9723",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 766,
+          "file_sha256": "ab531425477a3f5b51503c9fec283b13419f20a384667dd2e06563a4c8782bd5",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 13911,
+          "file_sha256": "15dbc8fe55ffbab287eb42699c9ec4d5f1937724af0edc16b15c3e38ab719ac6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 766,
+          "file_sha256": "4b40ae0228ba2760bbbd61788b07261eebb0d4cc70b6aa9641072aa57d90a768",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 13602,
+          "file_sha256": "2de27223b7ca41d9124899fb6d8fbbe7c67a4d0e31566ff309c0efb599e14f91",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 739,
+          "file_sha256": "aabafe0ec3ceb778e39a6a64d3abc8b0360ef2892716753b3a68866ab7f277f5",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.json"
+        },
+        {
+          "bytes": 14024,
+          "file_sha256": "f1a6f2e63f2cddb544ec57ce7d0208266c1a6e7b3c666cdad46ae264829c328d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 765,
+          "file_sha256": "c5c1d424430f24993490f2d1b021c5a16ee366c7c9219469d67f025affab0ded",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 13566,
+          "file_sha256": "d3b1f8ded2ae3e273ff28fcf4681a6b5733bc0612fdc274fe119bce512872bca",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 765,
+          "file_sha256": "261e87dc5ed1c51703a31f74c0fa58557f8cbad61b9bde1cf7bd7a7f39bc64a0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 13403,
+          "file_sha256": "1b1e3d46eb84828b776138c1037b9c8749ea4402d14caf8ebbe8515c37fa32f1",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 738,
+          "file_sha256": "cb3147c85c235f96b567c9c50ca7ee26ddd9bafa7911c940f911bc2c7e79c826",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.json"
+        },
+        {
+          "bytes": 13857,
+          "file_sha256": "1f24dbf3adaf90d700f775d3da5cc3ec6f98315b74b5316539e995a041712e56",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3.npz"
+        },
+        {
+          "bytes": 766,
+          "file_sha256": "2cb7fc7dfb76da58645c2172dfbe4a1af6bd94e03c8e6362bca1f6b3bf5416c0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 13451,
+          "file_sha256": "7dd69ee6236887616fb2f9312d1a6ee7148d007db00e02e88a4349fa23ee20a2",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 766,
+          "file_sha256": "c636bb50a4b303a01bc2dfb5885173982e33eeb512358250155ebfd05259c003",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 13328,
+          "file_sha256": "30031d63cb822a97bf42a89c489939f873cd2a49d667c63ad5517ec61b9e2f98",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 738,
+          "file_sha256": "d4fe1c8d9ed54e657a39826616193752f16336f055a2fd2dbc08152a25584ddf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.json"
+        },
+        {
+          "bytes": 13859,
+          "file_sha256": "8b38fecf3b2337d22d06682272489cbbd0924147e2e3087d8e2fb28172ed6cf3",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4.npz"
+        },
+        {
+          "bytes": 766,
+          "file_sha256": "4fdd7a38dcefaa4c93f9ba3d95005954f87329482d4393f3530027dc6b6fd199",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 13452,
+          "file_sha256": "f4a0f3d1558df7842651bbcb43f89099acb8c7222137d090f0b29ee9e8b7bbf9",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 765,
+          "file_sha256": "230671efab6f7d9897604b1abfafe9bc9f652fb9ee28e271da996da3d70a919b",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 13338,
+          "file_sha256": "ce24692eb15b691cca9a9e4cf67581cbe2c9a7a901a3c72e02bec5e115710f95",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 734,
+          "file_sha256": "cf1beeb35d993a71e6eff44024461603a2dc15c24ffeac9e3e4254c46ad889a6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.json"
+        },
+        {
+          "bytes": 14313,
+          "file_sha256": "629bfedacdc2015652345d3a87b9803d1501b48a8275e3d0ebd2256a9061ed4d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/g_machine_plus_1.npz"
+        },
+        {
+          "bytes": 727,
+          "file_sha256": "8c164eee4d9fc86b32709e807d14cdda453f2916e21d0139a6d045af01819757",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.json"
+        },
+        {
+          "bytes": 14938,
+          "file_sha256": "15572ab7f82a63f98f0623c70478b7d7660b9bb11fad28a8f44c8b29b7f8f82e",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer/no_action.npz"
+        }
+      ],
+      "file_count": 36,
+      "package_path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/buffer",
+      "physical_cell_id": "variant2_buffer_dmean065_fixedsd1875",
+      "tree_sha256": "015bfd03b9990e178d4cd5c536baf0fdcf9462114d1e3cfca69003ef25dc2801"
+    },
+    {
+      "config_sha256": "4a256b34ad3fcc6ecbbb38477eb6cb7fd55cac1d5c1c7fc3ca3e88af2c3f59a6",
+      "development_pair_count": 64,
+      "directory": "machine",
+      "entries": [
+        {
+          "bytes": 793,
+          "file_sha256": "610e3fb4e671234ead32f379e920da399e3bae0f9d131172cd138f517dd1218d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.json"
+        },
+        {
+          "bytes": 5077,
+          "file_sha256": "d7d5b173a2c2256b14838fe453747fe0a14e74da4f165973e9593d2aa5eccde2",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1.npz"
+        },
+        {
+          "bytes": 819,
+          "file_sha256": "113f94b051268bf2f94b3c3f302ac3892efc1d9143b40d8d8a43333c106ee020",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4965,
+          "file_sha256": "2caa586e0bfb8cd41d33c71c15d0e3cade4e232183563b3c218468bd68035484",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/agv_plus_1_and_g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 804,
+          "file_sha256": "45cc7b98d4e736d1206f0ac9db25715cca354c73751beb3919e65eda119bb237",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4954,
+          "file_sha256": "917f2473ee596e98c7aab082ae84b6faf7a17997552fd6716f460883e284aa48",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 805,
+          "file_sha256": "74ac8944cb6b187cb92a29920f363da2a6465ca0a9dee03489c672d42b4440f6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4836,
+          "file_sha256": "84b95a133d903f2456403794f735aedb68d91a028c3b22b9e42edbf11c8755b2",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 804,
+          "file_sha256": "775279407d036a9787cdbaef99ec5575befd51195a868290bb454952ae7d3017",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4956,
+          "file_sha256": "64096d0b65341330456507800afc5819f1d7aa82a0eaabac75099384b1764f06",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "f98d1326d22e3bcc0b673bf051c1b475da8702c92dffdda21570a6f8e5fa7cc6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4838,
+          "file_sha256": "e712a1a8f65df05cb2e104f4f0ca59acc7f64a458f64fb636883e3dd7f8ef582",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "ce446af163d0a2cb4f9e3b74b27a364f4f371dd849abf3034f30f3b884a83e56",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4813,
+          "file_sha256": "8460e9ddedb2c554076ae51c7dafa3c4d4725f482c613ac0baa8ace772bedf32",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 804,
+          "file_sha256": "d006cb22f88ec3a2f1487e5df630a71aeaed1a18150447aa158528cd3d00dc57",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4834,
+          "file_sha256": "1f835b2688cc97025b69cdb56c7b890aafd6ba0ab60e087831b2bf409a31d13d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "056f77e52365304da6ab66d78a494a9adabd839a65fe95f0f36197b964ebe6b4",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4802,
+          "file_sha256": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "22ebb75c50496c3a085753182383ce6a248cdfe46dce6f94532e45fe687a86a1",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4802,
+          "file_sha256": "d8a9ea0643f506d13cb40e88b1b2ded7722e7deb670e0077b694c38bbb2b380b",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 804,
+          "file_sha256": "2b154fe37a29c1fa3813e0c78fe783c4106af5cedc06a0232e3fed764d21ea3b",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.json"
+        },
+        {
+          "bytes": 4815,
+          "file_sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3.npz"
+        },
+        {
+          "bytes": 832,
+          "file_sha256": "6251cb05272471fa0b92d19c65b561492b99df61f19a6c93d5877febe62dccf0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4815,
+          "file_sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "a1ffb470914a0d57bf509ffe3fc24a3d03a034642788e9152d6742d6d8470f7a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4815,
+          "file_sha256": "899ce7e6f6a468b0c1c48b4b4ddccbcc1d6954dc603c4c5a71d77c716e655152",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 804,
+          "file_sha256": "1de390085ddb063d00c2f7af2f493e6d7bd3be75a143269b2bb2c4d0f145f5ed",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.json"
+        },
+        {
+          "bytes": 4820,
+          "file_sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4.npz"
+        },
+        {
+          "bytes": 831,
+          "file_sha256": "98e2a5585e18c3ea7bb9c6ed8252881a003b6845e2845c9e42f76ee6d17157fe",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4820,
+          "file_sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 832,
+          "file_sha256": "7f4a3e29afc44b59652a5aacb570e009c9cfa6ab07fac297f2b5563adc45af39",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 4820,
+          "file_sha256": "4ba195bb8aa98d93bdc3ca4c8d16d0c8e1f0eeab6a42e96d18ca340969f8a44f",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 799,
+          "file_sha256": "99366f56f200e19be74592b04b6f468b169b45126fbf227da035d3d44f09f7dc",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.json"
+        },
+        {
+          "bytes": 4794,
+          "file_sha256": "c23c6350d502975de1edf9f90dfceeb22ac02b3dccd88fad29ff3e53abdfa17a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/g_machine_plus_1.npz"
+        },
+        {
+          "bytes": 791,
+          "file_sha256": "76c62d5c538529e5689ea58305b6b566092803dff124c45f1d30df65e037a5fe",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.json"
+        },
+        {
+          "bytes": 5098,
+          "file_sha256": "be44044f47e2f6045d1f6924df14f62d1e4495a878587bb3c55de646b1e66e99",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine/no_action.npz"
+        }
+      ],
+      "file_count": 36,
+      "package_path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/machine",
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "tree_sha256": "601f4860089829e869cc274ea865455ea59e3ec7ef5f3395527792f27979116f"
+    },
+    {
+      "config_sha256": "98924839d51062f113ee481443efaa5b88a9e6375e19ced11c468ad9d8dda906",
+      "development_pair_count": 64,
+      "directory": "transport_100",
+      "entries": [
+        {
+          "bytes": 771,
+          "file_sha256": "3ac679be7f75f295a6d15e01f82f80a11a254740c2cbc7d5fc1143c280bb265c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.json"
+        },
+        {
+          "bytes": 4811,
+          "file_sha256": "8df83880947b928fe30ea17e8161bf563d21c2465158f7277fdb235c45b18ccd",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1.npz"
+        },
+        {
+          "bytes": 798,
+          "file_sha256": "54cb784f0a2ee02fc3db64319cdf2a5022b7ea171384b7a32250f1dd5728792c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4813,
+          "file_sha256": "f8d27b65dccb32fa3562b42fac7272abe36531040b62aec0be1c8d32efc72cba",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/agv_plus_1_and_g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "192bbecd7fb8c80c4726bb19a5604969a706c65c09a44c859376cc2c0791982e",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5338,
+          "file_sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 783,
+          "file_sha256": "e7bf607b54804339b08c56b5a5a7c637b6fec01c36e1dbb64bc2af928c939b51",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5265,
+          "file_sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "3b622961e32819448659da1b474dfd589034f6398375e0a248662f5da0a4412d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5416,
+          "file_sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "5895ff65014c1aa0e9015045be8ec08381a1fb14e043f4d8de6e2f7d670d93f8",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5338,
+          "file_sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "030c4a39a895021a1dfd12e0cb59d6fc236c5ccb9192e456f8a9ee00f58433bd",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5265,
+          "file_sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "81fdeb00508cb36b5f24b2e4c506edfdeb096bbafed91ca9d289297823a83673",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5416,
+          "file_sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "aea8311d630386d61f3792476a20f3f61c8fb41ca9a7d98a245246e1cc503bd6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5338,
+          "file_sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 807,
+          "file_sha256": "1c7fb513b314c29155cee27927ec0fe96b8a8c920da84099b8f48d629f9818b6",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5265,
+          "file_sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 781,
+          "file_sha256": "cba2344386da2c2016ab7881f1a6a52c4adc38a1c6d1c0eff17932d644766ba0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.json"
+        },
+        {
+          "bytes": 5416,
+          "file_sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "68c41341c0141d7fdfad1c73bf5b365c6547f99fbbc6304c6bd0b4877da8dda2",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5338,
+          "file_sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 808,
+          "file_sha256": "f04b717e03502c07b10ee39d1512ddc775f309ce4acf906d9b3aa793c88b33c7",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5265,
+          "file_sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 781,
+          "file_sha256": "c7a06366c08cf6e9dd24c378d9c8526089d48f0c0bc6645803ad4ccae58f370e",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.json"
+        },
+        {
+          "bytes": 5416,
+          "file_sha256": "d8784f8e1771e05c997ed60d77009a3d4a818cb7599f7c030e6ee9c1bf151f43",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "57da24284c9ad85b51bb4e350685dd29c9669ca7cd2951c568f6cc7ef4df8eff",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5338,
+          "file_sha256": "da7386a59389f15ee90eaa022d68030d46e5256f5f72cc7800a46542a962b592",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 808,
+          "file_sha256": "896ec6e88c17cdfcb2b15cb0401167525b3f8b989fd35e9757059a9f31b50d1a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5265,
+          "file_sha256": "dda03e740decb238141ed63bf43522220b968913114bdf7848da105b3c76822a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 778,
+          "file_sha256": "572ee4a4fcb2ee2cb071eaaedb64e24ac321e8439763f8dbe05eec6d00956c51",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.json"
+        },
+        {
+          "bytes": 5404,
+          "file_sha256": "58806d177726a646f0f66e26a939a02df8929a3f181c5d9de9511392300c7d8d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/g_machine_plus_1.npz"
+        },
+        {
+          "bytes": 770,
+          "file_sha256": "f42cf3ca3cdc8ecafc1b64582551a038c6a311e406c65bc641ed2980c9806cf7",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.json"
+        },
+        {
+          "bytes": 5416,
+          "file_sha256": "f2b82b33c692708634690255eab19524d7d9ab56711d2e2b75d6501e33d076ed",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100/no_action.npz"
+        }
+      ],
+      "file_count": 36,
+      "package_path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_100",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "tree_sha256": "da6d080b6abcf66fc4d4c56ac95c52dd2f9e906a3504bb4890c849f82e1d1dac"
+    },
+    {
+      "config_sha256": "22c1b68041f4f1d8379479400158136668a8f44317e642444915d4695357ac5f",
+      "development_pair_count": 64,
+      "directory": "transport_115",
+      "entries": [
+        {
+          "bytes": 771,
+          "file_sha256": "5c7bfe8e4385ed605a0abc6d05a537140811e2740046f2fdf19d3e37a21ca1ac",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.json"
+        },
+        {
+          "bytes": 4919,
+          "file_sha256": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1.npz"
+        },
+        {
+          "bytes": 797,
+          "file_sha256": "7021a50d42846fbfa510e30674cf3a508078f7cb2d5f87c7722b0690f5ce8ad2",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 4919,
+          "file_sha256": "1ad43825a68cb80075c366422a01ad39aec63f8136b8af8823e5f876965fe5b3",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/agv_plus_1_and_g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "8e67014146a149fa144debec21ab25fef638d14b6603132c4f9551b543f8a7bd",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5590,
+          "file_sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 784,
+          "file_sha256": "6c1739c9201d7e8a5ffda899fada6606850b4bcd759e26e0d1a648994d123d55",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5511,
+          "file_sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 783,
+          "file_sha256": "d380d9bcfea8a63119b3f60ed7d427c4948e3b6394118e9baf1da099c2bce87c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5664,
+          "file_sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "9715d094a09af49e01919baf6d911a22af50355545baeec2c8852635c2f58935",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5590,
+          "file_sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "426252ef438d41b9b145b7a13c108d158f413831e8f6c32a6e4b605d4112d95a",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5511,
+          "file_sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_1_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "a08bb709d0dcdb038d1a584330b49411f58bcd439ad4c524bcd5c5b54fb32e6c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5664,
+          "file_sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 809,
+          "file_sha256": "a0fc3ccdc7081dbbfe188520f94df4f3f144538ee737d5f98a5eac2f80e6896d",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5590,
+          "file_sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 810,
+          "file_sha256": "d383cb46f5bee7ebc1ac84a51d77b995da9c9d50bb45f988eaf8bcd52b42fe01",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5511,
+          "file_sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_2_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "9853671b23e47aef34789b0872952e122bc28f19ee7363b0bbb2e261573b46ca",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.json"
+        },
+        {
+          "bytes": 5664,
+          "file_sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3.npz"
+        },
+        {
+          "bytes": 809,
+          "file_sha256": "224b1dfb065c51b3ae5a37e86df241312da068dabbd0c8ce25072c689b2d1d26",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5590,
+          "file_sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 809,
+          "file_sha256": "fdb7cb6d59a5be1bd16f1fc620ae15890c278962b4ef5d799d1618f51125ff5b",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5511,
+          "file_sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_3_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 782,
+          "file_sha256": "a5c0991880878ad5175b30f8038713c57af276ce122981f25fb5d860cebc4f24",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.json"
+        },
+        {
+          "bytes": 5664,
+          "file_sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4.npz"
+        },
+        {
+          "bytes": 809,
+          "file_sha256": "c05d9c73129e61d2ce95a73a47e6d74da3a57fbfb4cbcd94cd0148e7c920ab1f",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.json"
+        },
+        {
+          "bytes": 5590,
+          "file_sha256": "0136a612aaefbfb320c4474691f3861defec5a911c29fc22de0d96bdf5d9fd59",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_1.npz"
+        },
+        {
+          "bytes": 809,
+          "file_sha256": "4276729bdeb279b6366e1bd9aea641e4ffaf6b479996b91af027d0e74394cb68",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.json"
+        },
+        {
+          "bytes": 5511,
+          "file_sha256": "89c3d0a4e666f64729bc6659d2a610ed153dd4f5d4611c8ef716836112217baf",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_input_buffer_plus_4_and_d_output_buffer_plus_2.npz"
+        },
+        {
+          "bytes": 777,
+          "file_sha256": "b2cac41e115f43a06fbf8c20fc8683dff58d46d853d1ed230fd7a6bfbc8f5b44",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.json"
+        },
+        {
+          "bytes": 5603,
+          "file_sha256": "8311c34e41a9d32be12dc2550961bbeaf5ba3a439115e28505c6823b887f9863",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/g_machine_plus_1.npz"
+        },
+        {
+          "bytes": 769,
+          "file_sha256": "9b633b474b3d83f10cebee3f209b5d62792dfd948687dbe58affd9f0887536a0",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.json"
+        },
+        {
+          "bytes": 5664,
+          "file_sha256": "522dcf115988628c66595bcb4b5fe4988d9f7be1713d213ad63ffd7f827e0f3c",
+          "path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115/no_action.npz"
+        }
+      ],
+      "file_count": 36,
+      "package_path": "artifacts/results/current/oracle_diversity_round4/development/selected_raw_vectors/transport_115",
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "tree_sha256": "f752c8b2b873b7a9f9e0982cfa5da090f8425b7aabb0ce66a6667e8060c42da1"
+    }
+  ],
+  "schema_version": "oracle-round4-selected-raw-vector-manifest-v1",
+  "selected_raw_vector_manifest_sha256": "32eb8e3bff362864670d5ac69c93ae10618652794234853203ce359511245c97",
+  "simulator_called": false,
+  "total_file_count": 144
+}

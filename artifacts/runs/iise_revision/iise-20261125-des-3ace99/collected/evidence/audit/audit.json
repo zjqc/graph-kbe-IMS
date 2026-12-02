@@ -1,0 +1,10 @@
+{
+  "completed_simulations_verified": 110592,
+  "mode": "formal",
+  "pairs_per_replication": 1024,
+  "passed": true,
+  "proposal_freeze_sha256": "8f5b99d1077705c0bc3545cb7175b04248dce7c2fe9804c5b5661bbc6dc696a6",
+  "raw_vectors_verified": 108,
+  "simultaneous_interval_family": "all pairwise action differences within each scenario and replication",
+  "truth_summary_sha256": "4b6e84da1a1d1db6a6b0db113686f6f4f58408764ab1470fe7d97a74231fe75b"
+}

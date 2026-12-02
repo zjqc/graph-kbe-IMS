@@ -1,0 +1,55 @@
+{
+  "confirmation_fixed_look_count": 1,
+  "confirmation_post_truth_retuning_allowed": false,
+  "confirmation_truth_outcome_read_count": 0,
+  "cumulative_method_axis_change_count": 2,
+  "development_evaluation_sha256": "bd5380570fbb71537e520b0e9ab0701e3323e00af4cdb734c1c8f08684376484",
+  "development_gate_passed": true,
+  "development_method_proposal_sha256": "82ccc6c8e009b6ef170126685d1376d0d83aa8cf6403e6b7f7966db8937bdc42",
+  "development_truth_artifact_sha256": "f00206f61747133d596dfecc5b0c1264511bd2357a3396a1fca0214eaea3e044",
+  "development_truth_used_for_method_selection": true,
+  "epsilon_fraction": 0.025,
+  "epsilon_scale": "within_budget_G2_score_range",
+  "method_axis_change_count": 1,
+  "method_freeze_identity_sha256": "84eec86b66f31e71609fce93626871c3fe448e8eed66588e2eebc7622f4f3d5d",
+  "near_tie_policy": "greedy_lowest_cost_then_action_id_within_current_epsilon_band",
+  "new_development_truth_simulation_count": 0,
+  "new_training_fit_count": 0,
+  "primary_method_id": "G2_KBE_1_epsilon_cost_safety",
+  "proposal_only_input_fields": [
+    "analysis_context_id",
+    "due_shift_min",
+    "action_id",
+    "action_kind",
+    "apply",
+    "cost",
+    "proposal_scores.G2_KBE_1",
+    "action_state_support.out_of_distribution"
+  ],
+  "protocol_freeze_identity_sha256": "fa276bdfc51bf19d13752d7927a146283aad8e3410b3e7c06f0c6ba3dabbb4f0",
+  "ranking_conditioning": "declared_budget_level",
+  "safety_guard": {
+    "abstain_when_no_capacity_action_is_affordable": "no_action",
+    "abstention_followups": "lower_cost_D_side_atomic_buffers",
+    "active_only_when_admissible_actions_are_all_ood": true,
+    "active_only_when_due_shift_is_negative": true,
+    "capacity_affordable_shortlist_anchors": [
+      "no_action",
+      "D_side_atomic_buffers",
+      "atomic_machine_actions",
+      "atomic_AGV_actions"
+    ],
+    "low_budget_ceiling": "maximum_atomic_machine_or_AGV_cost",
+    "proposal_top_k": 10
+  },
+  "schema_version": "budgeted-action-method-freeze-v1",
+  "source_identity": {
+    "source_commit": "50bbf5ea931cbf0c4c615b6b87c2361a9eaa7999",
+    "source_status_entry_count": 0,
+    "source_status_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "source_tree_clean": true
+  },
+  "source_score_id": "G2_KBE_1",
+  "status": "confirmation_method_frozen_after_development_before_confirmation_truth",
+  "top_action_policy": "OOD_tight_deadline_abstention_else_preserve_epsilon_cost_top1"
+}

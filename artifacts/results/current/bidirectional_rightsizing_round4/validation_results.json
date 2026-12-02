@@ -1,0 +1,1512 @@
+{
+  "additional_training_fit_count": 0,
+  "cpu_plan": {
+    "logical_cpus": 56,
+    "matches_audited_default": true,
+    "native_threads_per_worker": 1,
+    "reserved_logical_cpus": 8,
+    "worker_budget": 48
+  },
+  "development_vectors_pooled_count": 0,
+  "precision_diagnostics": {
+    "action_count": 5,
+    "exact_cp_all_success_service_lcb": 0.9967413503910632,
+    "exact_cp_all_tie_delta_resolution_radius": 0.004270179630208412,
+    "joint_coverage_lower_bound": 0.95,
+    "n_pairs": 2048,
+    "paired_component_alpha": 0.0003125,
+    "primary_bound": "exact_paired_discordance_clopper_pearson_bonferroni",
+    "service_component_alpha": 0.00125,
+    "simultaneous_scope_count": 4,
+    "unordered_action_pair_count": 10
+  },
+  "protocol_freeze_identity_sha256": "5ec9ba30ed4f3f3998452099a4da0e827f0e6df0d57d8028e53619963216ef81",
+  "replicates": [
+    {
+      "replicate_id": "validation_round4_0",
+      "replicate_index": 0,
+      "rounds": [
+        {
+          "action_metrics": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "agv_utilization_mean": 0.19596516791636354,
+              "lateness_p95_min": -16.649533916096324,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23062823033235647,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.1962442346633117,
+              "lateness_p95_min": -18.728508414674607,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 1.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 4
+              },
+              "terminal_G_utilization_mean": 0.17286711549277978,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.19587053221069878,
+              "lateness_p95_min": 11.795408512828887,
+              "negative_discordance_count": 842,
+              "net_cost_delta": -0.9,
+              "paired_delta_p_hat": -0.4111328125,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 15.815983933466155,
+              "shortfall_mean": 0.60205078125,
+              "success_hat": 0.5888671875,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 2
+              },
+              "terminal_G_utilization_mean": 0.3458959818722762,
+              "tie_count": 1206
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.14719259012756997,
+              "lateness_p95_min": -17.463086732921806,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.9,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 4,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23048330892949356,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.2939019915234553,
+              "lateness_p95_min": -4.594266210537434,
+              "negative_discordance_count": 23,
+              "net_cost_delta": -0.81,
+              "paired_delta_p_hat": -0.01123046875,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.48115459901916413,
+              "shortfall_mean": 0.01171875,
+              "success_hat": 0.98876953125,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.2304600775555699,
+              "tie_count": 2025
+            }
+          ],
+          "actions": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0,
+                "delta_p_lcb": 0.0,
+                "delta_p_ucb": 0.0,
+                "minus_count": 0,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.06976953125,
+              "regret_ucb": 0.08059276915309015,
+              "rejection_reasons": [
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "utility_hat": 0.0,
+              "utility_lcb": 0.0,
+              "utility_ucb": 0.0
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 1.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.0,
+                "delta_p_lcb": -0.004270179630208412,
+                "delta_p_ucb": 0.004270179630208412,
+                "minus_count": 0,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.0,
+                "plus_probability_ucb": 0.004270179630208412,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.16976953125,
+              "regret_ucb": 0.18059276915309014,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 4
+              },
+              "utility_hat": -1.0,
+              "utility_lcb": -1.0427017963020841,
+              "utility_ucb": -0.9572982036979159
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.5555107496298104,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.4111328125,
+                "delta_p_lcb": -0.4508957861223201,
+                "delta_p_ucb": -0.3678856783299718,
+                "minus_count": 842,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.37215585796018025,
+                "plus_probability_ucb": 0.4508957861223201,
+                "tie_count": 1206
+              },
+              "regret_hat": 0.39090234375,
+              "regret_ucb": 0.4315227444794743,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 1206,
+              "success_hat": 0.5888671875,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 2
+              },
+              "utility_hat": -3.211328125,
+              "utility_lcb": -3.608957861223201,
+              "utility_ucb": -2.778856783299718
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.0,
+                "delta_p_lcb": -0.004270179630208412,
+                "delta_p_ucb": 0.004270179630208412,
+                "minus_count": 0,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.0,
+                "plus_probability_ucb": 0.004270179630208412,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.15976953124999999,
+              "regret_ucb": 0.17059276915309013,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 4,
+                "g_machines": 3
+              },
+              "utility_hat": -0.9,
+              "utility_lcb": -0.9427017963020842,
+              "utility_ucb": -0.8572982036979159
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.9798048451247002,
+              "eligible_for_implementation": true,
+              "net_cost_delta": -0.81,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.01123046875,
+                "delta_p_lcb": -0.022216462289546487,
+                "delta_p_ucb": -0.0004072308469098623,
+                "minus_count": 23,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.0046774104771182745,
+                "plus_probability_ucb": 0.022216462289546487,
+                "tie_count": 2025
+              },
+              "regret_hat": 0.0,
+              "regret_ucb": 0.0,
+              "rejection_reasons": [],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2025,
+              "success_hat": 0.98876953125,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "utility_hat": 0.6976953125,
+              "utility_lcb": 0.5878353771045352,
+              "utility_ucb": 0.8059276915309014
+            }
+          ],
+          "all_declared_actions_evaluated": true,
+          "base_seed": 202892000001,
+          "baseline_resources": {
+            "agv_count": 3,
+            "g_machines": 3
+          },
+          "decision": "certified_action",
+          "declared_action_ids": [
+            "no_action",
+            "g_machine_plus_1",
+            "g_machine_minus_1",
+            "agv_plus_1",
+            "agv_minus_1"
+          ],
+          "expected_action_id": "agv_minus_1",
+          "expected_path_match": true,
+          "graph_kbe_screening": {
+            "all_declared_transforms_valid": true,
+            "base_graph_sha256": "758411e1339488f96baf3d87e2d38cb717a0b14274cc7797618dce7702b95a6f",
+            "candidate_action_ids": [
+              "no_action",
+              "g_machine_plus_1",
+              "g_machine_minus_1",
+              "agv_plus_1",
+              "agv_minus_1"
+            ],
+            "negative_candidate_action_ids": [
+              "g_machine_minus_1",
+              "agv_minus_1"
+            ],
+            "outcome_blind": true,
+            "ranking": [
+              {
+                "action_id": "agv_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 1,
+                "proposal_score": 5.5
+              },
+              {
+                "action_id": "g_machine_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 2,
+                "proposal_score": 1.8333333333333321
+              },
+              {
+                "action_id": "no_action",
+                "action_type": "noop",
+                "proposal_rank": 3,
+                "proposal_score": 0.0
+              },
+              {
+                "action_id": "g_machine_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 4,
+                "proposal_score": -3.666666666666668
+              },
+              {
+                "action_id": "agv_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 5,
+                "proposal_score": -11.000000000000004
+              }
+            ],
+            "schema_version": "signed-graph-kbe-transform-v1",
+            "score_role": "proposal_only_not_effect_estimator",
+            "screen_sha256": "0cf3e8838edd8c3a937ec1e7a9f613f5518b849871e889ec63be9e863707e381",
+            "status": "signed_graph_catalog_compiled"
+          },
+          "n_pairs": 2048,
+          "raw_vectors": {
+            "allow_pickle": false,
+            "array_count": 30,
+            "bytes": 477282,
+            "path": "raw/validation_0/round_0_paired_vectors.npz",
+            "sha256": "89d4389acca9a4e7f290fce94d1fa2c5dbc933905e58193cef8ca51039c14b3b"
+          },
+          "round_id": "validation_tight_due_initial",
+          "round_index": 0,
+          "schema_version": "bidirectional-rightsizing-round-certificate-round4",
+          "seed_vector_sha256": "bf0476f950a7514efe73f4dea176328c3924f2e9f554c3cb967a348fd9a4465f",
+          "selected_action_id": "agv_minus_1",
+          "stopping_rule_triggered": false
+        },
+        {
+          "action_metrics": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "agv_utilization_mean": 0.2942475897762862,
+              "lateness_p95_min": -4.736316501709216,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.8829746154929283,
+              "shortfall_mean": 0.01611328125,
+              "success_hat": 0.98388671875,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23018518645444822,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.2940712435099254,
+              "lateness_p95_min": -7.125202954744814,
+              "negative_discordance_count": 6,
+              "net_cost_delta": 1.0,
+              "paired_delta_p_hat": 0.0107421875,
+              "positive_discordance_count": 28,
+              "positive_lateness_cvar95_min": 0.32384942159134456,
+              "shortfall_mean": 0.00537109375,
+              "success_hat": 0.99462890625,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 4
+              },
+              "terminal_G_utilization_mean": 0.17265397138904393,
+              "tie_count": 2014
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.2943859202302787,
+              "lateness_p95_min": 16.71336921094216,
+              "negative_discordance_count": 1219,
+              "net_cost_delta": -0.9,
+              "paired_delta_p_hat": -0.59521484375,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 20.966849452135026,
+              "shortfall_mean": 1.1474609375,
+              "success_hat": 0.388671875,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 2
+              },
+              "terminal_G_utilization_mean": 0.3453947434150797,
+              "tie_count": 829
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.19609142068760835,
+              "lateness_p95_min": -16.742006936578903,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.9,
+              "paired_delta_p_hat": 0.01611328125,
+              "positive_discordance_count": 33,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.2300826898330846,
+              "tie_count": 2015
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.5880389291932329,
+              "lateness_p95_min": 87.22704984180808,
+              "negative_discordance_count": 2015,
+              "net_cost_delta": -0.81,
+              "paired_delta_p_hat": -0.98388671875,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 92.52116034031137,
+              "shortfall_mean": 11.57421875,
+              "success_hat": 0.0,
+              "target_resources": {
+                "agv_count": 1,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.2300912035933272,
+              "tie_count": 33
+            }
+          ],
+          "actions": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "candidate_reliability_lcb": 0.973593859420347,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0,
+                "delta_p_lcb": 0.0,
+                "delta_p_ucb": 0.0,
+                "minus_count": 0,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.0,
+              "regret_ucb": 0.0,
+              "rejection_reasons": [],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2015,
+              "success_hat": 0.98388671875,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "utility_hat": 0.0,
+              "utility_lcb": 0.0,
+              "utility_ucb": 0.0
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9877320080873156,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 1.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0107421875,
+                "delta_p_lcb": -0.003798004385759701,
+                "delta_p_ucb": 0.025102004973621486,
+                "minus_count": 6,
+                "minus_probability_lcb": 0.006262857012252602,
+                "minus_probability_ucb": 0.025481100632302533,
+                "n_pairs": 2048,
+                "plus_count": 28,
+                "plus_probability_lcb": 0.0003790956586810469,
+                "plus_probability_ucb": 0.010060861398012303,
+                "tie_count": 2014
+              },
+              "regret_hat": 0.0892578125,
+              "regret_ucb": 0.1037980043857597,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2037,
+              "success_hat": 0.99462890625,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 4
+              },
+              "utility_hat": -0.892578125,
+              "utility_lcb": -1.037980043857597,
+              "utility_ucb": -0.7489799502637852
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.3562552806091436,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.59521484375,
+                "delta_p_lcb": -0.634069341156213,
+                "delta_p_ucb": -0.5512479865769359,
+                "minus_count": 1219,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.5555181662071442,
+                "plus_probability_ucb": 0.634069341156213,
+                "tie_count": 829
+              },
+              "regret_hat": 0.50521484375,
+              "regret_ucb": 0.5440693411562131,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 796,
+              "success_hat": 0.388671875,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 2
+              },
+              "utility_hat": -5.0521484375,
+              "utility_lcb": -5.44069341156213,
+              "utility_ucb": -4.612479865769358
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.01611328125,
+                "delta_p_lcb": 0.003652148756306114,
+                "delta_p_ucb": 0.028673903672441336,
+                "minus_count": 0,
+                "minus_probability_lcb": 0.007922328386514526,
+                "minus_probability_ucb": 0.028673903672441336,
+                "n_pairs": 2048,
+                "plus_count": 33,
+                "plus_probability_lcb": 0.0,
+                "plus_probability_ucb": 0.004270179630208412,
+                "tie_count": 2015
+              },
+              "regret_hat": 0.07388671875,
+              "regret_ucb": 0.08634785124369389,
+              "rejection_reasons": [
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "utility_hat": -0.7388671875,
+              "utility_lcb": -0.8634785124369388,
+              "utility_ucb": -0.6132609632755867
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.0,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.81,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.98388671875,
+                "delta_p_lcb": -0.9920776716134856,
+                "delta_p_ucb": -0.9670559166973505,
+                "minus_count": 2015,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.9713260963275588,
+                "plus_probability_ucb": 0.9920776716134856,
+                "tie_count": 33
+              },
+              "regret_hat": 0.90288671875,
+              "regret_ucb": 0.9110776716134856,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "robustly_dominated",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [
+                "g_machine_minus_1"
+              ],
+              "robustly_nondominated": false,
+              "success_count": 0,
+              "success_hat": 0.0,
+              "target_resources": {
+                "agv_count": 1,
+                "g_machines": 3
+              },
+              "utility_hat": -9.0288671875,
+              "utility_lcb": -9.110776716134856,
+              "utility_ucb": -8.860559166973504
+            }
+          ],
+          "all_declared_actions_evaluated": true,
+          "base_seed": 202892010001,
+          "baseline_resources": {
+            "agv_count": 2,
+            "g_machines": 3
+          },
+          "decision": "certified_no_change",
+          "declared_action_ids": [
+            "no_action",
+            "g_machine_plus_1",
+            "g_machine_minus_1",
+            "agv_plus_1",
+            "agv_minus_1"
+          ],
+          "expected_action_id": "no_action",
+          "expected_path_match": true,
+          "graph_kbe_screening": {
+            "all_declared_transforms_valid": true,
+            "base_graph_sha256": "e15981412f62fc68d3f897049213a1415fad74d2389528dec1da3dd1d48be024",
+            "candidate_action_ids": [
+              "no_action",
+              "g_machine_plus_1",
+              "g_machine_minus_1",
+              "agv_plus_1",
+              "agv_minus_1"
+            ],
+            "negative_candidate_action_ids": [
+              "g_machine_minus_1",
+              "agv_minus_1"
+            ],
+            "outcome_blind": true,
+            "ranking": [
+              {
+                "action_id": "agv_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 1,
+                "proposal_score": 11.000000000000004
+              },
+              {
+                "action_id": "g_machine_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 2,
+                "proposal_score": 1.8333333333333357
+              },
+              {
+                "action_id": "no_action",
+                "action_type": "noop",
+                "proposal_rank": 3,
+                "proposal_score": 0.0
+              },
+              {
+                "action_id": "g_machine_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 4,
+                "proposal_score": -3.6666666666666643
+              },
+              {
+                "action_id": "agv_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 5,
+                "proposal_score": -32.99999999999999
+              }
+            ],
+            "schema_version": "signed-graph-kbe-transform-v1",
+            "score_role": "proposal_only_not_effect_estimator",
+            "screen_sha256": "177311ba0bdab0f90fddc854dc7cceafcfd413a1c08de7d21830434b0670daee",
+            "status": "signed_graph_catalog_compiled"
+          },
+          "n_pairs": 2048,
+          "raw_vectors": {
+            "allow_pickle": false,
+            "array_count": 30,
+            "bytes": 480035,
+            "path": "raw/validation_0/round_1_paired_vectors.npz",
+            "sha256": "5a937f263480d78c2a89e80ec659abd65b005be737bb67d3f93912d1b51fe6d2"
+          },
+          "round_id": "round2_after_agv_contraction",
+          "round_index": 1,
+          "schema_version": "bidirectional-rightsizing-round-certificate-round4",
+          "seed_vector_sha256": "827899fe3cd7a86675eba94f23b3087848fedb08c95e3acdd5e20ef88533e67a",
+          "selected_action_id": "no_action",
+          "stopping_rule_triggered": true
+        }
+      ]
+    },
+    {
+      "replicate_id": "validation_round4_1",
+      "replicate_index": 1,
+      "rounds": [
+        {
+          "action_metrics": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "agv_utilization_mean": 0.19557963327396904,
+              "lateness_p95_min": -16.74530152885918,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23043364880744918,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.19555409054643808,
+              "lateness_p95_min": -18.61709770159964,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 1.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 4
+              },
+              "terminal_G_utilization_mean": 0.1728820103508463,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.19535664366762873,
+              "lateness_p95_min": 12.186566097910864,
+              "negative_discordance_count": 852,
+              "net_cost_delta": -0.9,
+              "paired_delta_p_hat": -0.416015625,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 15.485235101509973,
+              "shortfall_mean": 0.6044921875,
+              "success_hat": 0.583984375,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 2
+              },
+              "terminal_G_utilization_mean": 0.34594326737153086,
+              "tie_count": 1196
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.14671994293824117,
+              "lateness_p95_min": -17.590503735090888,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.9,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.0,
+              "shortfall_mean": 0.0,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 4,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23063100517978705,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.29383839285964,
+              "lateness_p95_min": -4.758341302966228,
+              "negative_discordance_count": 30,
+              "net_cost_delta": -0.81,
+              "paired_delta_p_hat": -0.0146484375,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 0.8257977484912594,
+              "shortfall_mean": 0.01611328125,
+              "success_hat": 0.9853515625,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23024378237867069,
+              "tie_count": 2018
+            }
+          ],
+          "actions": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0,
+                "delta_p_lcb": 0.0,
+                "delta_p_ucb": 0.0,
+                "minus_count": 0,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.0663515625,
+              "regret_ucb": 0.07835139147825206,
+              "rejection_reasons": [
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "utility_hat": 0.0,
+              "utility_lcb": 0.0,
+              "utility_ucb": 0.0
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 1.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.0,
+                "delta_p_lcb": -0.004270179630208412,
+                "delta_p_ucb": 0.004270179630208412,
+                "minus_count": 0,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.0,
+                "plus_probability_ucb": 0.004270179630208412,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.1663515625,
+              "regret_ucb": 0.17835139147825205,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 4
+              },
+              "utility_hat": -1.0,
+              "utility_lcb": -1.0427017963020841,
+              "utility_ucb": -0.9572982036979159
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.5505862953804034,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.416015625,
+                "delta_p_lcb": -0.45582502638302186,
+                "delta_p_ucb": -0.37267886454742427,
+                "minus_count": 852,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.3769490441776327,
+                "plus_probability_ucb": 0.45582502638302186,
+                "tie_count": 1196
+              },
+              "regret_hat": 0.3923671875,
+              "regret_ucb": 0.4330044468255651,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 1196,
+              "success_hat": 0.583984375,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 2
+              },
+              "utility_hat": -3.26015625,
+              "utility_lcb": -3.6582502638302183,
+              "utility_ucb": -2.826788645474243
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9967413503910632,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.0,
+                "delta_p_lcb": -0.004270179630208412,
+                "delta_p_ucb": 0.004270179630208412,
+                "minus_count": 0,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.0,
+                "plus_probability_ucb": 0.004270179630208412,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.15635156249999999,
+              "regret_ucb": 0.16835139147825204,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2048,
+              "success_hat": 1.0,
+              "target_resources": {
+                "agv_count": 4,
+                "g_machines": 3
+              },
+              "utility_hat": -0.9,
+              "utility_lcb": -0.9427017963020842,
+              "utility_ucb": -0.8572982036979159
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.9754324702231925,
+              "eligible_for_implementation": true,
+              "net_cost_delta": -0.81,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.0146484375,
+                "delta_p_lcb": -0.026765858625712007,
+                "delta_p_ucb": -0.0026486085217479515,
+                "minus_count": 30,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.006918788151956364,
+                "plus_probability_ucb": 0.026765858625712007,
+                "tie_count": 2018
+              },
+              "regret_hat": 0.0,
+              "regret_ucb": 0.0,
+              "rejection_reasons": [],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2018,
+              "success_hat": 0.9853515625,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "utility_hat": 0.663515625,
+              "utility_lcb": 0.5423414137428799,
+              "utility_ucb": 0.7835139147825205
+            }
+          ],
+          "all_declared_actions_evaluated": true,
+          "base_seed": 202893000001,
+          "baseline_resources": {
+            "agv_count": 3,
+            "g_machines": 3
+          },
+          "decision": "certified_action",
+          "declared_action_ids": [
+            "no_action",
+            "g_machine_plus_1",
+            "g_machine_minus_1",
+            "agv_plus_1",
+            "agv_minus_1"
+          ],
+          "expected_action_id": "agv_minus_1",
+          "expected_path_match": true,
+          "graph_kbe_screening": {
+            "all_declared_transforms_valid": true,
+            "base_graph_sha256": "758411e1339488f96baf3d87e2d38cb717a0b14274cc7797618dce7702b95a6f",
+            "candidate_action_ids": [
+              "no_action",
+              "g_machine_plus_1",
+              "g_machine_minus_1",
+              "agv_plus_1",
+              "agv_minus_1"
+            ],
+            "negative_candidate_action_ids": [
+              "g_machine_minus_1",
+              "agv_minus_1"
+            ],
+            "outcome_blind": true,
+            "ranking": [
+              {
+                "action_id": "agv_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 1,
+                "proposal_score": 5.5
+              },
+              {
+                "action_id": "g_machine_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 2,
+                "proposal_score": 1.8333333333333321
+              },
+              {
+                "action_id": "no_action",
+                "action_type": "noop",
+                "proposal_rank": 3,
+                "proposal_score": 0.0
+              },
+              {
+                "action_id": "g_machine_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 4,
+                "proposal_score": -3.666666666666668
+              },
+              {
+                "action_id": "agv_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 5,
+                "proposal_score": -11.000000000000004
+              }
+            ],
+            "schema_version": "signed-graph-kbe-transform-v1",
+            "score_role": "proposal_only_not_effect_estimator",
+            "screen_sha256": "0cf3e8838edd8c3a937ec1e7a9f613f5518b849871e889ec63be9e863707e381",
+            "status": "signed_graph_catalog_compiled"
+          },
+          "n_pairs": 2048,
+          "raw_vectors": {
+            "allow_pickle": false,
+            "array_count": 30,
+            "bytes": 477391,
+            "path": "raw/validation_1/round_0_paired_vectors.npz",
+            "sha256": "3ebe777b655b72f4371a511fdecf4a9ecbf030ed8efec34ca41e30a5d3343a73"
+          },
+          "round_id": "validation_tight_due_initial",
+          "round_index": 0,
+          "schema_version": "bidirectional-rightsizing-round-certificate-round4",
+          "seed_vector_sha256": "5a744758611c1fd2a3ed6179f9e5ba28edcba8ad7e2d0e381942821a3d942280",
+          "selected_action_id": "agv_minus_1",
+          "stopping_rule_triggered": false
+        },
+        {
+          "action_metrics": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "agv_utilization_mean": 0.29422554823318736,
+              "lateness_p95_min": -4.528509918316324,
+              "negative_discordance_count": 0,
+              "net_cost_delta": 0.0,
+              "paired_delta_p_hat": 0.0,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 1.1754884140090534,
+              "shortfall_mean": 0.01953125,
+              "success_hat": 0.984375,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23038906616039304,
+              "tie_count": 2048
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.2946743376640881,
+              "lateness_p95_min": -7.518332475932517,
+              "negative_discordance_count": 3,
+              "net_cost_delta": 1.0,
+              "paired_delta_p_hat": 0.0126953125,
+              "positive_discordance_count": 29,
+              "positive_lateness_cvar95_min": 0.0816456618541541,
+              "shortfall_mean": 0.00341796875,
+              "success_hat": 0.9970703125,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 4
+              },
+              "terminal_G_utilization_mean": 0.1727576542748519,
+              "tie_count": 2016
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.294393195886647,
+              "lateness_p95_min": 17.217731371150233,
+              "negative_discordance_count": 1250,
+              "net_cost_delta": -0.9,
+              "paired_delta_p_hat": -0.6103515625,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 21.051932906184984,
+              "shortfall_mean": 1.17822265625,
+              "success_hat": 0.3740234375,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 2
+              },
+              "terminal_G_utilization_mean": 0.3454285760323662,
+              "tie_count": 798
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "agv_utilization_mean": 0.19590768388570629,
+              "lateness_p95_min": -16.33469165501987,
+              "negative_discordance_count": 1,
+              "net_cost_delta": 0.9,
+              "paired_delta_p_hat": 0.01513671875,
+              "positive_discordance_count": 32,
+              "positive_lateness_cvar95_min": 0.024076603079897486,
+              "shortfall_mean": 0.00048828125,
+              "success_hat": 0.99951171875,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23047565429937109,
+              "tie_count": 2015
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "agv_utilization_mean": 0.5890437784268268,
+              "lateness_p95_min": 88.42188555751903,
+              "negative_discordance_count": 2016,
+              "net_cost_delta": -0.81,
+              "paired_delta_p_hat": -0.984375,
+              "positive_discordance_count": 0,
+              "positive_lateness_cvar95_min": 93.02341271847357,
+              "shortfall_mean": 11.58154296875,
+              "success_hat": 0.0,
+              "target_resources": {
+                "agv_count": 1,
+                "g_machines": 3
+              },
+              "terminal_G_utilization_mean": 0.23044603403129021,
+              "tie_count": 32
+            }
+          ],
+          "actions": [
+            {
+              "action_id": "no_action",
+              "action_type": "noop",
+              "candidate_reliability_lcb": 0.974204708760504,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0,
+                "delta_p_lcb": 0.0,
+                "delta_p_ucb": 0.0,
+                "minus_count": 0,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "tie_count": 2048
+              },
+              "regret_hat": 0.0,
+              "regret_ucb": 0.0,
+              "rejection_reasons": [],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2016,
+              "success_hat": 0.984375,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 3
+              },
+              "utility_hat": 0.0,
+              "utility_lcb": 0.0,
+              "utility_ucb": 0.0
+            },
+            {
+              "action_id": "g_machine_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9913640196731058,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 1.0,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.0126953125,
+                "delta_p_lcb": -0.0008929634622947,
+                "delta_p_ucb": 0.026075811708466914,
+                "minus_count": 3,
+                "minus_probability_lcb": 0.006589427660202489,
+                "minus_probability_ucb": 0.0261248343501646,
+                "n_pairs": 2048,
+                "plus_count": 29,
+                "plus_probability_lcb": 4.902264169768659e-05,
+                "plus_probability_ucb": 0.007482391122497189,
+                "tie_count": 2016
+              },
+              "regret_hat": 0.0873046875,
+              "regret_ucb": 0.1008929634622947,
+              "rejection_reasons": [
+                "service_effect_lcb_nonpositive",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2042,
+              "success_hat": 0.9970703125,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 4
+              },
+              "utility_hat": -0.873046875,
+              "utility_lcb": -1.008929634622947,
+              "utility_ucb": -0.7392418829153309
+            },
+            {
+              "action_id": "g_machine_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.3418917534969076,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.6103515625,
+                "delta_p_lcb": -0.6488866530197464,
+                "delta_p_ucb": -0.5665701745320127,
+                "minus_count": 1250,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.5708403541622211,
+                "plus_probability_ucb": 0.6488866530197464,
+                "tie_count": 798
+              },
+              "regret_hat": 0.5203515625,
+              "regret_ucb": 0.5588866530197464,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 766,
+              "success_hat": 0.3740234375,
+              "target_resources": {
+                "agv_count": 2,
+                "g_machines": 2
+              },
+              "utility_hat": -5.203515625,
+              "utility_lcb": -5.588866530197463,
+              "utility_ucb": -4.765701745320127
+            },
+            {
+              "action_id": "agv_plus_1",
+              "action_type": "expansion",
+              "candidate_reliability_lcb": 0.9956209595774889,
+              "eligible_for_implementation": false,
+              "net_cost_delta": 0.9,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": 0.01513671875,
+                "delta_p_lcb": 0.002095562973694398,
+                "delta_p_ucb": 0.02804020353832903,
+                "minus_count": 1,
+                "minus_probability_lcb": 0.007585356642577777,
+                "minus_probability_ucb": 0.028040279838232516,
+                "n_pairs": 2048,
+                "plus_count": 32,
+                "plus_probability_lcb": 7.629990348709423e-08,
+                "plus_probability_ucb": 0.005489793668883379,
+                "tie_count": 2015
+              },
+              "regret_hat": 0.07486328125,
+              "regret_ucb": 0.0879044370263056,
+              "rejection_reasons": [
+                "utility_lcb_nonpositive",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [],
+              "robustly_nondominated": true,
+              "success_count": 2047,
+              "success_hat": 0.99951171875,
+              "target_resources": {
+                "agv_count": 3,
+                "g_machines": 3
+              },
+              "utility_hat": -0.7486328125,
+              "utility_lcb": -0.879044370263056,
+              "utility_ucb": -0.6195979646167098
+            },
+            {
+              "action_id": "agv_minus_1",
+              "action_type": "contraction",
+              "candidate_reliability_lcb": 0.0,
+              "eligible_for_implementation": false,
+              "net_cost_delta": -0.81,
+              "paired_interval_vs_no_action": {
+                "delta_p_hat": -0.984375,
+                "delta_p_lcb": -0.9924146433574224,
+                "delta_p_ucb": -0.9676895405315593,
+                "minus_count": 2016,
+                "minus_probability_lcb": 0.0,
+                "minus_probability_ucb": 0.004270179630208412,
+                "n_pairs": 2048,
+                "plus_count": 0,
+                "plus_probability_lcb": 0.9719597201617677,
+                "plus_probability_ucb": 0.9924146433574224,
+                "tie_count": 32
+              },
+              "regret_hat": 0.903375,
+              "regret_ucb": 0.9114146433574224,
+              "rejection_reasons": [
+                "candidate_reliability_lcb_below_threshold",
+                "utility_lcb_nonpositive",
+                "robustly_dominated",
+                "regret_ucb_above_tolerance"
+              ],
+              "robust_dominator_action_ids": [
+                "g_machine_minus_1"
+              ],
+              "robustly_nondominated": false,
+              "success_count": 0,
+              "success_hat": 0.0,
+              "target_resources": {
+                "agv_count": 1,
+                "g_machines": 3
+              },
+              "utility_hat": -9.03375,
+              "utility_lcb": -9.114146433574223,
+              "utility_ucb": -8.866895405315592
+            }
+          ],
+          "all_declared_actions_evaluated": true,
+          "base_seed": 202893010001,
+          "baseline_resources": {
+            "agv_count": 2,
+            "g_machines": 3
+          },
+          "decision": "certified_no_change",
+          "declared_action_ids": [
+            "no_action",
+            "g_machine_plus_1",
+            "g_machine_minus_1",
+            "agv_plus_1",
+            "agv_minus_1"
+          ],
+          "expected_action_id": "no_action",
+          "expected_path_match": true,
+          "graph_kbe_screening": {
+            "all_declared_transforms_valid": true,
+            "base_graph_sha256": "e15981412f62fc68d3f897049213a1415fad74d2389528dec1da3dd1d48be024",
+            "candidate_action_ids": [
+              "no_action",
+              "g_machine_plus_1",
+              "g_machine_minus_1",
+              "agv_plus_1",
+              "agv_minus_1"
+            ],
+            "negative_candidate_action_ids": [
+              "g_machine_minus_1",
+              "agv_minus_1"
+            ],
+            "outcome_blind": true,
+            "ranking": [
+              {
+                "action_id": "agv_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 1,
+                "proposal_score": 11.000000000000004
+              },
+              {
+                "action_id": "g_machine_plus_1",
+                "action_type": "expansion",
+                "proposal_rank": 2,
+                "proposal_score": 1.8333333333333357
+              },
+              {
+                "action_id": "no_action",
+                "action_type": "noop",
+                "proposal_rank": 3,
+                "proposal_score": 0.0
+              },
+              {
+                "action_id": "g_machine_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 4,
+                "proposal_score": -3.6666666666666643
+              },
+              {
+                "action_id": "agv_minus_1",
+                "action_type": "contraction",
+                "proposal_rank": 5,
+                "proposal_score": -32.99999999999999
+              }
+            ],
+            "schema_version": "signed-graph-kbe-transform-v1",
+            "score_role": "proposal_only_not_effect_estimator",
+            "screen_sha256": "177311ba0bdab0f90fddc854dc7cceafcfd413a1c08de7d21830434b0670daee",
+            "status": "signed_graph_catalog_compiled"
+          },
+          "n_pairs": 2048,
+          "raw_vectors": {
+            "allow_pickle": false,
+            "array_count": 30,
+            "bytes": 479966,
+            "path": "raw/validation_1/round_1_paired_vectors.npz",
+            "sha256": "af31589fc245cbec2ee80e376fdad6f6a2a15811e48b698da9c6377543488af6"
+          },
+          "round_id": "round2_after_agv_contraction",
+          "round_index": 1,
+          "schema_version": "bidirectional-rightsizing-round-certificate-round4",
+          "seed_vector_sha256": "810cd19523b509032fa7df8ac821b8c99beffc9d0b653aaedb35fcd2bd05af79",
+          "selected_action_id": "no_action",
+          "stopping_rule_triggered": true
+        }
+      ]
+    }
+  ],
+  "schema_version": "bidirectional-rightsizing-results-round4",
+  "source_git_state_after_run": {
+    "branch": "agent/main-paper",
+    "head": "de8b5a183e230702ad1a79d05de12ef8fda6bc77",
+    "origin_main_divergence": "0\t8",
+    "status_porcelain": "?? configs/bidirectional_rightsizing_round4.json\n?? docs/notes/papers/main-2.pdf\n?? docs/notes/papers/main.aux\n?? docs/notes/papers/main.fdb_latexmk\n?? docs/notes/papers/main.fls\n?? docs/notes/papers/main.log\n?? docs/notes/papers/main.pdf\n?? docs/notes/papers/main.xdv\n?? src/bidirectional_rightsizing_round4.py\n?? src/coalesced_des_pool.py\n?? tests/test_bidirectional_rightsizing_round4.py\n?? tests/test_checkout.py\n?? round4_coalesced_des_pool.py\n?? round4_coalesced_identity_smoke.py\n?? round4_identity_debug.py\n?? round4_rightsizing_context_screen.py\n?? round4_rightsizing_decision_pilot.py"
+  },
+  "source_git_state_at_freeze": {
+    "branch": "agent/main-paper",
+    "head": "de8b5a183e230702ad1a79d05de12ef8fda6bc77",
+    "origin_main_divergence": "0\t8",
+    "status_porcelain": "?? configs/bidirectional_rightsizing_round4.json\n?? docs/notes/papers/main-2.pdf\n?? docs/notes/papers/main.aux\n?? docs/notes/papers/main.fdb_latexmk\n?? docs/notes/papers/main.fls\n?? docs/notes/papers/main.log\n?? docs/notes/papers/main.pdf\n?? docs/notes/papers/main.xdv\n?? src/bidirectional_rightsizing_round4.py\n?? src/coalesced_des_pool.py\n?? tests/test_bidirectional_rightsizing_round4.py\n?? tests/test_checkout.py\n?? round4_coalesced_des_pool.py\n?? round4_coalesced_identity_smoke.py\n?? round4_identity_debug.py\n?? round4_rightsizing_context_screen.py\n?? round4_rightsizing_decision_pilot.py"
+  },
+  "status": "validation_complete"
+}

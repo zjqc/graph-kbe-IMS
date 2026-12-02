@@ -1,0 +1,29 @@
+{
+  "development_context_freeze_sha256": "91ebacadf393fe8d8fb24e42c2e1d7c86fb943b281dfa9058a584bd6508f1a03",
+  "development_evidence_audit": {
+    "additional_truth_simulation_count": 0,
+    "development_evidence_path_count": 10,
+    "raw_tree_unchanged": true,
+    "schema_version": "oracle-round5-development-evidence-audit-v1",
+    "selected_context_recomputed_count": 8,
+    "selected_raw_vector_file_count": 144,
+    "valid": true
+  },
+  "formal_source_audit_sha256": "8e7bfbc097aa4b9512cbf0f4a636e41c3d71a15ca1de4c80a3371dad5e5ab54d",
+  "manuscript_replacement_authorized": false,
+  "preflight_runtime_audit_sha256": "013be1e0bba5757320f80d6e6b87f95698f9ffbbc33620ee4d486b61c9d91045",
+  "proposal_fields_read": [],
+  "protocol_file_sha256": "20aa0bab866a06c8fb98a8cc26dc7a654a0620244271723691bee4644f69045a",
+  "protocol_freeze_sha256": "302511ee1a45d080107745b852af1de452a809e732db742090d4547b16bda3ea",
+  "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+  "schema_version": "oracle-round5-protocol-freeze-v1",
+  "seed_registry_artifact_sha256": "16e0805d4c0a697e314d352bdda3dd0c54f89f9cf33a4b25cdaffc6385f46a67",
+  "source_commit": "e7227eb661fdd8d2ee3611a43fb844a3a674b595",
+  "status": "frozen_before_round5_truth",
+  "worker_plan": {
+    "inner_workers_per_unit": 4,
+    "native_threads_per_worker": 1,
+    "outer_action_units": 12,
+    "worker_slots": 48
+  }
+}

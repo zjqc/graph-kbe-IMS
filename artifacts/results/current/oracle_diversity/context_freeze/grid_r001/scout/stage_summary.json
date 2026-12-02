@@ -1,0 +1,12 @@
+{
+  "analysis_context_count": 336,
+  "command_manifest_sha256": "731e31883204868f0aeb53d991d2aba347c45bc6ae5345b7c20f3b391c7d2aac",
+  "eligible_context_count": 39,
+  "matrix_scientific_result_sha256": "e3a8c554dfa622f07b780f6d31a7edc457d0268e3297e0062cb763c860365a21",
+  "qualification_physical_cell_count": 24,
+  "qualification_shortlist_sha256": "0f4825300d167e0cb34399b7e9d60cec50d4c7157142720f75693f536076783f",
+  "schema_version": "oracle-stage-summary-v1",
+  "stage": "scout",
+  "stage_summary_sha256": "8d89aca3e1388a033466ad9a3b97fa4cb7a912bba9fe671cc63978932b2fae5f",
+  "status": "complete"
+}

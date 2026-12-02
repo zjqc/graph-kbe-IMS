@@ -1,0 +1,19 @@
+{
+  "base_protocol_sha256": "707e5b39251e7294eba30ec195ed38e1642706d9d7c95edbb2d4c62be83f3bf3",
+  "protocol_amendment_sha256": "2d5ee50065e2e7709316c45ac7180c893e6e30cdc6349bf838c61772024e68f5",
+  "runtime": {
+    "selected_plan": {
+      "inner_workers_per_unit": 16,
+      "outer_action_units": 3,
+      "worker_slots": 48
+    },
+    "selection_evidence": {
+      "pilot_summary_sha256": "746148eaafffe9bd4307a9fc488fde73d599e4fa328b6b21a12c14c799a108d1",
+      "seed_manifest_sha256": "c6cf056558c6f2d488038b5a58adf1d2395994b3e0e2eee17aa4ccf2a6dea039",
+      "selected_cpu_profile_sha256": "b18690ee30d3be42424063194622bf88555b4943ab15dae9143af56dc82a94fa",
+      "workload_sha256": "7630625c97ff64ad4f8619085f2e9bd87688a5e8f14c524ffe67c0b52490727e"
+    }
+  },
+  "schema_version": "oracle-selected-runtime-protocol-amendment-v1",
+  "truth_outcomes_used": false
+}

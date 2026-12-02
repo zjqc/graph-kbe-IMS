@@ -1,0 +1,15 @@
+{
+  "confirmation_truth_used": false,
+  "diagnostic_branch": "missing_buffer_package",
+  "eligible_context_count": 34,
+  "failure_category": "missing_buffer_package",
+  "grid_verdict_sha256": "da9ce9740a7cb9928c2bfe2cdff31446d7f33f3ce05c8a12d0078068575e6b93",
+  "grid_version": 1,
+  "ledger_identity_sha256": "8aeb445adad793a0bd88c58d513ca23205662ee1b9ed2e798fc443a8e395f374",
+  "oracle_action_frequencies": null,
+  "qualification_assessments_sha256": "8ee0b3e40bdb2cdf18916646a57069ab9e63f30b91247ba1b7f13f3df52403a9",
+  "same_trace_oracle_switch_count": null,
+  "schema_version": "oracle-grid-verdict-v1",
+  "selection_preview_sha256": null,
+  "status": "FAIL"
+}

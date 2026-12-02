@@ -1,0 +1,15 @@
+{
+  "schema": "graph_kbe_history_retrain_v2",
+  "runtime": "throughput",
+  "role": "plotting_only_not_paper_authority",
+  "batch_paths": 32,
+  "worker_count": 1,
+  "prefetch_workers": 16,
+  "prefetch_depth": 16,
+  "single_worker_paths_per_sec": 20.084619325423187,
+  "estimated_epoch_seconds": 79.66294875077438,
+  "estimated_full_run_hours": 8.165,
+  "selection_reason": "Largest measured paths/sec that fits one GPU without overcommit; batch 32 uses ~10 GiB vs 0.1-2.5 GiB at frozen batch 8.",
+  "frozen_batch_paths": 8,
+  "confirmation_outcomes_used": false
+}

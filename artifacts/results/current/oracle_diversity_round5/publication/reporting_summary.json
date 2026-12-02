@@ -1,0 +1,460 @@
+{
+  "bounded_claim": "Evidence is limited to the frozen synthetic B=1.0 set with four machine-oracle and four transport-oracle contexts. Buffer responses remain descriptive because the fixed dispatcher need not be monotone.",
+  "context_plot_rows": [
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "baseline_success": 0.6884765625,
+      "nonmonotonic_buffer_pair_count": 6,
+      "oracle_mechanism_family": "machine",
+      "oracle_success": 1.0,
+      "plot_label": "Machine 1",
+      "pooled_family_margin": 0.287109375,
+      "pooled_family_uplift": 0.3115234375,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "raw_exact_oracle_action_id": "g_machine_plus_1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "baseline_success": 0.3505859375,
+      "nonmonotonic_buffer_pair_count": 19,
+      "oracle_mechanism_family": "machine",
+      "oracle_success": 1.0,
+      "plot_label": "Machine 2",
+      "pooled_family_margin": 0.6328125,
+      "pooled_family_uplift": 0.6494140625,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "raw_exact_oracle_action_id": "g_machine_plus_1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "baseline_success": 0.2197265625,
+      "nonmonotonic_buffer_pair_count": 36,
+      "oracle_mechanism_family": "machine",
+      "oracle_success": 1.0,
+      "plot_label": "Machine 3",
+      "pooled_family_margin": 0.763671875,
+      "pooled_family_uplift": 0.7802734375,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "raw_exact_oracle_action_id": "g_machine_plus_1"
+    },
+    {
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "baseline_success": 0.53515625,
+      "nonmonotonic_buffer_pair_count": 21,
+      "oracle_mechanism_family": "machine",
+      "oracle_success": 1.0,
+      "plot_label": "Machine 4",
+      "pooled_family_margin": 0.4375,
+      "pooled_family_uplift": 0.46484375,
+      "practical_oracle_action_ids": [
+        "g_machine_plus_1"
+      ],
+      "practical_reporting_action_id": "g_machine_plus_1",
+      "raw_exact_oracle_action_id": "g_machine_plus_1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "baseline_success": 0.576171875,
+      "nonmonotonic_buffer_pair_count": 10,
+      "oracle_mechanism_family": "transport",
+      "oracle_success": 1.0,
+      "plot_label": "Transport 1",
+      "pooled_family_margin": 0.3564453125,
+      "pooled_family_uplift": 0.423828125,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "raw_exact_oracle_action_id": "agv_plus_1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "baseline_success": 0.2607421875,
+      "nonmonotonic_buffer_pair_count": 0,
+      "oracle_mechanism_family": "transport",
+      "oracle_success": 1.0,
+      "plot_label": "Transport 2",
+      "pooled_family_margin": 0.6572265625,
+      "pooled_family_uplift": 0.7392578125,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "raw_exact_oracle_action_id": "agv_plus_1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "baseline_success": 0.44921875,
+      "nonmonotonic_buffer_pair_count": 15,
+      "oracle_mechanism_family": "transport",
+      "oracle_success": 1.0,
+      "plot_label": "Transport 3",
+      "pooled_family_margin": 0.5029296875,
+      "pooled_family_uplift": 0.55078125,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "raw_exact_oracle_action_id": "agv_plus_1"
+    },
+    {
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "baseline_success": 0.7470703125,
+      "nonmonotonic_buffer_pair_count": 20,
+      "oracle_mechanism_family": "transport",
+      "oracle_success": 1.0,
+      "plot_label": "Transport 4",
+      "pooled_family_margin": 0.240234375,
+      "pooled_family_uplift": 0.2529296875,
+      "practical_oracle_action_ids": [
+        "agv_plus_1",
+        "agv_plus_1_and_g_input_buffer_plus_1"
+      ],
+      "practical_reporting_action_id": "agv_plus_1",
+      "raw_exact_oracle_action_id": "agv_plus_1"
+    }
+  ],
+  "descriptive_interval_rows": [
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.283203125,
+      "percentile_95_upper": 0.33984375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.3115234375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m016",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.283203125,
+      "percentile_95_upper": 0.33984375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.3115234375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.6201171875,
+      "percentile_95_upper": 0.6787109375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.6494140625,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_m024",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.6201171875,
+      "percentile_95_upper": 0.6787109375,
+      "physical_cell_id": "machine_pressure__demand_100__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.6494140625,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.75390625,
+      "percentile_95_upper": 0.8056640625,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.7802734375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p008",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.75390625,
+      "percentile_95_upper": 0.8056640625,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.7802734375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.4345703125,
+      "percentile_95_upper": 0.4951171875,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.46484375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "g_machine_plus_1",
+      "analysis_context_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6__due_p016",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.4345703125,
+      "percentile_95_upper": 0.4951171875,
+      "physical_cell_id": "machine_pressure__demand_115__gproc_100__nong_machines_3__g_machines_2__agv_4__nong_proc_085__buffers_6",
+      "point_estimate": 0.46484375,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.3935546875,
+      "percentile_95_upper": 0.4541015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.423828125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m025",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.3935546875,
+      "percentile_95_upper": 0.4541015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.423828125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.7119140625,
+      "percentile_95_upper": 0.7666015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.7392578125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6__due_m033",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.7119140625,
+      "percentile_95_upper": 0.7666015625,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_100__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.7392578125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.5205078125,
+      "percentile_95_upper": 0.5810546875,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.55078125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_m006",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.5205078125,
+      "percentile_95_upper": 0.5810546875,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.55078125,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "contrast_id": "oracle_vs_baseline",
+      "percentile_95_lower": 0.2265625,
+      "percentile_95_upper": 0.27932128906249787,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.2529296875,
+      "reference_action_id": "no_action"
+    },
+    {
+      "action_id": "agv_plus_1_and_g_input_buffer_plus_1",
+      "analysis_context_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6__due_p002",
+      "contrast_id": "selected_vs_baseline",
+      "percentile_95_lower": 0.2265625,
+      "percentile_95_upper": 0.27932128906249787,
+      "physical_cell_id": "transport_pressure__demand_100__ttime_115__machines_3__agv_2__proc_085__buffers_6",
+      "point_estimate": 0.2529296875,
+      "reference_action_id": "no_action"
+    }
+  ],
+  "failed_round3_values_included": false,
+  "failed_round4_values_included": false,
+  "method_plot_rows": [
+    {
+      "is_primary": true,
+      "macro_family_recall": 1.0,
+      "maximum_uplift_regret": 0.0,
+      "mean_ndcg_at_5": 0.9760728322966599,
+      "mean_uplift_regret": 0.0,
+      "mechanism_family_match_count": 8,
+      "method_id": "G2_KBE_1",
+      "method_label": "Graph-KBE",
+      "practical_top1_match_count": 8,
+      "raw_exact_top1_match_count": 4,
+      "top3_practical_coverage_count": 8
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 1.0,
+      "maximum_uplift_regret": 0.0,
+      "mean_ndcg_at_5": 0.9848899364512255,
+      "mean_uplift_regret": 0.0,
+      "mechanism_family_match_count": 8,
+      "method_id": "G2_KBE_1_mechanism_stratified_epsilon_cost",
+      "method_label": "G2 mech.+cost",
+      "practical_top1_match_count": 8,
+      "raw_exact_top1_match_count": 4,
+      "top3_practical_coverage_count": 8
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 0.75,
+      "maximum_uplift_regret": 0.650390625,
+      "mean_ndcg_at_5": 0.757908955074219,
+      "mean_uplift_regret": 0.1171875,
+      "mechanism_family_match_count": 6,
+      "method_id": "G2_score_per_cost",
+      "method_label": "G2 / cost",
+      "practical_top1_match_count": 6,
+      "raw_exact_top1_match_count": 6,
+      "top3_practical_coverage_count": 6
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 0.75,
+      "maximum_uplift_regret": 0.6435546875,
+      "mean_ndcg_at_5": 0.7617195800054539,
+      "mean_uplift_regret": 0.1163330078125,
+      "mechanism_family_match_count": 6,
+      "method_id": "RA_G2_025_fixed_weight_no_retune",
+      "method_label": "RA fixed",
+      "practical_top1_match_count": 6,
+      "raw_exact_top1_match_count": 2,
+      "top3_practical_coverage_count": 6
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 0.25,
+      "maximum_uplift_regret": 0.7822265625,
+      "mean_ndcg_at_5": 0.27365076227940843,
+      "mean_uplift_regret": 0.377685546875,
+      "mechanism_family_match_count": 2,
+      "method_id": "projected_ridge",
+      "method_label": "Projected ridge",
+      "practical_top1_match_count": 2,
+      "raw_exact_top1_match_count": 2,
+      "top3_practical_coverage_count": 2
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 0.0,
+      "maximum_uplift_regret": 0.775390625,
+      "mean_ndcg_at_5": 0.17549996841847937,
+      "mean_uplift_regret": 0.517822265625,
+      "mechanism_family_match_count": 0,
+      "method_id": "seeded_random",
+      "method_label": "Seeded random",
+      "practical_top1_match_count": 0,
+      "raw_exact_top1_match_count": 0,
+      "top3_practical_coverage_count": 1
+    },
+    {
+      "is_primary": false,
+      "macro_family_recall": 0.25,
+      "maximum_uplift_regret": 0.7802734375,
+      "mean_ndcg_at_5": 0.26741787215970525,
+      "mean_uplift_regret": 0.421142578125,
+      "mechanism_family_match_count": 2,
+      "method_id": "structural_bottleneck",
+      "method_label": "Structural",
+      "practical_top1_match_count": 2,
+      "raw_exact_top1_match_count": 2,
+      "top3_practical_coverage_count": 2
+    }
+  ],
+  "new_seed_count": 0,
+  "new_simulation_count": 0,
+  "new_training_fit_count": 0,
+  "old_all_ma_values_included": false,
+  "protocol_sha256": "3087467837c9d0c942c6332ec7799b7bc071867f9fa47ecd298214d4a59c1cfe",
+  "publication_gate": {
+    "adaptive_sample_size_used": false,
+    "checks": {
+      "complete_fixed_look_matrix": true,
+      "confirmation_method_gate": true,
+      "no_adaptive_sample_extension": true,
+      "no_context_reselection": true,
+      "no_method_retuning": true,
+      "same_frozen_contexts_and_oracle_families": true,
+      "same_frozen_method": true
+    },
+    "context_reselection_used": false,
+    "failed_round3_may_enter_main_body": false,
+    "failed_round4_may_enter_main_body": false,
+    "fixed_look_count": 1,
+    "method_retuning_used": false,
+    "old_all_ma_values_may_enter_revised_main_body": false,
+    "passed": true,
+    "publication_gate_sha256": "92a778217f57a55fb9fed50d66def17485e347899bf8456bf7783e721549f0a9",
+    "publication_replacement_authorized": true,
+    "schema_version": "oracle-round5-publication-gate-v1",
+    "status": "pass"
+  },
+  "schema_version": "oracle-round5-reporting-summary-v1",
+  "scientific_input_file_sha256_by_key": {
+    "confirmation_analysis": "ac6a26090c47d9317b7d45099ca074d726d02043d47b31216ed5b843b0ec2a70",
+    "confirmation_assessments": "b055a4687bc570af9b53c4fce4248f327212f118e28c0d264ed058818a443a67",
+    "confirmation_method_evaluation": "79aed623f20df5fb3ad1f987ce6639dd0bfd5536f92609395506a21d4de04d53",
+    "confirmation_proposal": "d197a596e7751712803e92ac8e4f84ea6b6d71614f91eb6a947542fb8a0bcdb5",
+    "confirmation_truth_summary": "2fb2b558da267afc4a8cf0fab80814d454f33c10c17df9cbe5aa8f207056fc9d",
+    "context_freeze": "6168bd9b401dd6dd2a9533e1e216db846cd16919c358a3fe60b4b5a4591e26a3",
+    "descriptive_intervals": "b2900c43c55ea237c579304afb64e50b24aa508c9f3cb90cf140b24e6f87ea80",
+    "method_freeze": "0822f0ba9702853e00be85e15f9953612bb3e7a78dc58d35c2962befea24b2dd",
+    "publication_gate": "659cba82f8c5adb686f60c5415041ea3411029c989e16086ad119bbc390c8e99"
+  },
+  "scientific_summary_sha256": "728aa7376ac643911b55b8b0e97bc15e209409be6e7064574f75280a3462ad82",
+  "seeded_random_quantiles": [
+    {
+      "median": 0.212032445111397,
+      "metric_id": "mean_ndcg_at_5",
+      "q05": 0.09414614631800818,
+      "q95": 0.37806275002311573
+    },
+    {
+      "median": 0.5030517578125,
+      "metric_id": "mean_uplift_regret",
+      "q05": 0.35826416015625,
+      "q95": 0.520758056640625
+    },
+    {
+      "median": 0.0,
+      "metric_id": "mechanism_family_match_count",
+      "q05": 0.0,
+      "q95": 2.0
+    },
+    {
+      "median": 0.0,
+      "metric_id": "practical_top1_match_count",
+      "q05": 0.0,
+      "q95": 2.0
+    },
+    {
+      "median": 2.0,
+      "metric_id": "top3_practical_coverage_count",
+      "q05": 0.0,
+      "q95": 4.0
+    }
+  ],
+  "status": "publication_ready"
+}

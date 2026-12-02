@@ -1,0 +1,57 @@
+{
+  "figure_render_manifest_sha256": "145c7a9b93941e70d2e26125648c36a1607698acdeff05bbb299de9b68379ff3",
+  "files": [
+    {
+      "path": "context_oracle_diversity.pdf",
+      "sha256": "32e208889aab6808b02d81ffb0d2e83bf0d3227bb5888f66f12c0b7407764959",
+      "size_bytes": 20439
+    },
+    {
+      "path": "context_oracle_diversity.png",
+      "sha256": "e6c9999c1b5544e6f46de23535595d195a5003365565c4768dfe456b80705eee",
+      "size_bytes": 193285
+    },
+    {
+      "path": "method_comparison.pdf",
+      "sha256": "77cb4b5c042cc61d3ac4dc1702c983f5f47d19ffada7cc071caa535b24172d2f",
+      "size_bytes": 25330
+    },
+    {
+      "path": "method_comparison.png",
+      "sha256": "ba78c9fef09f2604417e2a0aef971865d326e832a7fe2eeef498f9c9ee91e58d",
+      "size_bytes": 334790
+    },
+    {
+      "path": "context_plot_data.csv",
+      "sha256": "0694f381e09eb74c597c028805146d97c9482b809cf2de610bae3c6d98b7767f",
+      "size_bytes": 2150
+    },
+    {
+      "path": "figure_render_manifest.json",
+      "sha256": "dd567badc9ab078eb5825957d52bc48f3943370e3cf45f184890934e82f79407",
+      "size_bytes": 2992
+    },
+    {
+      "path": "method_plot_data.csv",
+      "sha256": "6f6769450b9b3cb104193f89b6386d59dd6c22377d7afcbce1e760d444fb1ba6",
+      "size_bytes": 884
+    },
+    {
+      "path": "reporting_summary.json",
+      "sha256": "a8eadc767c690b4cb458b4aacf9afd0fc85382dc5c8031ba165be3cba2dad301",
+      "size_bytes": 19739
+    },
+    {
+      "path": "seeded_random_quantiles.csv",
+      "sha256": "cb1851582e9039095fa04488fc075986ef7eea1a8fa82abca141fe26ba405827",
+      "size_bytes": 296
+    }
+  ],
+  "new_seed_count": 0,
+  "new_simulation_count": 0,
+  "new_training_fit_count": 0,
+  "publication_bundle_manifest_sha256": "172d6902797818a36443d55b800f90ae4e9fdec0279817a2810b013588b8be6f",
+  "publication_replacement_authorized": true,
+  "schema_version": "oracle-round5-publication-bundle-manifest-v1",
+  "scientific_summary_sha256": "bab3437ef4eff111b3cf21e97a0657d7e82839c7ce696388d9a1d1299fee3914"
+}
