@@ -1,7 +1,9 @@
 --extra-index-url https://download.pytorch.org/whl/cu128
 
-# Exact reproduction environment matching the recorded Windows workstation.
-# Python: 3.10.20; CUDA-enabled PyTorch: 2.10.0+cu128.
+# Exact dependency pins for reproducibility. Core scientific versions match the
+# recorded Windows workstation: Python 3.10.20, PyTorch 2.10.0+cu128,
+# NumPy 2.2.5, SciPy 1.15.3, pandas 2.3.3, Matplotlib 3.10.8, sklearn 1.7.2.
+# Auxiliary utility packages are pinned for a consistent Python 3.10 environment.
 numpy==2.2.5
 scipy==1.15.3
 pandas==2.3.3

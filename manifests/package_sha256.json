@@ -845,7 +845,7 @@
     "diagnostics/graph_kbe_history_retrain/tune_d1120_lr1e3_cos200_plateau/G2_KBE_1/seed=2026109003/step_history.jsonl": "dc79d125602bb815a77ab53e626d7588f41b882ddba2052f187705f4669dab7e",
     "diagnostics/graph_kbe_history_retrain/tune_d1120_lr1e3_cos200_plateau/three_arch_200ep_step_bands.png": "dfb1f065bd0f58d441f6bdf3add06b8543fdbe2c5c0acd3d8981d00b4d4e40c7",
     "diagnostics/graph_kbe_history_retrain/tune_d1120_lr1e3_cos200_plateau/three_arch_200ep_step_bands.svg": "a0eef202172b3c9b5b391895b506ea8e91b604f212fa082212a28660f172ff7a",
-    "requirements.txt": "1e6a0e18c119ac77077d98147dcfd777fd1a7c8aac00fd7915acf2d466a663f0",
+    "requirements.txt": "807e8185b8f6074a29f43fc5593be012163616ece4a1e5f35ed247b9772349d8",
     "runtime/sitecustomize.py": "e2ed7192323a8553b5ec72304155adbf207ba51dad2c2a67e68154fdb307252d",
     "scripts/check_anonymity.py": "912cb162da63ce8b986b85085bfd63753c75edb428f0bdc151da9596d2693a6b",
     "scripts/check_release_package.py": "edcd01637c62f322d64dd3f3d879593633e1d9822b6f80f4c5bc1d97953bc3e2",
